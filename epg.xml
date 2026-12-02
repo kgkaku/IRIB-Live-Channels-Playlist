@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="IRIB Extractor by @kgkaku" date="2026-12-01">
+<tv generator-info-name="IRIB Extractor by @kgkaku" date="2026-12-02">
   <channel id="tv1">
     <display-name>channel 1</display-name>
   </channel>
@@ -12,25 +12,20 @@
   <channel id="irinn">
     <display-name>channel irinn</display-name>
   </channel>
-  <programme start="20261201030009 +0000" stop="20261201030947 +0000" channel="irinn">
-    <title>۱۰ آذر ۱۴۰۵</title>
+  <programme start="20261202030005 +0000" stop="20261202030912 +0000" channel="irinn">
+    <title>11 آذر 1405</title>
     <sub-title>اخبار ساعت 3:00 (خبر)</sub-title>
-    <length units="seconds">578</length>
+    <length units="seconds">548</length>
   </programme>
-  <programme start="20261201020007 +0000" stop="20261201020933 +0000" channel="irinn">
-    <title>۱۰ آذر ۱۴۰۵</title>
+  <programme start="20261202020016 +0000" stop="20261202021016 +0000" channel="irinn">
+    <title>11 آذر 1405</title>
     <sub-title>اخبار ساعت 2:00 (خبر)</sub-title>
-    <length units="seconds">566</length>
+    <length units="seconds">600</length>
   </programme>
-  <programme start="20261201010012 +0000" stop="20261201011019 +0000" channel="irinn">
-    <title>۱۰ آذر ۱۴۰۵</title>
+  <programme start="20261202010007 +0000" stop="20261202011021 +0000" channel="irinn">
+    <title>11 آذر 1405</title>
     <sub-title>اخبار ساعت 1:00 </sub-title>
-    <length units="seconds">606</length>
-  </programme>
-  <programme start="20261201000001 +0000" stop="20261201003131 +0000" channel="irinn">
-    <title>۱۰ آذر ۱۴۰۵</title>
-    <sub-title>اخبار ساعت 24:00 (خبر)</sub-title>
-    <length units="seconds">1890</length>
+    <length units="seconds">614</length>
   </programme>
   <channel id="nasim">
     <display-name>Nasim</display-name>
@@ -65,11 +60,6 @@
   <channel id="amouzesh">
     <display-name>channel amouzesh</display-name>
   </channel>
-  <programme start="20261201013106 +0000" stop="20261201015342 +0000" channel="amouzesh">
-    <title>۱۰ آذر ۱۴۰۵</title>
-    <sub-title>بیا بریم سفر</sub-title>
-    <length units="seconds">1355</length>
-  </programme>
   <channel id="salamat">
     <display-name>channel salamat</display-name>
   </channel>
@@ -186,6 +176,9 @@
   </channel>
   <channel id="tv1plus">
     <display-name>channel 1 plus</display-name>
+  </channel>
+  <channel id="ara">
+    <display-name>Ara</display-name>
   </channel>
   <channel id="habib">
     <display-name>habib</display-name>
