@@ -3,6 +3,26 @@
   <channel id="tv1">
     <display-name>channel 1</display-name>
   </channel>
+  <programme start="20261216232006 +0000" stop="20261217005239 +0000" channel="tv1">
+    <title>25 آذر 1405</title>
+    <sub-title>سپیده</sub-title>
+    <length units="seconds">5312</length>
+  </programme>
+  <programme start="20261216210004 +0000" stop="20261216215525 +0000" channel="tv1">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار سراسری </sub-title>
+    <length units="seconds">3320</length>
+  </programme>
+  <programme start="20261216205658 +0000" stop="20261216205818 +0000" channel="tv1">
+    <title>25 آذر 1405</title>
+    <sub-title>تیتر یک </sub-title>
+    <length units="seconds">80</length>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216204536 +0000" channel="tv1">
+    <title>25 آذر 1405</title>
+    <sub-title>جریان</sub-title>
+    <length units="seconds">2736</length>
+  </programme>
   <programme start="20261216193301 +0000" stop="20261216194353 +0000" channel="tv1">
     <title>دلتنگی دخترانه - 25 آذر 1405</title>
     <sub-title>فرزندان ایران</sub-title>
@@ -22,6 +42,11 @@
     <title>25 آذر 1405</title>
     <sub-title>کتاب یک (شبکه یک)</sub-title>
     <length units="seconds">966</length>
+  </programme>
+  <programme start="20261216165222 +0000" stop="20261216170401 +0000" channel="tv1">
+    <title>گفتگو با مردم در میدان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (شبکه 1)</sub-title>
+    <length units="seconds">700</length>
   </programme>
   <programme start="20261216160815 +0000" stop="20261216161551 +0000" channel="tv1">
     <title>25 آذر 1405 - بخش 2</title>
@@ -91,6 +116,51 @@
   <channel id="tv2">
     <display-name>channel 2</display-name>
   </channel>
+  <programme start="20261216235442 +0000" stop="20261217003006 +0000" channel="tv2">
+    <title>مستند کرمانشاه گهواره تمدن - 25 آذر 1405</title>
+    <sub-title>ایران جان (شبکه 2)</sub-title>
+    <length units="seconds">2124</length>
+  </programme>
+  <programme start="20261216224539 +0000" stop="20261216234342 +0000" channel="tv2">
+    <title>25 آذر 1405</title>
+    <sub-title>دو نقطه</sub-title>
+    <length units="seconds">3075</length>
+  </programme>
+  <programme start="20261216221957 +0000" stop="20261216223503 +0000" channel="tv2">
+    <title>25 آذر 1405</title>
+    <sub-title>سفر بخیر </sub-title>
+    <length units="seconds">906</length>
+  </programme>
+  <programme start="20261216212957 +0000" stop="20261216221532 +0000" channel="tv2">
+    <title>قسمت 14</title>
+    <sub-title>زیر درختان شهر</sub-title>
+    <length units="seconds">2412</length>
+  </programme>
+  <programme start="20261216205834 +0000" stop="20261216211322 +0000" channel="tv2">
+    <title>25 آذر 1405</title>
+    <sub-title>نوسان (شبکه 2)</sub-title>
+    <length units="seconds">888</length>
+  </programme>
+  <programme start="20261216205742 +0000" stop="20261216205832 +0000" channel="tv2">
+    <title>25 آذر 1405</title>
+    <sub-title>میدان</sub-title>
+    <length units="seconds">50</length>
+  </programme>
+  <programme start="20261216203002 +0000" stop="20261216205741 +0000" channel="tv2">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار 20:30 (1405)</sub-title>
+    <length units="seconds">1660</length>
+  </programme>
+  <programme start="20261216202428 +0000" stop="20261216202934 +0000" channel="tv2">
+    <title>25 آذر 1405</title>
+    <sub-title>چشم و چراغ</sub-title>
+    <length units="seconds">306</length>
+  </programme>
+  <programme start="20261216194555 +0000" stop="20261216201152 +0000" channel="tv2">
+    <title>25 آذر 1405</title>
+    <sub-title>پاورقی</sub-title>
+    <length units="seconds">1556</length>
+  </programme>
   <programme start="20261216180008 +0000" stop="20261216193532 +0000" channel="tv2">
     <title>25 آذر 1405</title>
     <sub-title>عصر خانواده</sub-title>
@@ -124,8 +194,33 @@
   <channel id="tv3">
     <display-name>channel 3</display-name>
   </channel>
-  <programme start="20261216185323 +0000" stop="20261216193825 +0000" channel="tv3">
+  <programme start="20261216222839 +0000" stop="20261216232030 +0000" channel="tv3">
     <title>25 آذر 1405</title>
+    <sub-title>پانتولیگ (فصل ششم)</sub-title>
+    <length units="seconds">2730</length>
+  </programme>
+  <programme start="20261216220004 +0000" stop="20261216221633 +0000" channel="tv3">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 22:00 (۱۴05)</sub-title>
+    <length units="seconds">988</length>
+  </programme>
+  <programme start="20261216212426 +0000" stop="20261216215410 +0000" channel="tv3">
+    <title>25 آذر 1405</title>
+    <sub-title>میداندار</sub-title>
+    <length units="seconds">1784</length>
+  </programme>
+  <programme start="20261216203359 +0000" stop="20261216211759 +0000" channel="tv3">
+    <title>قسمت 24</title>
+    <sub-title>نسخه آزمایشی</sub-title>
+    <length units="seconds">2192</length>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216201654 +0000" channel="tv3">
+    <title>حرم امام رضا -</title>
+    <sub-title>برنامه مذهبی (شبکه 3)</sub-title>
+    <length units="seconds">1014</length>
+  </programme>
+  <programme start="20261216185323 +0000" stop="20261216193825 +0000" channel="tv3">
+    <title>25 آذر 1405 - گزیده</title>
     <sub-title>بی باک</sub-title>
     <length units="seconds">2430</length>
   </programme>
@@ -165,7 +260,7 @@
     <length units="seconds">3208</length>
   </programme>
   <programme start="20261216122915 +0000" stop="20261216124137 +0000" channel="tv3">
-    <title>پیشنهاد سرآشپز کباب کوبیده مرغ</title>
+    <title>پیشنهاد سرآشپز - کباب کوبیده مرغ</title>
     <sub-title>سرآشپز</sub-title>
     <length units="seconds">742</length>
   </programme>
@@ -207,6 +302,36 @@
   <channel id="tv4">
     <display-name>channel 4</display-name>
   </channel>
+  <programme start="20261216230411 +0000" stop="20261217000255 +0000" channel="tv4">
+    <title>25 آذر 1405 - کنش فرهنگی در فضای مجازی</title>
+    <sub-title>سوره 1405</sub-title>
+    <length units="seconds">3523</length>
+  </programme>
+  <programme start="20261216221635 +0000" stop="20261216225800 +0000" channel="tv4">
+    <title>25 آذر 1405 - میز سیاحت غرب</title>
+    <sub-title>سوره 1405</sub-title>
+    <length units="seconds">2485</length>
+  </programme>
+  <programme start="20261216211216 +0000" stop="20261216221142 +0000" channel="tv4">
+    <title>25 آذر 1405 - میز وضعیت جنگی</title>
+    <sub-title>سوره 1405</sub-title>
+    <length units="seconds">3566</length>
+  </programme>
+  <programme start="20261216203110 +0000" stop="20261216210546 +0000" channel="tv4">
+    <title>گهواره تمدن - 25 آذر 1405</title>
+    <sub-title>ایران جان</sub-title>
+    <length units="seconds">2077</length>
+  </programme>
+  <programme start="20261216202229 +0000" stop="20261216202732 +0000" channel="tv4">
+    <title>25 آذر 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">301</length>
+  </programme>
+  <programme start="20261216185931 +0000" stop="20261216200749 +0000" channel="tv4">
+    <title>25 آذر 1405</title>
+    <sub-title>در مسیر اندیشه</sub-title>
+    <length units="seconds">4098</length>
+  </programme>
   <programme start="20261216180046 +0000" stop="20261216185555 +0000" channel="tv4">
     <title>25 آذر 1405</title>
     <sub-title>چرخ</sub-title>
@@ -478,6 +603,21 @@
   <channel id="nasim">
     <display-name>Nasim</display-name>
   </channel>
+  <programme start="20261216224054 +0000" stop="20261216234420 +0000" channel="nasim">
+    <title>25 آذر 1405</title>
+    <sub-title>مهمانی</sub-title>
+    <length units="seconds">3546</length>
+  </programme>
+  <programme start="20261216210555 +0000" stop="20261216223119 +0000" channel="nasim">
+    <title>25 آذر 1405</title>
+    <sub-title>کودک شو (فصل هشتم)</sub-title>
+    <length units="seconds">4884</length>
+  </programme>
+  <programme start="20261216200053 +0000" stop="20261216205141 +0000" channel="nasim">
+    <title>قسمت 4</title>
+    <sub-title>دودکش ۲</sub-title>
+    <length units="seconds">2792</length>
+  </programme>
   <programme start="20261216193340 +0000" stop="20261216194930 +0000" channel="nasim">
     <title>25 آذر 1405</title>
     <sub-title>نمک نشنال</sub-title>
@@ -506,6 +646,26 @@
   <channel id="varzesh">
     <display-name>channel varzesh</display-name>
   </channel>
+  <programme start="20261216165055 +0000" stop="20261216173901 +0000" channel="varzesh">
+    <title>لیگ برتر والیبال ، مس رفسنجان - شهرداری ارومیه</title>
+    <sub-title>لیگ برتر والیبال</sub-title>
+    <length units="seconds">2660</length>
+  </programme>
+  <programme start="20261216143110 +0000" stop="20261216160821 +0000" channel="varzesh">
+    <title>لیگ برتر هندبال، استقلال - سپاهان</title>
+    <sub-title>لیگ برتر هندبال</sub-title>
+    <length units="seconds">4938</length>
+  </programme>
+  <programme start="20261216135724 +0000" stop="20261216141430 +0000" channel="varzesh">
+    <title>25 آذر 1405</title>
+    <sub-title>فرزندان ایران</sub-title>
+    <length units="seconds">1026</length>
+  </programme>
+  <programme start="20261216100333 +0000" stop="20261216102704 +0000" channel="varzesh">
+    <title>25 آذر 1405</title>
+    <sub-title>دست اول 1405</sub-title>
+    <length units="seconds">1412</length>
+  </programme>
   <programme start="20261216075912 +0000" stop="20261216085100 +0000" channel="varzesh">
     <title>25 آذر 1405</title>
     <sub-title>کوه گشت (شبکه ورزش)</sub-title>
@@ -522,6 +682,16 @@
   <channel id="pooya">
     <display-name>channel pooya</display-name>
   </channel>
+  <programme start="20261216220010 +0000" stop="20261216222946 +0000" channel="pooya">
+    <title>25 آذر 1405</title>
+    <sub-title>شب بخیر بچه‌ ها</sub-title>
+    <length units="seconds">1776</length>
+  </programme>
+  <programme start="20261216203007 +0000" stop="20261216210006 +0000" channel="pooya">
+    <title>قهرمان یار - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (پویا)</sub-title>
+    <length units="seconds">1800</length>
+  </programme>
   <programme start="20261216195606 +0000" stop="20261216195954 +0000" channel="pooya">
     <title>بچه های ایران - 25 آذر 1405</title>
     <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
@@ -645,41 +815,67 @@
   <channel id="ifilm">
     <display-name>channel ifilm</display-name>
   </channel>
-  <programme start="20261216190056 +0000" stop="20261216194056 +0000" channel="ifilm">
-    <title>قسمت 29</title>
-    <sub-title>پریا</sub-title>
-    <length units="seconds">2174</length>
-  </programme>
-  <programme start="20261216180058 +0000" stop="20261216184849 +0000" channel="ifilm">
-    <title>قسمت 19</title>
-    <sub-title>فاصله ها</sub-title>
-    <length units="seconds">2474</length>
-  </programme>
-  <programme start="20261216170023 +0000" stop="20261216175838 +0000" channel="ifilm">
-    <title>قسمت 11</title>
-    <sub-title>خانه ما</sub-title>
-    <length units="seconds">2572</length>
-  </programme>
-  <programme start="20261216160056 +0000" stop="20261216165101 +0000" channel="ifilm">
-    <title>قسمت 7</title>
-    <sub-title>دخترم نرگس</sub-title>
-    <length units="seconds">2568</length>
-  </programme>
   <channel id="namayesh">
     <display-name>channel namayesh</display-name>
   </channel>
-  <programme start="20261216183435 +0000" stop="20261216184330 +0000" channel="namayesh">
-    <title>جانفدا - 25 آذر 1405</title>
-    <sub-title>برنامه اجتماعی (نمایش)</sub-title>
-    <length units="seconds">536</length>
-  </programme>
-  <programme start="20261216091331 +0000" stop="20261216103049 +0000" channel="namayesh">
-    <title>شیر کوهستان</title>
-    <length units="seconds">4446</length>
-  </programme>
   <channel id="tehran">
     <display-name>channel tehran</display-name>
   </channel>
+  <programme start="20261216210242 +0000" stop="20261216214610 +0000" channel="tehran">
+    <title>25 آذر 1405</title>
+    <sub-title>بچه های دیروز</sub-title>
+    <length units="seconds">2608</length>
+  </programme>
+  <programme start="20261216200128 +0000" stop="20261216205438 +0000" channel="tehran">
+    <title>25 آذر 1405</title>
+    <sub-title>تهران 20 (1405)</sub-title>
+    <length units="seconds">3190</length>
+  </programme>
+  <programme start="20261216194209 +0000" stop="20261216194957 +0000" channel="tehran">
+    <title>طرح تشدید برخورد با تخلفات میدانی شبانه - 25 آذر 1405</title>
+    <sub-title>در شهر 1405 (شبکه تهران)</sub-title>
+    <length units="seconds">466</length>
+  </programme>
+  <programme start="20261216190021 +0000" stop="20261216193715 +0000" channel="tehran">
+    <title>قسمت 25</title>
+    <sub-title>کوچه اقاقیا</sub-title>
+    <length units="seconds">1970</length>
+  </programme>
+  <programme start="20261216180058 +0000" stop="20261216182330 +0000" channel="tehran">
+    <title>25 آذر 1405</title>
+    <sub-title>حیات وحش منوجان </sub-title>
+    <length units="seconds">1352</length>
+  </programme>
+  <programme start="20261216175001 +0000" stop="20261216175700 +0000" channel="tehran">
+    <title>مشکلات اهالی محله امیریه - شهریار - 25 آذر 1405</title>
+    <sub-title>در استان تهران ۱۴۰5</sub-title>
+    <length units="seconds">420</length>
+  </programme>
+  <programme start="20261216173450 +0000" stop="20261216174523 +0000" channel="tehran">
+    <title>25 آذر 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">634</length>
+  </programme>
+  <programme start="20261216160136 +0000" stop="20261216173245 +0000" channel="tehran">
+    <title>25 آذر 1405</title>
+    <sub-title>به خانه بر می گردیم 1405</sub-title>
+    <length units="seconds">4688</length>
+  </programme>
+  <programme start="20261216150336 +0000" stop="20261216154716 +0000" channel="tehran">
+    <title>آل آقا - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (شبکه تهران)</sub-title>
+    <length units="seconds">2620</length>
+  </programme>
+  <programme start="20261216122418 +0000" stop="20261216131300 +0000" channel="tehran">
+    <title>25 آذر 1405</title>
+    <sub-title>تا نیایش 1405</sub-title>
+    <length units="seconds">2922</length>
+  </programme>
+  <programme start="20261216070059 +0000" stop="20261216090021 +0000" channel="tehran">
+    <title>25 آذر 1405</title>
+    <sub-title>سلام تهران 1405</sub-title>
+    <length units="seconds">6816</length>
+  </programme>
   <programme start="20261216062601 +0000" stop="20261216065203 +0000" channel="tehran">
     <title>25 آذر 1405</title>
     <sub-title>شهر امن</sub-title>
@@ -969,6 +1165,21 @@
   <channel id="amouzesh">
     <display-name>channel amouzesh</display-name>
   </channel>
+  <programme start="20261216235247 +0000" stop="20261216235556 +0000" channel="amouzesh">
+    <title>25 آذر 1405</title>
+    <sub-title>ترفندهای فنی</sub-title>
+    <length units="seconds">188</length>
+  </programme>
+  <programme start="20261216205936 +0000" stop="20261216215755 +0000" channel="amouzesh">
+    <title>25 آذر 1405</title>
+    <sub-title>الف تا</sub-title>
+    <length units="seconds">3199</length>
+  </programme>
+  <programme start="20261216202405 +0000" stop="20261216205306 +0000" channel="amouzesh">
+    <title>25 آذر 1405</title>
+    <sub-title>کارستون</sub-title>
+    <length units="seconds">1741</length>
+  </programme>
   <programme start="20261216194523 +0000" stop="20261216195346 +0000" channel="amouzesh">
     <title>25 آذر 1405</title>
     <sub-title>جان فدا</sub-title>
@@ -1062,6 +1273,36 @@
   <channel id="salamat">
     <display-name>channel salamat</display-name>
   </channel>
+  <programme start="20261216231906 +0000" stop="20261216235159 +0000" channel="salamat">
+    <title>25 آذر 1405</title>
+    <sub-title>راز داران </sub-title>
+    <length units="seconds">1974</length>
+  </programme>
+  <programme start="20261216225224 +0000" stop="20261216231214 +0000" channel="salamat">
+    <title>25 آذر 1405</title>
+    <sub-title>نسخه سمی</sub-title>
+    <length units="seconds">1189</length>
+  </programme>
+  <programme start="20261216220539 +0000" stop="20261216224702 +0000" channel="salamat">
+    <title>سلامتی چیست؟ - 25 آذر 1405</title>
+    <sub-title>مستند سلامت</sub-title>
+    <length units="seconds">2483</length>
+  </programme>
+  <programme start="20261216215622 +0000" stop="20261216220236 +0000" channel="salamat">
+    <title>بیمارستان ها در مسیر مصرف بهینه انرژی - 25 آذر 1405</title>
+    <sub-title>دوربین سلامت 1405</sub-title>
+    <length units="seconds">374</length>
+  </programme>
+  <programme start="20261216210558 +0000" stop="20261216215620 +0000" channel="salamat">
+    <title>25 آذر 1405</title>
+    <sub-title>حال خوب </sub-title>
+    <length units="seconds">3022</length>
+  </programme>
+  <programme start="20261216200544 +0000" stop="20261216210035 +0000" channel="salamat">
+    <title>25 آذر 1405</title>
+    <sub-title>کشیک سلامت </sub-title>
+    <length units="seconds">3290</length>
+  </programme>
   <programme start="20261216195405 +0000" stop="20261216195945 +0000" channel="salamat">
     <title>25 آذر 1405</title>
     <sub-title>جان فدا</sub-title>
@@ -1145,6 +1386,36 @@
   <channel id="ofogh">
     <display-name>Ofogh</display-name>
   </channel>
+  <programme start="20261216230101 +0000" stop="20261216235522 +0000" channel="ofogh">
+    <title>25 آذر 1405</title>
+    <sub-title>قرارگاه جنگ</sub-title>
+    <length units="seconds">3262</length>
+  </programme>
+  <programme start="20261216225331 +0000" stop="20261216230020 +0000" channel="ofogh">
+    <title>25 آذر 1405</title>
+    <sub-title>تو بگو</sub-title>
+    <length units="seconds">410</length>
+  </programme>
+  <programme start="20261216220027 +0000" stop="20261216225329 +0000" channel="ofogh">
+    <title>خواب بزرگ - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (افق)</sub-title>
+    <length units="seconds">3182</length>
+  </programme>
+  <programme start="20261216210026 +0000" stop="20261216215320 +0000" channel="ofogh">
+    <title>25 آذر 1405</title>
+    <sub-title>جهان آرا</sub-title>
+    <length units="seconds">3174</length>
+  </programme>
+  <programme start="20261216203049 +0000" stop="20261216205431 +0000" channel="ofogh">
+    <title>25 آذر 1405</title>
+    <sub-title>غیر رسمی (افق)</sub-title>
+    <length units="seconds">1422</length>
+  </programme>
+  <programme start="20261216193612 +0000" stop="20261216201500 +0000" channel="ofogh">
+    <title>قسمت 3</title>
+    <sub-title>شرایط خاص</sub-title>
+    <length units="seconds">2328</length>
+  </programme>
   <programme start="20261216185528 +0000" stop="20261216193457 +0000" channel="ofogh">
     <title>25 آذر 1405</title>
     <sub-title>مامور ویژه</sub-title>
@@ -1173,6 +1444,21 @@
   <channel id="omid">
     <display-name>Omid</display-name>
   </channel>
+  <programme start="20261216232914 +0000" stop="20261216235620 +0000" channel="omid">
+    <title>کارگاه مینیاتورهای شگفت انگیز - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (امید)</sub-title>
+    <length units="seconds">1626</length>
+  </programme>
+  <programme start="20261216203113 +0000" stop="20261216205310 +0000" channel="omid">
+    <title>25 آذر 1405</title>
+    <sub-title>رفیق</sub-title>
+    <length units="seconds">1316</length>
+  </programme>
+  <programme start="20261216194344 +0000" stop="20261216202506 +0000" channel="omid">
+    <title>افسانه زادیان نوجوان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (امید)</sub-title>
+    <length units="seconds">2482</length>
+  </programme>
   <programme start="20261216175934 +0000" stop="20261216194230 +0000" channel="omid">
     <title>آقا مدیر</title>
     <length units="seconds">6176</length>
@@ -1291,6 +1577,26 @@
   <channel id="azarbayjangharbi">
     <display-name>azarbayjangharbi</display-name>
   </channel>
+  <programme start="20261216230014 +0000" stop="20261216233043 +0000" channel="azarbayjangharbi">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (آذربایجان غربی)</sub-title>
+    <length units="seconds">1831</length>
+  </programme>
+  <programme start="20261216220009 +0000" stop="20261216224707 +0000" channel="azarbayjangharbi">
+    <title>25 آذر 1405</title>
+    <sub-title>ورثه لر</sub-title>
+    <length units="seconds">2550</length>
+  </programme>
+  <programme start="20261216203601 +0000" stop="20261216210214 +0000" channel="azarbayjangharbi">
+    <title>25 آذر 1405</title>
+    <sub-title>منظر (آذربایجان غربی)</sub-title>
+    <length units="seconds">1573</length>
+  </programme>
+  <programme start="20261216200008 +0000" stop="20261216202837 +0000" channel="azarbayjangharbi">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (آذربایجان غربی)</sub-title>
+    <length units="seconds">1709</length>
+  </programme>
   <programme start="20261216154928 +0000" stop="20261216160028 +0000" channel="azarbayjangharbi">
     <title>ایران جان -  کرمانشاه ایران - 25 آذر 1405</title>
     <sub-title>برنامه اجتماعی (آذربایجان غربی)</sub-title>
@@ -1412,6 +1718,36 @@
   <channel id="alborz">
     <display-name>alborz</display-name>
   </channel>
+  <programme start="20261216230506 +0000" stop="20261216231944 +0000" channel="alborz">
+    <title>25 آذر 1405</title>
+    <sub-title>اینجا البرزه </sub-title>
+    <length units="seconds">878</length>
+  </programme>
+  <programme start="20261216214802 +0000" stop="20261216224200 +0000" channel="alborz">
+    <title>25 آذر 1405</title>
+    <sub-title>اینجا البرزه </sub-title>
+    <length units="seconds">3237</length>
+  </programme>
+  <programme start="20261216204700 +0000" stop="20261216214800 +0000" channel="alborz">
+    <title>25 آذر 1405</title>
+    <sub-title>اینجا البرزه </sub-title>
+    <length units="seconds">3659</length>
+  </programme>
+  <programme start="20261216200010 +0000" stop="20261216203306 +0000" channel="alborz">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (البرز)</sub-title>
+    <length units="seconds">1975</length>
+  </programme>
+  <programme start="20261216190125 +0000" stop="20261216195000 +0000" channel="alborz">
+    <title>25 آذر 1405</title>
+    <sub-title>نگاه مردم (البرز)</sub-title>
+    <length units="seconds">2914</length>
+  </programme>
+  <programme start="20261216183241 +0000" stop="20261216185405 +0000" channel="alborz">
+    <title>25 آذر 1405</title>
+    <sub-title>ارسی (البرز)</sub-title>
+    <length units="seconds">1285</length>
+  </programme>
   <programme start="20261216170015 +0000" stop="20261216182155 +0000" channel="alborz">
     <title>25 آذر 1405</title>
     <sub-title>به خانه برمی گردیم</sub-title>
@@ -1440,6 +1776,31 @@
   <channel id="esfahan">
     <display-name>channel esfahan</display-name>
   </channel>
+  <programme start="20261216232153 +0000" stop="20261216235017 +0000" channel="esfahan">
+    <title>25 آذر 1405</title>
+    <sub-title>وطن من </sub-title>
+    <length units="seconds">1704</length>
+  </programme>
+  <programme start="20261216230018 +0000" stop="20261216231710 +0000" channel="esfahan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (اصفهان)</sub-title>
+    <length units="seconds">991</length>
+  </programme>
+  <programme start="20261216213507 +0000" stop="20261216215226 +0000" channel="esfahan">
+    <title>نشانی دوست - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (اصفهان)</sub-title>
+    <length units="seconds">1029</length>
+  </programme>
+  <programme start="20261216210132 +0000" stop="20261216212830 +0000" channel="esfahan">
+    <title>25 آذر 1405</title>
+    <sub-title>روستاگرد (اصفهان)</sub-title>
+    <length units="seconds">1598</length>
+  </programme>
+  <programme start="20261216200004 +0000" stop="20261216203219 +0000" channel="esfahan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (اصفهان)</sub-title>
+    <length units="seconds">1925</length>
+  </programme>
   <programme start="20261216180829 +0000" stop="20261216185334 +0000" channel="esfahan">
     <title>25 آذر 1405</title>
     <sub-title>بازتاب (اصفهان)</sub-title>
@@ -1483,15 +1844,240 @@
   <channel id="sabalan">
     <display-name>sabalan</display-name>
   </channel>
+  <programme start="20261216230003 +0000" stop="20261216232722 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت ۲۳:۰۰ (سبلان)</sub-title>
+    <length units="seconds">1639</length>
+  </programme>
+  <programme start="20261216214347 +0000" stop="20261216224449 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>خوش و بش (سبلان)</sub-title>
+    <length units="seconds">3661</length>
+  </programme>
+  <programme start="20261216204501 +0000" stop="20261216213345 +0000" channel="sabalan">
+    <title>آقای شهید ایران - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">2924</length>
+  </programme>
+  <programme start="20261216200031 +0000" stop="20261216203057 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (سبلان)</sub-title>
+    <length units="seconds">1826</length>
+  </programme>
+  <programme start="20261216190003 +0000" stop="20261216195051 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>مطالبه (سبلان)</sub-title>
+    <length units="seconds">3047</length>
+  </programme>
+  <programme start="20261216174158 +0000" stop="20261216175143 +0000" channel="sabalan">
+    <title>ایران جان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">585</length>
+  </programme>
+  <programme start="20261216163231 +0000" stop="20261216170206 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>اوشاقلار سلام (سبلان)</sub-title>
+    <length units="seconds">1774</length>
+  </programme>
+  <programme start="20261216162059 +0000" stop="20261216163005 +0000" channel="sabalan">
+    <title>ایران جان - ارتباط مستقیم کرمانشاه -25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">545</length>
+  </programme>
+  <programme start="20261216155953 +0000" stop="20261216161510 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار 16:00 </sub-title>
+    <length units="seconds">917</length>
+  </programme>
+  <programme start="20261216105953 +0000" stop="20261216111536 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار اردبیل (سبلان)</sub-title>
+    <length units="seconds">943</length>
+  </programme>
+  <programme start="20261216105029 +0000" stop="20261216105240 +0000" channel="sabalan">
+    <title>ایران جان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">130</length>
+  </programme>
+  <programme start="20261216095958 +0000" stop="20261216105022 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>ائویم قراریم (سبلان)</sub-title>
+    <length units="seconds">3024</length>
+  </programme>
+  <programme start="20261216080008 +0000" stop="20261216085052 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>تزه گون (سبلان)</sub-title>
+    <length units="seconds">3033</length>
+  </programme>
+  <programme start="20261216050445 +0000" stop="20261216052627 +0000" channel="sabalan">
+    <title>درس هایی از نهج البلاغه - 25 آذر 1405</title>
+    <sub-title>برنامه مذهبی (سبلان)</sub-title>
+    <length units="seconds">1301</length>
+  </programme>
+  <programme start="20261216044236 +0000" stop="20261216050158 +0000" channel="sabalan">
+    <title>25 آذر 1405</title>
+    <sub-title>جهان گرد (سبلان)</sub-title>
+    <length units="seconds">1162</length>
+  </programme>
+  <programme start="20261216044116 +0000" stop="20261216044226 +0000" channel="sabalan">
+    <title>ایران جان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">68</length>
+  </programme>
+  <programme start="20261216035707 +0000" stop="20261216042625 +0000" channel="sabalan">
+    <title>دلنوازان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">1757</length>
+  </programme>
+  <programme start="20261216034755 +0000" stop="20261216035226 +0000" channel="sabalan">
+    <title>ایران جان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">270</length>
+  </programme>
+  <programme start="20261216024422 +0000" stop="20261216025132 +0000" channel="sabalan">
+    <title>ایران جان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">429</length>
+  </programme>
+  <programme start="20261216020856 +0000" stop="20261216024346 +0000" channel="sabalan">
+    <title>کرمانشاه گهواره تمدن - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">2090</length>
+  </programme>
   <channel id="ilam">
     <display-name>ilam</display-name>
   </channel>
+  <programme start="20261216154734 +0000" stop="20261216155934 +0000" channel="ilam">
+    <title>ایران جان  - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (ایلام)</sub-title>
+    <length units="seconds">719</length>
+  </programme>
+  <programme start="20261216123825 +0000" stop="20261216125239 +0000" channel="ilam">
+    <title>مباحث احکام و اخلاق - 25 آذر 1405</title>
+    <sub-title>برنامه مذهبی (ایلام)</sub-title>
+    <length units="seconds">852</length>
+  </programme>
+  <programme start="20261216110120 +0000" stop="20261216115109 +0000" channel="ilam">
+    <title>25 آذر 1405</title>
+    <sub-title>بنه مال (ایلام)</sub-title>
+    <length units="seconds">2988</length>
+  </programme>
+  <programme start="20261216080043 +0000" stop="20261216085340 +0000" channel="ilam">
+    <title>25 آذر 1405</title>
+    <sub-title>شه وه کیانه </sub-title>
+    <length units="seconds">3177</length>
+  </programme>
+  <programme start="20261216063343 +0000" stop="20261216071022 +0000" channel="ilam">
+    <title>کرمانشاه گهواره تمدن - 25 آذر 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (ایلام)</sub-title>
+    <length units="seconds">2199</length>
+  </programme>
+  <programme start="20261216061229 +0000" stop="20261216062642 +0000" channel="ilam">
+    <title>مباحث احکام و اخلاق  - 25 آذر 1405</title>
+    <sub-title>برنامه مذهبی (ایلام)</sub-title>
+    <length units="seconds">854</length>
+  </programme>
+  <programme start="20261216052616 +0000" stop="20261216054825 +0000" channel="ilam">
+    <title>25 آذر 1405</title>
+    <sub-title>مناجات حضرت امیرالمومنین </sub-title>
+    <length units="seconds">1328</length>
+  </programme>
+  <programme start="20261216042311 +0000" stop="20261216052457 +0000" channel="ilam">
+    <title>25 آذر 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (ایلام)</sub-title>
+    <length units="seconds">3706</length>
+  </programme>
   <channel id="bushehr">
     <display-name>bushehr</display-name>
   </channel>
+  <programme start="20261216221025 +0000" stop="20261216231445 +0000" channel="bushehr">
+    <title>25 آذر 1405</title>
+    <sub-title>گزارش ورزشی (بوشهر)</sub-title>
+    <length units="seconds">3859</length>
+  </programme>
+  <programme start="20261216203941 +0000" stop="20261216220150 +0000" channel="bushehr">
+    <title>خروش حماسی مردم - 25 آذر 1405</title>
+    <sub-title>جنگ تحمیلی سوم</sub-title>
+    <length units="seconds">4929</length>
+  </programme>
+  <programme start="20261216200012 +0000" stop="20261216202440 +0000" channel="bushehr">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (بوشهر)</sub-title>
+    <length units="seconds">1468</length>
+  </programme>
+  <programme start="20261216183555 +0000" stop="20261216185029 +0000" channel="bushehr">
+    <title>ارتباط مستقیم کرمانشاه - 25 آذر 1405</title>
+    <sub-title>ایران جان </sub-title>
+    <length units="seconds">864</length>
+  </programme>
+  <programme start="20261216172009 +0000" stop="20261216180000 +0000" channel="bushehr">
+    <title>پارس جنوبی - نیروی زمینی</title>
+    <sub-title>لیگ آزادگان </sub-title>
+    <length units="seconds">2392</length>
+  </programme>
+  <programme start="20261216170015 +0000" stop="20261216171857 +0000" channel="bushehr">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 17:00 (بوشهر)</sub-title>
+    <length units="seconds">1121</length>
+  </programme>
+  <programme start="20261216112908 +0000" stop="20261216114410 +0000" channel="bushehr">
+    <title>25 آذر 1405</title>
+    <sub-title>پنج دری</sub-title>
+    <length units="seconds">902</length>
+  </programme>
+  <programme start="20261216102055 +0000" stop="20261216112153 +0000" channel="bushehr">
+    <title>25 آذر 1405</title>
+    <sub-title>یه خونه یه دریا</sub-title>
+    <length units="seconds">3656</length>
+  </programme>
+  <programme start="20261216100034 +0000" stop="20261216101600 +0000" channel="bushehr">
+    <title>ارتباط مستقیم کرمانشاه - 25 آذر 1405</title>
+    <sub-title>ایران جان </sub-title>
+    <length units="seconds">925</length>
+  </programme>
+  <programme start="20261216060837 +0000" stop="20261216064338 +0000" channel="bushehr">
+    <title>صهبای تسنیم - 25 آذر 1405</title>
+    <sub-title>برنامه مذهبی (بوشهر)</sub-title>
+    <length units="seconds">2101</length>
+  </programme>
+  <programme start="20261216044024 +0000" stop="20261216051511 +0000" channel="bushehr">
+    <title>25 آذر 1405</title>
+    <sub-title>ادعیه و زیارت (بوشهر)</sub-title>
+    <length units="seconds">2086</length>
+  </programme>
+  <programme start="20261216042932 +0000" stop="20261216044024 +0000" channel="bushehr">
+    <title>صبح ظهور  - 25 آذر 1405</title>
+    <sub-title>برنامه مذهبی (بوشهر)</sub-title>
+    <length units="seconds">653</length>
+  </programme>
+  <programme start="20261216025506 +0000" stop="20261216041859 +0000" channel="bushehr">
+    <title>25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (بوشهر)</sub-title>
+    <length units="seconds">5020</length>
+  </programme>
   <channel id="jahanbin">
     <display-name>jahanbin</display-name>
   </channel>
+  <programme start="20261216230318 +0000" stop="20261216231728 +0000" channel="jahanbin">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (جهانبین)</sub-title>
+    <length units="seconds">851</length>
+  </programme>
+  <programme start="20261216204631 +0000" stop="20261216215545 +0000" channel="jahanbin">
+    <title>25 آذر 1405</title>
+    <sub-title>شب های بام ایران</sub-title>
+    <length units="seconds">4153</length>
+  </programme>
+  <programme start="20261216202820 +0000" stop="20261216204003 +0000" channel="jahanbin">
+    <title>تجمعات مردمی - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (جهانبین)</sub-title>
+    <length units="seconds">702</length>
+  </programme>
+  <programme start="20261216195950 +0000" stop="20261216202817 +0000" channel="jahanbin">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (جهانبین)</sub-title>
+    <length units="seconds">1706</length>
+  </programme>
   <programme start="20261216155109 +0000" stop="20261216165000 +0000" channel="jahanbin">
     <title>25 آذر 1405</title>
     <sub-title>بچه ها سلام (جهانبین)</sub-title>
@@ -1540,9 +2126,149 @@
   <channel id="abadan">
     <display-name>abadan</display-name>
   </channel>
+  <programme start="20261216230000 +0000" stop="20261216231930 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (آبادان)</sub-title>
+    <length units="seconds">1168</length>
+  </programme>
+  <programme start="20261216220030 +0000" stop="20261216225525 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>شب های اروند (آبادان)</sub-title>
+    <length units="seconds">3294</length>
+  </programme>
+  <programme start="20261216204430 +0000" stop="20261216213351 +0000" channel="abadan">
+    <title>خروش حماسی مردم - 25 آذر 1405</title>
+    <sub-title>جنگ تحمیلی سوم</sub-title>
+    <length units="seconds">2961</length>
+  </programme>
+  <programme start="20261216200008 +0000" stop="20261216201109 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (آبادان)</sub-title>
+    <length units="seconds">662</length>
+  </programme>
+  <programme start="20261216185955 +0000" stop="20261216195441 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>ساعه خیر (آبادان)</sub-title>
+    <length units="seconds">3285</length>
+  </programme>
+  <programme start="20261216170010 +0000" stop="20261216172201 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 17:00 (آبادان)</sub-title>
+    <length units="seconds">1311</length>
+  </programme>
+  <programme start="20261216124543 +0000" stop="20261216130054 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>مثلث</sub-title>
+    <length units="seconds">911</length>
+  </programme>
+  <programme start="20261216111622 +0000" stop="20261216115318 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>ایرانگرد (آبادان)</sub-title>
+    <length units="seconds">2215</length>
+  </programme>
+  <programme start="20261216100051 +0000" stop="20261216110150 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>خونه آفتابی (آبادان)</sub-title>
+    <length units="seconds">3657</length>
+  </programme>
+  <programme start="20261216071014 +0000" stop="20261216080053 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>صبح اروند</sub-title>
+    <length units="seconds">3036</length>
+  </programme>
+  <programme start="20261216060734 +0000" stop="20261216063409 +0000" channel="abadan">
+    <title>گنج رنج  - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (آبادان)</sub-title>
+    <length units="seconds">1594</length>
+  </programme>
+  <programme start="20261216050122 +0000" stop="20261216053259 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>حدیث سرو (آبادان)</sub-title>
+    <length units="seconds">1896</length>
+  </programme>
+  <programme start="20261216040136 +0000" stop="20261216045450 +0000" channel="abadan">
+    <title>ساعت 6 به وقت واشنگتن - 25 آذر 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (آبادان)</sub-title>
+    <length units="seconds">3193</length>
+  </programme>
+  <programme start="20261216032901 +0000" stop="20261216035510 +0000" channel="abadan">
+    <title>جاسوسان صنعتی - 25 آذر 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (آبادان)</sub-title>
+    <length units="seconds">1568</length>
+  </programme>
+  <programme start="20261216015742 +0000" stop="20261216021830 +0000" channel="abadan">
+    <title>25 آذر 1405</title>
+    <sub-title>شرح پریشانی (آبادان)</sub-title>
+    <length units="seconds">1247</length>
+  </programme>
   <channel id="khorasanrazavi">
     <display-name>Khorasan Razavi</display-name>
   </channel>
+  <programme start="20261216230745 +0000" stop="20261216233826 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>قاب هنر (خراسان رضوی)</sub-title>
+    <length units="seconds">1842</length>
+  </programme>
+  <programme start="20261216230036 +0000" stop="20261216230618 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (خراسان رضوی)</sub-title>
+    <length units="seconds">342</length>
+  </programme>
+  <programme start="20261216224515 +0000" stop="20261216230028 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>گزارش 5</sub-title>
+    <length units="seconds">914</length>
+  </programme>
+  <programme start="20261216223815 +0000" stop="20261216224514 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>روایت مردم</sub-title>
+    <length units="seconds">420</length>
+  </programme>
+  <programme start="20261216210734 +0000" stop="20261216223239 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>شب شرقی</sub-title>
+    <length units="seconds">5104</length>
+  </programme>
+  <programme start="20261216203042 +0000" stop="20261216210052 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>گفتگوی ویژه خبری</sub-title>
+    <length units="seconds">1810</length>
+  </programme>
+  <programme start="20261216195956 +0000" stop="20261216202532 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20</sub-title>
+    <length units="seconds">1536</length>
+  </programme>
+  <programme start="20261216190056 +0000" stop="20261216194754 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>فرکانس</sub-title>
+    <length units="seconds">2818</length>
+  </programme>
+  <programme start="20261216174411 +0000" stop="20261216183336 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>ره بر</sub-title>
+    <length units="seconds">2966</length>
+  </programme>
+  <programme start="20261216155957 +0000" stop="20261216161613 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 16:00 (خراسان رضوی)</sub-title>
+    <length units="seconds">976</length>
+  </programme>
+  <programme start="20261216120036 +0000" stop="20261216130518 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>تا آسمان (خراسان رضوی)</sub-title>
+    <length units="seconds">3882</length>
+  </programme>
+  <programme start="20261216105241 +0000" stop="20261216110132 +0000" channel="khorasanrazavi">
+    <title>کرمانشاه - 25 آذر 1405</title>
+    <sub-title>ایران جان (خراسان رضوی)</sub-title>
+    <length units="seconds">532</length>
+  </programme>
+  <programme start="20261216100114 +0000" stop="20261216105014 +0000" channel="khorasanrazavi">
+    <title>25 آذر 1405</title>
+    <sub-title>پزشک شما (خراسان رضوی)</sub-title>
+    <length units="seconds">2940</length>
+  </programme>
   <programme start="20261216080315 +0000" stop="20261216085855 +0000" channel="khorasanrazavi">
     <title>25 آذر 1405</title>
     <sub-title>خانواده خراسانی </sub-title>
@@ -1556,6 +2282,26 @@
   <channel id="atrak">
     <display-name>atrak</display-name>
   </channel>
+  <programme start="20261216225957 +0000" stop="20261216231450 +0000" channel="atrak">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (اترک)</sub-title>
+    <length units="seconds">892</length>
+  </programme>
+  <programme start="20261216203114 +0000" stop="20261216211441 +0000" channel="atrak">
+    <title>25 آذر 1405</title>
+    <sub-title>ملت بیدارتر</sub-title>
+    <length units="seconds">2608</length>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216202511 +0000" channel="atrak">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (اترک)</sub-title>
+    <length units="seconds">1511</length>
+  </programme>
+  <programme start="20261216190035 +0000" stop="20261216194948 +0000" channel="atrak">
+    <title>25 آذر 1405</title>
+    <sub-title>شبهای اترک (اترک)</sub-title>
+    <length units="seconds">2953</length>
+  </programme>
   <programme start="20261216111949 +0000" stop="20261216112652 +0000" channel="atrak">
     <title>25 آذر 1405</title>
     <sub-title>انعکاس (اترک)</sub-title>
@@ -1584,6 +2330,21 @@
   <channel id="khalijefars">
     <display-name>persian gulf channel</display-name>
   </channel>
+  <programme start="20261216230006 +0000" stop="20261216231252 +0000" channel="khalijefars">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (خلیج فارس)</sub-title>
+    <length units="seconds">766</length>
+  </programme>
+  <programme start="20261216205638 +0000" stop="20261216215607 +0000" channel="khalijefars">
+    <title>25 آذر 1405</title>
+    <sub-title>شو بندر (خلیج فارس)</sub-title>
+    <length units="seconds">3568</length>
+  </programme>
+  <programme start="20261216200039 +0000" stop="20261216202453 +0000" channel="khalijefars">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (خلیج فارس)</sub-title>
+    <length units="seconds">1453</length>
+  </programme>
   <programme start="20261216191523 +0000" stop="20261216194421 +0000" channel="khalijefars">
     <title>25 آذر 1405</title>
     <sub-title>گیراش (خلیج فارس)</sub-title>
@@ -1627,6 +2388,36 @@
   <channel id="khoozestan">
     <display-name>IRIB Khoozestan</display-name>
   </channel>
+  <programme start="20261216183002 +0000" stop="20261216184200 +0000" channel="khoozestan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 18:30 (خوزستان)</sub-title>
+    <length units="seconds">716</length>
+  </programme>
+  <programme start="20261216175135 +0000" stop="20261216181855 +0000" channel="khoozestan">
+    <title>میدان یار - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (خوزستان)</sub-title>
+    <length units="seconds">1640</length>
+  </programme>
+  <programme start="20261216165959 +0000" stop="20261216172239 +0000" channel="khoozestan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 17:00 (خوزستان)</sub-title>
+    <length units="seconds">1361</length>
+  </programme>
+  <programme start="20261216120138 +0000" stop="20261216120800 +0000" channel="khoozestan">
+    <title>25 آذر 1405</title>
+    <sub-title>رایحه</sub-title>
+    <length units="seconds">383</length>
+  </programme>
+  <programme start="20261216092659 +0000" stop="20261216095800 +0000" channel="khoozestan">
+    <title>25 آذر 1405</title>
+    <sub-title>رنگین کمان (خوزستان)</sub-title>
+    <length units="seconds">1862</length>
+  </programme>
+  <programme start="20261216082752 +0000" stop="20261216092405 +0000" channel="khoozestan">
+    <title>25 آذر 1405</title>
+    <sub-title>فردا ساز </sub-title>
+    <length units="seconds">3373</length>
+  </programme>
   <programme start="20261216080240 +0000" stop="20261216082220 +0000" channel="khoozestan">
     <title>25 آذر 1405</title>
     <sub-title>ثمرقند</sub-title>
@@ -1673,9 +2464,114 @@
   <channel id="semnan">
     <display-name>channel semnan</display-name>
   </channel>
+  <programme start="20261216225959 +0000" stop="20261216233520 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت ۲۳:۰۰ (سمنان)</sub-title>
+    <length units="seconds">2121</length>
+  </programme>
+  <programme start="20261216221105 +0000" stop="20261216225042 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>گفتمان هفته (سمنان)</sub-title>
+    <length units="seconds">2376</length>
+  </programme>
+  <programme start="20261216205402 +0000" stop="20261216215127 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>شب نشینی (سمنان)</sub-title>
+    <length units="seconds">3445</length>
+  </programme>
+  <programme start="20261216195959 +0000" stop="20261216202716 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (سمنان)</sub-title>
+    <length units="seconds">1637</length>
+  </programme>
+  <programme start="20261216192024 +0000" stop="20261216194544 +0000" channel="semnan">
+    <title>مستند حاج رمضان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سمنان)</sub-title>
+    <length units="seconds">1520</length>
+  </programme>
+  <programme start="20261216185107 +0000" stop="20261216192021 +0000" channel="semnan">
+    <title>میدان یار - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سمنان)</sub-title>
+    <length units="seconds">1754</length>
+  </programme>
+  <programme start="20261216183349 +0000" stop="20261216184542 +0000" channel="semnan">
+    <title>اجتماع مردم در شب های اقتدار - 25 آذر 1405</title>
+    <sub-title>جنگ تحمیلی سوم</sub-title>
+    <length units="seconds">714</length>
+  </programme>
+  <programme start="20261216164500 +0000" stop="20261216170049 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 16:45 (سمنان)</sub-title>
+    <length units="seconds">948</length>
+  </programme>
+  <programme start="20261216085402 +0000" stop="20261216093334 +0000" channel="semnan">
+    <title>ریشه در سنگ - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سمنان)</sub-title>
+    <length units="seconds">2371</length>
+  </programme>
+  <programme start="20261216080139 +0000" stop="20261216084724 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>یه صبح تازه</sub-title>
+    <length units="seconds">2745</length>
+  </programme>
+  <programme start="20261216060152 +0000" stop="20261216070200 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>ترتیل قرآن کریم (سمنان)</sub-title>
+    <length units="seconds">3608</length>
+  </programme>
+  <programme start="20261216051507 +0000" stop="20261216054740 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>تا فلق (سمنان)</sub-title>
+    <length units="seconds">1953</length>
+  </programme>
+  <programme start="20261216044934 +0000" stop="20261216051344 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>چراغ محله (سمنان)</sub-title>
+    <length units="seconds">1451</length>
+  </programme>
+  <programme start="20261216030018 +0000" stop="20261216042359 +0000" channel="semnan">
+    <title>سفرنامه عراق عجم - 25 آذر 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (سمنان)</sub-title>
+    <length units="seconds">5021</length>
+  </programme>
+  <programme start="20261216001818 +0000" stop="20261216011504 +0000" channel="semnan">
+    <title>25 آذر 1405</title>
+    <sub-title>برنامه طبیعت و حیات وحش (سمنان)</sub-title>
+    <length units="seconds">3406</length>
+  </programme>
   <channel id="hamoon">
     <display-name>hamoon</display-name>
   </channel>
+  <programme start="20261216225839 +0000" stop="20261216231720 +0000" channel="hamoon">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (هامون)</sub-title>
+    <length units="seconds">1121</length>
+  </programme>
+  <programme start="20261216205434 +0000" stop="20261216214423 +0000" channel="hamoon">
+    <title>25 آذر 1405</title>
+    <sub-title>مهرآباد (هامون)</sub-title>
+    <length units="seconds">2953</length>
+  </programme>
+  <programme start="20261216195946 +0000" stop="20261216203000 +0000" channel="hamoon">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (هامون)</sub-title>
+    <length units="seconds">1814</length>
+  </programme>
+  <programme start="20261216185921 +0000" stop="20261216191615 +0000" channel="hamoon">
+    <title>25 آذر 1405</title>
+    <sub-title>خبر هامون</sub-title>
+    <length units="seconds">1014</length>
+  </programme>
+  <programme start="20261216162853 +0000" stop="20261216164803 +0000" channel="hamoon">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 16:30 (هامون)</sub-title>
+    <length units="seconds">1150</length>
+  </programme>
+  <programme start="20261216150033 +0000" stop="20261216155412 +0000" channel="hamoon">
+    <title>25 آذر 1405</title>
+    <sub-title>مهر هنکین </sub-title>
+    <length units="seconds">3195</length>
+  </programme>
   <programme start="20261216111528 +0000" stop="20261216112207 +0000" channel="hamoon">
     <title>25 آذر 1405</title>
     <sub-title>تلاوت قرآن (هامون)</sub-title>
@@ -1704,6 +2600,31 @@
   <channel id="fars">
     <display-name>channel fars</display-name>
   </channel>
+  <programme start="20261216225920 +0000" stop="20261216232251 +0000" channel="fars">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (فارس)</sub-title>
+    <length units="seconds">1412</length>
+  </programme>
+  <programme start="20261216211152 +0000" stop="20261216221342 +0000" channel="fars">
+    <title>فارس ایران - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (فارس)</sub-title>
+    <length units="seconds">3710</length>
+  </programme>
+  <programme start="20261216204521 +0000" stop="20261216205530 +0000" channel="fars">
+    <title>سخنرانی رئیس جمهور  در سفر به استان فارس- 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (فارس)</sub-title>
+    <length units="seconds">608</length>
+  </programme>
+  <programme start="20261216195946 +0000" stop="20261216203542 +0000" channel="fars">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (فارس)</sub-title>
+    <length units="seconds">2156</length>
+  </programme>
+  <programme start="20261216183047 +0000" stop="20261216185601 +0000" channel="fars">
+    <title>سخنرانی ریاست محترم جمهور در جلسه شورای استان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (فارس)</sub-title>
+    <length units="seconds">1514</length>
+  </programme>
   <programme start="20261216180722 +0000" stop="20261216182118 +0000" channel="fars">
     <title>25 آذر 1405</title>
     <sub-title>روایت خانه</sub-title>
@@ -1747,9 +2668,114 @@
   <channel id="qazvin">
     <display-name>qazvin</display-name>
   </channel>
+  <programme start="20261216230007 +0000" stop="20261216232829 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (قزوین)</sub-title>
+    <length units="seconds">1701</length>
+  </programme>
+  <programme start="20261216222839 +0000" stop="20261216224315 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>در شهر (قزوین)</sub-title>
+    <length units="seconds">876</length>
+  </programme>
+  <programme start="20261216211644 +0000" stop="20261216221533 +0000" channel="qazvin">
+    <title>اجتماع مردمی - 25 آذر 1405</title>
+    <sub-title>جنگ تحمیلی سوم</sub-title>
+    <length units="seconds">3529</length>
+  </programme>
+  <programme start="20261216203400 +0000" stop="20261216211015 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>گفتگوی ویژه خبری (قزوین)</sub-title>
+    <length units="seconds">2174</length>
+  </programme>
+  <programme start="20261216200009 +0000" stop="20261216202844 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (قزوین)</sub-title>
+    <length units="seconds">1713</length>
+  </programme>
+  <programme start="20261216181859 +0000" stop="20261216192623 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>خانه مهر</sub-title>
+    <length units="seconds">4044</length>
+  </programme>
+  <programme start="20261216155827 +0000" stop="20261216172149 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>رقابت (قزوین)</sub-title>
+    <length units="seconds">5000</length>
+  </programme>
+  <programme start="20261216070059 +0000" stop="20261216080536 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>صبح نو </sub-title>
+    <length units="seconds">3876</length>
+  </programme>
+  <programme start="20261216063020 +0000" stop="20261216065610 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>زندگی سلام (قزوین)</sub-title>
+    <length units="seconds">1549</length>
+  </programme>
+  <programme start="20261216045631 +0000" stop="20261216053310 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>تلاوت نور</sub-title>
+    <length units="seconds">2198</length>
+  </programme>
+  <programme start="20261216035801 +0000" stop="20261216044651 +0000" channel="qazvin">
+    <title>مستند سیاره زمین - 25 آذر 1405</title>
+    <sub-title>برنامه طبیعت و حیات وحش (قزوین)</sub-title>
+    <length units="seconds">2929</length>
+  </programme>
+  <programme start="20261216034702 +0000" stop="20261216035736 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>ده دقیقه (قزوین)</sub-title>
+    <length units="seconds">633</length>
+  </programme>
+  <programme start="20261216021514 +0000" stop="20261216024733 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>دل افروزان (قزوین)</sub-title>
+    <length units="seconds">1939</length>
+  </programme>
+  <programme start="20261216015832 +0000" stop="20261216020816 +0000" channel="qazvin">
+    <title>25 آذر 1405</title>
+    <sub-title>چگونه ساخته شده (قزوین)</sub-title>
+    <length units="seconds">584</length>
+  </programme>
+  <programme start="20261216012530 +0000" stop="20261216015809 +0000" channel="qazvin">
+    <title>مستند ایران شیراز - 25 آذر 1405</title>
+    <sub-title>برنامه فرهنگی و هنری (قزوین)</sub-title>
+    <length units="seconds">1958</length>
+  </programme>
   <channel id="noor">
     <display-name>noor</display-name>
   </channel>
+  <programme start="20261216225954 +0000" stop="20261216232205 +0000" channel="noor">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت ۲۳:۰۰ (قم)</sub-title>
+    <length units="seconds">1330</length>
+  </programme>
+  <programme start="20261216220546 +0000" stop="20261216225012 +0000" channel="noor">
+    <title>25 آذر 1405</title>
+    <sub-title>پلاک 16 (نور)</sub-title>
+    <length units="seconds">2667</length>
+  </programme>
+  <programme start="20261216212206 +0000" stop="20261216220030 +0000" channel="noor">
+    <title>مردم در میدان - 25 آذر 1405</title>
+    <sub-title>جنگ تحمیلی سوم</sub-title>
+    <length units="seconds">2303</length>
+  </programme>
+  <programme start="20261216203633 +0000" stop="20261216210137 +0000" channel="noor">
+    <title>25 آذر 1405</title>
+    <sub-title>مثبت انرژی (نور)</sub-title>
+    <length units="seconds">1505</length>
+  </programme>
+  <programme start="20261216201704 +0000" stop="20261216203605 +0000" channel="noor">
+    <title>25 آذر 1405</title>
+    <sub-title>گفتگوی ویژه خبری (نور)</sub-title>
+    <length units="seconds">1141</length>
+  </programme>
+  <programme start="20261216195955 +0000" stop="20261216201656 +0000" channel="noor">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00</sub-title>
+    <length units="seconds">1021</length>
+  </programme>
   <programme start="20261216174241 +0000" stop="20261216175508 +0000" channel="noor">
     <title>25 آذر 1405</title>
     <sub-title>جان های عاشق (نور)</sub-title>
@@ -1803,6 +2829,36 @@
   <channel id="aflak">
     <display-name>aflak channel</display-name>
   </channel>
+  <programme start="20261216230009 +0000" stop="20261216233159 +0000" channel="aflak">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (لرستان)</sub-title>
+    <length units="seconds">1910</length>
+  </programme>
+  <programme start="20261216215226 +0000" stop="20261216221626 +0000" channel="aflak">
+    <title>25 آذر 1405</title>
+    <sub-title>شو نشینی</sub-title>
+    <length units="seconds">1440</length>
+  </programme>
+  <programme start="20261216200021 +0000" stop="20261216203216 +0000" channel="aflak">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (لرستان)</sub-title>
+    <length units="seconds">1914</length>
+  </programme>
+  <programme start="20261216170020 +0000" stop="20261216171721 +0000" channel="aflak">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 17:00 (لرستان)</sub-title>
+    <length units="seconds">1021</length>
+  </programme>
+  <programme start="20261216155914 +0000" stop="20261216165233 +0000" channel="aflak">
+    <title>بیست و پنج - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (لرستان)</sub-title>
+    <length units="seconds">3199</length>
+  </programme>
+  <programme start="20261216123056 +0000" stop="20261216124559 +0000" channel="aflak">
+    <title>25 آذر 1405</title>
+    <sub-title>سند افتخار (لرستان)</sub-title>
+    <length units="seconds">903</length>
+  </programme>
   <programme start="20261216112211 +0000" stop="20261216115139 +0000" channel="aflak">
     <title>بخش سوم - آیین اختتامیه جشنواره ملی کارینو  - 25 آذر 1405</title>
     <sub-title>برنامه اجتماعی (لرستان)</sub-title>
@@ -1841,6 +2897,36 @@
   <channel id="kerman">
     <display-name>kerman</display-name>
   </channel>
+  <programme start="20261216222822 +0000" stop="20261216231122 +0000" channel="kerman">
+    <title>25 آذر 1405</title>
+    <sub-title>گفتگوی ویژه (کرمان)</sub-title>
+    <length units="seconds">2580</length>
+  </programme>
+  <programme start="20261216215937 +0000" stop="20261216221419 +0000" channel="kerman">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 22:00 (کرمان)</sub-title>
+    <length units="seconds">882</length>
+  </programme>
+  <programme start="20261216210105 +0000" stop="20261216215119 +0000" channel="kerman">
+    <title>25 آذر 1405</title>
+    <sub-title>شب های کرمان (کرمان)</sub-title>
+    <length units="seconds">3013</length>
+  </programme>
+  <programme start="20261216200003 +0000" stop="20261216202716 +0000" channel="kerman">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (کرمان)</sub-title>
+    <length units="seconds">1634</length>
+  </programme>
+  <programme start="20261216171754 +0000" stop="20261216174508 +0000" channel="kerman">
+    <title>داستان آینده - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (کرمان)</sub-title>
+    <length units="seconds">1635</length>
+  </programme>
+  <programme start="20261216164501 +0000" stop="20261216165754 +0000" channel="kerman">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت ۱۶:۴۵ (کرمان)</sub-title>
+    <length units="seconds">773</length>
+  </programme>
   <programme start="20261216115415 +0000" stop="20261216122421 +0000" channel="kerman">
     <title>حجت السلام والمسلمین نظری منفرد - 25 آذر 1405</title>
     <sub-title>سخنرانی (کرمان)</sub-title>
@@ -1874,6 +2960,26 @@
   <channel id="zagros">
     <display-name>zagros</display-name>
   </channel>
+  <programme start="20261216230008 +0000" stop="20261216232417 +0000" channel="zagros">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (زاگرس)</sub-title>
+    <length units="seconds">1450</length>
+  </programme>
+  <programme start="20261216210534 +0000" stop="20261216215930 +0000" channel="zagros">
+    <title>تجمعات مردمی - 25 آذر 1405</title>
+    <sub-title>ایران جان</sub-title>
+    <length units="seconds">3236</length>
+  </programme>
+  <programme start="20261216200907 +0000" stop="20261216203917 +0000" channel="zagros">
+    <title>استاندار - 25 آذر 1405</title>
+    <sub-title>ایران جان</sub-title>
+    <length units="seconds">1810</length>
+  </programme>
+  <programme start="20261216193003 +0000" stop="20261216195917 +0000" channel="zagros">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 19:30 (زاگرس)</sub-title>
+    <length units="seconds">1754</length>
+  </programme>
   <programme start="20261216175317 +0000" stop="20261216183330 +0000" channel="zagros">
     <title>گهواره تمدن - 25 آذر 1405</title>
     <sub-title>برنامه سیاسی و تاریخی (زاگرس)</sub-title>
@@ -1937,6 +3043,36 @@
   <channel id="dena">
     <display-name>dena</display-name>
   </channel>
+  <programme start="20261216230018 +0000" stop="20261216231534 +0000" channel="dena">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23 (دنا)</sub-title>
+    <length units="seconds">916</length>
+  </programme>
+  <programme start="20261216211548 +0000" stop="20261216221807 +0000" channel="dena">
+    <title>25 آذر 1405</title>
+    <sub-title>شویل دنا</sub-title>
+    <length units="seconds">3739</length>
+  </programme>
+  <programme start="20261216204511 +0000" stop="20261216210241 +0000" channel="dena">
+    <title>تجمعات مردمی - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (دنا)</sub-title>
+    <length units="seconds">1049</length>
+  </programme>
+  <programme start="20261216195953 +0000" stop="20261216202021 +0000" channel="dena">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (دنا)</sub-title>
+    <length units="seconds">1229</length>
+  </programme>
+  <programme start="20261216164513 +0000" stop="20261216170054 +0000" channel="dena">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 16:45 (دنا)</sub-title>
+    <length units="seconds">940</length>
+  </programme>
+  <programme start="20261216132246 +0000" stop="20261216135410 +0000" channel="dena">
+    <title>مستند هورامان - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (دنا)</sub-title>
+    <length units="seconds">1883</length>
+  </programme>
   <programme start="20261216111534 +0000" stop="20261216114537 +0000" channel="dena">
     <title>25 آذر 1405</title>
     <sub-title>درس گفتار (دنا)</sub-title>
@@ -1970,9 +3106,104 @@
   <channel id="kish">
     <display-name>kish</display-name>
   </channel>
+  <programme start="20261216230009 +0000" stop="20261216231256 +0000" channel="kish">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (کیش)</sub-title>
+    <length units="seconds">766</length>
+  </programme>
+  <programme start="20261216200122 +0000" stop="20261216202256 +0000" channel="kish">
+    <title>25 آذر 1405</title>
+    <sub-title>خبر مشروح کیش</sub-title>
+    <length units="seconds">1293</length>
+  </programme>
+  <programme start="20261216191939 +0000" stop="20261216194942 +0000" channel="kish">
+    <title>فراز - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (کیش)</sub-title>
+    <length units="seconds">1803</length>
+  </programme>
+  <programme start="20261216175102 +0000" stop="20261216182531 +0000" channel="kish">
+    <title>ربات های جنگی - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (کیش)</sub-title>
+    <length units="seconds">2068</length>
+  </programme>
+  <programme start="20261216164738 +0000" stop="20261216170719 +0000" channel="kish">
+    <title>مستند سپیده - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (کیش)</sub-title>
+    <length units="seconds">1181</length>
+  </programme>
+  <programme start="20261216105105 +0000" stop="20261216113755 +0000" channel="kish">
+    <title>25 آذر 1405</title>
+    <sub-title>کیش و زندگی (کیش)</sub-title>
+    <length units="seconds">2808</length>
+  </programme>
+  <programme start="20261216090113 +0000" stop="20261216095806 +0000" channel="kish">
+    <title>25 آذر 1405</title>
+    <sub-title>کیشانه (کیش)</sub-title>
+    <length units="seconds">3413</length>
+  </programme>
+  <programme start="20261216083014 +0000" stop="20261216085821 +0000" channel="kish">
+    <title>25 آذر 1405</title>
+    <sub-title>صدای جزیره (کیش)</sub-title>
+    <length units="seconds">1687</length>
+  </programme>
+  <programme start="20261216060512 +0000" stop="20261216061517 +0000" channel="kish">
+    <title>25 آذر 1405</title>
+    <sub-title>دعای عهد (کیش)</sub-title>
+    <length units="seconds">606</length>
+  </programme>
+  <programme start="20261216052849 +0000" stop="20261216055346 +0000" channel="kish">
+    <title>25 آذر 1405</title>
+    <sub-title>تلاوت قرآن (کیش)</sub-title>
+    <length units="seconds">1498</length>
+  </programme>
+  <programme start="20261216044956 +0000" stop="20261216050552 +0000" channel="kish">
+    <title>25 آذر 1405</title>
+    <sub-title>حدیث کساء (کیش)</sub-title>
+    <length units="seconds">956</length>
+  </programme>
+  <programme start="20261216043632 +0000" stop="20261216044720 +0000" channel="kish">
+    <title>جهانگرد - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (کیش)</sub-title>
+    <length units="seconds">647</length>
+  </programme>
   <channel id="sabz">
     <display-name>sabz</display-name>
   </channel>
+  <programme start="20261216230001 +0000" stop="20261216232500 +0000" channel="sabz">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (سبز)</sub-title>
+    <length units="seconds">1499</length>
+  </programme>
+  <programme start="20261216213123 +0000" stop="20261216222722 +0000" channel="sabz">
+    <title>25 آذر 1405</title>
+    <sub-title>حرف حساب </sub-title>
+    <length units="seconds">3359</length>
+  </programme>
+  <programme start="20261216210039 +0000" stop="20261216212246 +0000" channel="sabz">
+    <title>تجمعات مردمی - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبز)</sub-title>
+    <length units="seconds">1328</length>
+  </programme>
+  <programme start="20261216200005 +0000" stop="20261216205552 +0000" channel="sabz">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 </sub-title>
+    <length units="seconds">3346</length>
+  </programme>
+  <programme start="20261216162815 +0000" stop="20261216165030 +0000" channel="sabz">
+    <title>ایران جان - استان  کرمانشاه -  25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (سبز)</sub-title>
+    <length units="seconds">1336</length>
+  </programme>
+  <programme start="20261216155953 +0000" stop="20261216161537 +0000" channel="sabz">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 16:00 </sub-title>
+    <length units="seconds">944</length>
+  </programme>
+  <programme start="20261216150018 +0000" stop="20261216154627 +0000" channel="sabz">
+    <title>25 آذر 1405</title>
+    <sub-title>یه آسمون ستاره</sub-title>
+    <length units="seconds">2769</length>
+  </programme>
   <programme start="20261216111127 +0000" stop="20261216113022 +0000" channel="sabz">
     <title>25 آذر 1405</title>
     <sub-title>نورانا چاغ لار </sub-title>
@@ -2001,15 +3232,165 @@
   <channel id="baran">
     <display-name>Baran Channel</display-name>
   </channel>
+  <programme start="20261216230023 +0000" stop="20261216232613 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (باران)</sub-title>
+    <length units="seconds">1550</length>
+  </programme>
+  <programme start="20261216214928 +0000" stop="20261216224820 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>باید برخاست</sub-title>
+    <length units="seconds">3532</length>
+  </programme>
+  <programme start="20261216212434 +0000" stop="20261216214441 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>لوجنک (باران)</sub-title>
+    <length units="seconds">1206</length>
+  </programme>
+  <programme start="20261216205904 +0000" stop="20261216211503 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>مدیریت مصرف برق </sub-title>
+    <length units="seconds">958</length>
+  </programme>
+  <programme start="20261216200005 +0000" stop="20261216203722 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (باران)</sub-title>
+    <length units="seconds">2238</length>
+  </programme>
+  <programme start="20261216114459 +0000" stop="20261216115641 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>حدیث کسا (باران)</sub-title>
+    <length units="seconds">702</length>
+  </programme>
+  <programme start="20261216110509 +0000" stop="20261216111937 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>گیل پخت (باران)</sub-title>
+    <length units="seconds">868</length>
+  </programme>
+  <programme start="20261216095613 +0000" stop="20261216105129 +0000" channel="baran">
+    <title>آیین تجلیل از نخبگان علمی برتر - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (باران)</sub-title>
+    <length units="seconds">3294</length>
+  </programme>
+  <programme start="20261216092153 +0000" stop="20261216094812 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>گیله وا</sub-title>
+    <length units="seconds">1578</length>
+  </programme>
+  <programme start="20261216085204 +0000" stop="20261216091653 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>برنامه کودک (باران)</sub-title>
+    <length units="seconds">1490</length>
+  </programme>
+  <programme start="20261216072939 +0000" stop="20261216084508 +0000" channel="baran">
+    <title>25 آذر 1405</title>
+    <sub-title>صبح تازه</sub-title>
+    <length units="seconds">4528</length>
+  </programme>
   <channel id="kordestan">
     <display-name>kordestan channel</display-name>
   </channel>
   <channel id="taban">
     <display-name>taban</display-name>
   </channel>
+  <programme start="20261216225959 +0000" stop="20261216231946 +0000" channel="taban">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (یزد)</sub-title>
+    <length units="seconds">1188</length>
+  </programme>
+  <programme start="20261216210115 +0000" stop="20261216223700 +0000" channel="taban">
+    <title>25 آذر 1405</title>
+    <sub-title>رصد (یزد)</sub-title>
+    <length units="seconds">5745</length>
+  </programme>
+  <programme start="20261216195957 +0000" stop="20261216202442 +0000" channel="taban">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (یزد)</sub-title>
+    <length units="seconds">1487</length>
+  </programme>
+  <programme start="20261216172901 +0000" stop="20261216174500 +0000" channel="taban">
+    <title>ایران جان - استان کرمانشاه - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (یزد)</sub-title>
+    <length units="seconds">958</length>
+  </programme>
+  <programme start="20261216110810 +0000" stop="20261216113649 +0000" channel="taban">
+    <title>پدر امت - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (یزد)</sub-title>
+    <length units="seconds">1719</length>
+  </programme>
+  <programme start="20261216110002 +0000" stop="20261216110212 +0000" channel="taban">
+    <title>25 آذر 1405</title>
+    <sub-title>خبر 120 ثانیه</sub-title>
+    <length units="seconds">133</length>
+  </programme>
+  <programme start="20261216102719 +0000" stop="20261216105109 +0000" channel="taban">
+    <title>25 آذر 1405</title>
+    <sub-title>پزشک شما (یزد)</sub-title>
+    <length units="seconds">1431</length>
+  </programme>
+  <programme start="20261216080118 +0000" stop="20261216082441 +0000" channel="taban">
+    <title>25 آذر 1405</title>
+    <sub-title>صبح و زندگی (یزد)</sub-title>
+    <length units="seconds">1401</length>
+  </programme>
+  <programme start="20261216061411 +0000" stop="20261216064556 +0000" channel="taban">
+    <title>آزمایشگران - 25 آذر 1405</title>
+    <sub-title>برنامه علمی (یزد)</sub-title>
+    <length units="seconds">1905</length>
+  </programme>
+  <programme start="20261216060349 +0000" stop="20261216060850 +0000" channel="taban">
+    <title>25 آذر 1405</title>
+    <sub-title>آن روزها (یزد)</sub-title>
+    <length units="seconds">300</length>
+  </programme>
+  <programme start="20261216052454 +0000" stop="20261216053328 +0000" channel="taban">
+    <title>25 آذر 1405</title>
+    <sub-title>دعای عهد (یزد)</sub-title>
+    <length units="seconds">514</length>
+  </programme>
+  <programme start="20261216041311 +0000" stop="20261216050452 +0000" channel="taban">
+    <title>رهنما - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (یزد)</sub-title>
+    <length units="seconds">3099</length>
+  </programme>
   <channel id="tabarestan">
     <display-name>tabarestan</display-name>
   </channel>
+  <programme start="20261216230017 +0000" stop="20261216231512 +0000" channel="tabarestan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (تبرستان)</sub-title>
+    <length units="seconds">896</length>
+  </programme>
+  <programme start="20261216215500 +0000" stop="20261216224936 +0000" channel="tabarestan">
+    <title>25 آذر 1405</title>
+    <sub-title>مازرونی شو</sub-title>
+    <length units="seconds">3260</length>
+  </programme>
+  <programme start="20261216210052 +0000" stop="20261216214153 +0000" channel="tabarestan">
+    <title>تجمعات مردمی - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (تبرستان)</sub-title>
+    <length units="seconds">2460</length>
+  </programme>
+  <programme start="20261216200035 +0000" stop="20261216202621 +0000" channel="tabarestan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (تبرستان)</sub-title>
+    <length units="seconds">1545</length>
+  </programme>
+  <programme start="20261216165920 +0000" stop="20261216170337 +0000" channel="tabarestan">
+    <title>25 آذر 1405</title>
+    <sub-title>تلاوت قرآن (تبرستان)</sub-title>
+    <length units="seconds">256</length>
+  </programme>
+  <programme start="20261216111617 +0000" stop="20261216113016 +0000" channel="tabarestan">
+    <title>25 آذر 1405</title>
+    <sub-title>پرس و جو </sub-title>
+    <length units="seconds">840</length>
+  </programme>
+  <programme start="20261216105939 +0000" stop="20261216111537 +0000" channel="tabarestan">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 11:00 (تبرستان)</sub-title>
+    <length units="seconds">957</length>
+  </programme>
   <programme start="20261216100030 +0000" stop="20261216103615 +0000" channel="tabarestan">
     <title>ایران جان - 25 آذر 1405</title>
     <sub-title>برنامه اجتماعی (تبرستان)</sub-title>
@@ -2048,6 +3429,26 @@
   <channel id="aftab">
     <display-name>aftab channel</display-name>
   </channel>
+  <programme start="20261216225959 +0000" stop="20261216232750 +0000" channel="aftab">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (آفتاب)</sub-title>
+    <length units="seconds">1671</length>
+  </programme>
+  <programme start="20261216220309 +0000" stop="20261216225836 +0000" channel="aftab">
+    <title>25 آذر 1405</title>
+    <sub-title>چهار سوق همدلی (آفتاب)</sub-title>
+    <length units="seconds">3327</length>
+  </programme>
+  <programme start="20261216205155 +0000" stop="20261216215506 +0000" channel="aftab">
+    <title>تجمعات مردمی - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (آفتاب)</sub-title>
+    <length units="seconds">3791</length>
+  </programme>
+  <programme start="20261216200008 +0000" stop="20261216204347 +0000" channel="aftab">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (آفتاب)</sub-title>
+    <length units="seconds">2617</length>
+  </programme>
   <programme start="20261216185748 +0000" stop="20261216193957 +0000" channel="aftab">
     <title>25 آذر 1405</title>
     <sub-title>پرسش (آفتاب)</sub-title>
@@ -2111,17 +3512,187 @@
   <channel id="mahabad">
     <display-name>mahabad</display-name>
   </channel>
+  <programme start="20261216222929 +0000" stop="20261216225729 +0000" channel="mahabad">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 22:30 (مهاباد)</sub-title>
+    <length units="seconds">1681</length>
+  </programme>
+  <programme start="20261216205940 +0000" stop="20261216221200 +0000" channel="mahabad">
+    <title>25 آذر 1405</title>
+    <sub-title>شه و باش (مهاباد)</sub-title>
+    <length units="seconds">4340</length>
+  </programme>
+  <programme start="20261216200535 +0000" stop="20261216205426 +0000" channel="mahabad">
+    <title>25 آذر 1405</title>
+    <sub-title>دیمانه (مهاباد)</sub-title>
+    <length units="seconds">2930</length>
+  </programme>
+  <programme start="20261216192948 +0000" stop="20261216200035 +0000" channel="mahabad">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 19:30 (مهاباد)</sub-title>
+    <length units="seconds">1846</length>
+  </programme>
+  <programme start="20261216164248 +0000" stop="20261216170116 +0000" channel="mahabad">
+    <title>25 آذر 1405</title>
+    <sub-title>ایران جان (مهاباد)</sub-title>
+    <length units="seconds">1108</length>
+  </programme>
+  <programme start="20261216161427 +0000" stop="20261216164241 +0000" channel="mahabad">
+    <title>25 آذر 1405</title>
+    <sub-title>نه مامی نوژین (مهاباد)</sub-title>
+    <length units="seconds">1692</length>
+  </programme>
+  <programme start="20261216121343 +0000" stop="20261216125334 +0000" channel="mahabad">
+    <title>25 آذر 1405</title>
+    <sub-title>به خته وه ری (مهاباد)</sub-title>
+    <length units="seconds">2389</length>
+  </programme>
+  <programme start="20261216082428 +0000" stop="20261216091835 +0000" channel="mahabad">
+    <title>25 آذر 1405</title>
+    <sub-title>به ره و سلامه تی (مهاباد)</sub-title>
+    <length units="seconds">3247</length>
+  </programme>
   <channel id="sina">
     <display-name>hamedan</display-name>
   </channel>
+  <programme start="20261216222015 +0000" stop="20261216232914 +0000" channel="sina">
+    <title>زنجیره انسانی - برای ایران - 25 آذر 1405</title>
+    <sub-title>جنگ تحمیلی سوم</sub-title>
+    <length units="seconds">4140</length>
+  </programme>
+  <programme start="20261216215912 +0000" stop="20261216222014 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 22:00 (همدان)</sub-title>
+    <length units="seconds">1262</length>
+  </programme>
+  <programme start="20261216205914 +0000" stop="20261216214312 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>شب های الوند (همدان)</sub-title>
+    <length units="seconds">2638</length>
+  </programme>
+  <programme start="20261216194413 +0000" stop="20261216204020 +0000" channel="sina">
+    <title>کارنامه - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (همدان)</sub-title>
+    <length units="seconds">3368</length>
+  </programme>
+  <programme start="20261216185900 +0000" stop="20261216192530 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 19:00 (همدان)</sub-title>
+    <length units="seconds">1590</length>
+  </programme>
+  <programme start="20261216155915 +0000" stop="20261216164518 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>بچه محل</sub-title>
+    <length units="seconds">2761</length>
+  </programme>
+  <programme start="20261216154936 +0000" stop="20261216155851 +0000" channel="sina">
+    <title>ارتباط مستقیم کرمانشاه - 25 آذر 1405</title>
+    <sub-title>ایران جان</sub-title>
+    <length units="seconds">554</length>
+  </programme>
+  <programme start="20261216132900 +0000" stop="20261216134540 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 13:30 (همدان)</sub-title>
+    <length units="seconds">1000</length>
+  </programme>
+  <programme start="20261216105916 +0000" stop="20261216115824 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>خانه و زندگی (همدان)</sub-title>
+    <length units="seconds">3548</length>
+  </programme>
+  <programme start="20261216085939 +0000" stop="20261216095522 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>سیمای کودک (همدان)</sub-title>
+    <length units="seconds">3343</length>
+  </programme>
+  <programme start="20261216075914 +0000" stop="20261216085854 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>صبح عالی (همدان)</sub-title>
+    <length units="seconds">3580</length>
+  </programme>
+  <programme start="20261216061044 +0000" stop="20261216070152 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (همدان)</sub-title>
+    <length units="seconds">3069</length>
+  </programme>
+  <programme start="20261216041037 +0000" stop="20261216051043 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>ترتیل قرآن کریم (همدان)</sub-title>
+    <length units="seconds">3606</length>
+  </programme>
+  <programme start="20261216035439 +0000" stop="20261216040938 +0000" channel="sina">
+    <title>جهان گرد - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (همدان)</sub-title>
+    <length units="seconds">899</length>
+  </programme>
+  <programme start="20261216030746 +0000" stop="20261216035404 +0000" channel="sina">
+    <title>25 آذر 1405</title>
+    <sub-title>چشم و چراغ (همدان)</sub-title>
+    <length units="seconds">2778</length>
+  </programme>
   <channel id="khavaran">
     <display-name>khavaran</display-name>
   </channel>
+  <programme start="20261216230013 +0000" stop="20261216231738 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 23:00 (خاوران)</sub-title>
+    <length units="seconds">1045</length>
+  </programme>
+  <programme start="20261216212244 +0000" stop="20261216223746 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>شب های زعفرونی (خاوران)</sub-title>
+    <length units="seconds">4502</length>
+  </programme>
+  <programme start="20261216203752 +0000" stop="20261216211716 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>تا پای جان</sub-title>
+    <length units="seconds">2363</length>
+  </programme>
+  <programme start="20261216200004 +0000" stop="20261216203312 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 20:00 (خاوران)</sub-title>
+    <length units="seconds">1986</length>
+  </programme>
+  <programme start="20261216185813 +0000" stop="20261216191447 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>کنترل نامحسوس</sub-title>
+    <length units="seconds">994</length>
+  </programme>
+  <programme start="20261216160010 +0000" stop="20261216162530 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 16:00 (خاوران)</sub-title>
+    <length units="seconds">1519</length>
+  </programme>
+  <programme start="20261216124927 +0000" stop="20261216133051 +0000" channel="khavaran">
+    <title>اختتامیه جشنواره نگین کویر - 25 آذر 1405</title>
+    <sub-title>برنامه اجتماعی (خاوران)</sub-title>
+    <length units="seconds">2483</length>
+  </programme>
+  <programme start="20261216120138 +0000" stop="20261216124533 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>زندگی سلام (خاوران)</sub-title>
+    <length units="seconds">2635</length>
+  </programme>
+  <programme start="20261216110030 +0000" stop="20261216110725 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>اخبار ساعت 11:00 (خاوران)</sub-title>
+    <length units="seconds">415</length>
+  </programme>
+  <programme start="20261216083035 +0000" stop="20261216085609 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>پرسمان (خاوران)</sub-title>
+    <length units="seconds">1533</length>
+  </programme>
+  <programme start="20261216071736 +0000" stop="20261216082326 +0000" channel="khavaran">
+    <title>25 آذر 1405</title>
+    <sub-title>صبحانه (خاوران)</sub-title>
+    <length units="seconds">3950</length>
+  </programme>
+  <channel id="eco2026tehran">
+    <display-name>eco2026tehran</display-name>
+  </channel>
   <channel id="tv1plus">
     <display-name>channel 1 plus</display-name>
-  </channel>
-  <channel id="ara">
-    <display-name>Ara</display-name>
   </channel>
   <channel id="habib">
     <display-name>habib</display-name>
@@ -2147,9 +3718,19 @@
   <channel id="sport1">
     <display-name>sport1</display-name>
   </channel>
+  <programme start="20261216193032 +0000" stop="20261216212620 +0000" channel="sport1">
+    <title>الفیحا - النصر</title>
+    <sub-title>لیگ حرفه‌ای عربستان</sub-title>
+    <length units="seconds">5898</length>
+  </programme>
   <channel id="sport2">
     <display-name>sport2</display-name>
   </channel>
+  <programme start="20261216182001 +0000" stop="20261216201254 +0000" channel="sport2">
+    <title>الشباب - نیوم</title>
+    <sub-title>لیگ حرفه‌ای عربستان</sub-title>
+    <length units="seconds">5832</length>
+  </programme>
   <channel id="sport3">
     <display-name>sport3</display-name>
   </channel>
