@@ -3,6 +3,31 @@
   <channel id="tv1">
     <display-name>channel 1</display-name>
   </channel>
+  <programme start="20261223231958 +0000" stop="20261224010114 +0000" channel="tv1">
+    <title>2 دی 1405 - بخش 2</title>
+    <sub-title>سپیده</sub-title>
+    <length units="seconds">5964</length>
+  </programme>
+  <programme start="20261223221022 +0000" stop="20261223225917 +0000" channel="tv1">
+    <title>قسمت آخر</title>
+    <sub-title>روشنایی شب (فصل دوم)</sub-title>
+    <length units="seconds">2560</length>
+  </programme>
+  <programme start="20261223205951 +0000" stop="20261223215538 +0000" channel="tv1">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار سراسری </sub-title>
+    <length units="seconds">3348</length>
+  </programme>
+  <programme start="20261223181101 +0000" stop="20261223204357 +0000" channel="tv1">
+    <title>2 دی 1405</title>
+    <sub-title>سپیده</sub-title>
+    <length units="seconds">8464</length>
+  </programme>
+  <programme start="20261223170816 +0000" stop="20261223171132 +0000" channel="tv1">
+    <title>2 دی 1405 - بخش 2</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">196</length>
+  </programme>
   <programme start="20261223150211 +0000" stop="20261223154836 +0000" channel="tv1">
     <title>2 دی 1405</title>
     <sub-title>رهنما</sub-title>
@@ -81,24 +106,69 @@
   <channel id="tv2">
     <display-name>channel 2</display-name>
   </channel>
-  <programme start="20261223121251 +0000" stop="20261223133830 +0000" channel="tv2">
-    <title>۲ دی ۱۴۰۵</title>
-    <sub-title>ایران ما (شبکه ۲)</sub-title>
-    <length units="seconds">5138</length>
-  </programme>
-  <programme start="20261223115040 +0000" stop="20261223115431 +0000" channel="tv2">
-    <title>۲ دی ۱۴۰۵</title>
-    <sub-title>جان فدا</sub-title>
-    <length units="seconds">232</length>
-  </programme>
-  <programme start="20261223090042 +0000" stop="20261223113940 +0000" channel="tv2">
-    <title>۲ دی ۱۴۰۵</title>
-    <sub-title>صبحانه ایرانی ۱۴۰۵</sub-title>
-    <length units="seconds">8982</length>
-  </programme>
   <channel id="tv3">
     <display-name>channel 3</display-name>
   </channel>
+  <programme start="20261223222824 +0000" stop="20261224005925 +0000" channel="tv3">
+    <title>2 دی 1405- گزیده ویژه برنامه یلدا و میلاد امام علی ع</title>
+    <sub-title>سرآشپز</sub-title>
+    <length units="seconds">8467</length>
+  </programme>
+  <programme start="20261223220005 +0000" stop="20261223221548 +0000" channel="tv3">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 22:00 (۱۴05)</sub-title>
+    <length units="seconds">942</length>
+  </programme>
+  <programme start="20261223214020 +0000" stop="20261223215352 +0000" channel="tv3">
+    <title>حرم امام رضا مسجد گوهرشاد - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (شبکه 3)</sub-title>
+    <length units="seconds">812</length>
+  </programme>
+  <programme start="20261223203858 +0000" stop="20261223212827 +0000" channel="tv3">
+    <title>قسمت 27</title>
+    <sub-title>نسخه آزمایشی</sub-title>
+    <length units="seconds">2542</length>
+  </programme>
+  <programme start="20261223200755 +0000" stop="20261223203306 +0000" channel="tv3">
+    <title>حرم امام رضا - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (شبکه 3)</sub-title>
+    <length units="seconds">1510</length>
+  </programme>
+  <programme start="20261223191041 +0000" stop="20261223200726 +0000" channel="tv3">
+    <title>2 دی 1405</title>
+    <sub-title>بی باک</sub-title>
+    <length units="seconds">2753</length>
+  </programme>
+  <programme start="20261223185239 +0000" stop="20261223185949 +0000" channel="tv3">
+    <title>مصرف انرژی - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (شبکه 3)</sub-title>
+    <length units="seconds">430</length>
+  </programme>
+  <programme start="20261223181052 +0000" stop="20261223184057 +0000" channel="tv3">
+    <title>2 دی 1405</title>
+    <sub-title>سیاست خارجی ۱۴۰5</sub-title>
+    <length units="seconds">1806</length>
+  </programme>
+  <programme start="20261223175850 +0000" stop="20261223180534 +0000" channel="tv3">
+    <title>2 دی 1405</title>
+    <sub-title>ایران جان</sub-title>
+    <length units="seconds">404</length>
+  </programme>
+  <programme start="20261223173805 +0000" stop="20261223174655 +0000" channel="tv3">
+    <title>مراسم اعتکاف مسجد گوهرشاد - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (شبکه 3)</sub-title>
+    <length units="seconds">530</length>
+  </programme>
+  <programme start="20261223171602 +0000" stop="20261223173200 +0000" channel="tv3">
+    <title>2 دی 1405 - بخش 2</title>
+    <sub-title>اذان و نماز (شبکه ۳)</sub-title>
+    <length units="seconds">958</length>
+  </programme>
+  <programme start="20261223151527 +0000" stop="20261223171430 +0000" channel="tv3">
+    <title>ملوان - استقلال</title>
+    <sub-title>لیگ برتر 05-06</sub-title>
+    <length units="seconds">6150</length>
+  </programme>
   <programme start="20261223134651 +0000" stop="20261223135203 +0000" channel="tv3">
     <title>2 دی 1405</title>
     <sub-title>جان فدا</sub-title>
@@ -152,6 +222,21 @@
   <channel id="tv4">
     <display-name>channel 4</display-name>
   </channel>
+  <programme start="20261223153921 +0000" stop="20261223155202 +0000" channel="tv4">
+    <title>حاج مهدی سماواتی - 2 دی 1405</title>
+    <sub-title>مداحی(شبکه 4)</sub-title>
+    <length units="seconds">759</length>
+  </programme>
+  <programme start="20261223145437 +0000" stop="20261223153736 +0000" channel="tv4">
+    <title>2 دی 1405</title>
+    <sub-title>ایران ما (شبکه 4)</sub-title>
+    <length units="seconds">2580</length>
+  </programme>
+  <programme start="20261223105222 +0000" stop="20261223105641 +0000" channel="tv4">
+    <title>2 دی 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">259</length>
+  </programme>
   <programme start="20261223061640 +0000" stop="20261223064825 +0000" channel="tv4">
     <title>2 دی 1405</title>
     <sub-title>صهبای تسنیم</sub-title>
@@ -165,6 +250,106 @@
   <channel id="irinn">
     <display-name>channel irinn</display-name>
   </channel>
+  <programme start="20261223231041 +0000" stop="20261223235509 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>جهان امروز</sub-title>
+    <length units="seconds">2668</length>
+  </programme>
+  <programme start="20261223230011 +0000" stop="20261223231037 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 23:00 (خبر)</sub-title>
+    <length units="seconds">626</length>
+  </programme>
+  <programme start="20261223225343 +0000" stop="20261223225918 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>با خبرنگاران</sub-title>
+    <length units="seconds">336</length>
+  </programme>
+  <programme start="20261223225019 +0000" stop="20261223225343 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵ - بخش ۲</title>
+    <sub-title>چه خبر از هنر</sub-title>
+    <length units="seconds">204</length>
+  </programme>
+  <programme start="20261223215551 +0000" stop="20261223224600 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>گفتگوی ویژه خبری</sub-title>
+    <length units="seconds">3010</length>
+  </programme>
+  <programme start="20261223205950 +0000" stop="20261223215547 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 21:00 </sub-title>
+    <length units="seconds">3356</length>
+  </programme>
+  <programme start="20261223205712 +0000" stop="20261223205936 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>نبرد هرمز</sub-title>
+    <length units="seconds">144</length>
+  </programme>
+  <programme start="20261223203144 +0000" stop="20261223205624 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>روایت حضور</sub-title>
+    <length units="seconds">1480</length>
+  </programme>
+  <programme start="20261223191909 +0000" stop="20261223202859 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>به وقت ایران</sub-title>
+    <length units="seconds">4190</length>
+  </programme>
+  <programme start="20261223190009 +0000" stop="20261223191441 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 19:00 </sub-title>
+    <length units="seconds">872</length>
+  </programme>
+  <programme start="20261223185353 +0000" stop="20261223185552 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵ - بخش ۲</title>
+    <sub-title>حرف دیگران</sub-title>
+    <length units="seconds">120</length>
+  </programme>
+  <programme start="20261223183413 +0000" stop="20261223185352 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>روایت همدلی</sub-title>
+    <length units="seconds">1180</length>
+  </programme>
+  <programme start="20261223183010 +0000" stop="20261223183409 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 18:30 </sub-title>
+    <length units="seconds">240</length>
+  </programme>
+  <programme start="20261223181034 +0000" stop="20261223182907 +0000" channel="irinn">
+    <title>جرم و جامعه - ۲ دی ۱۴۰۵</title>
+    <sub-title>مستند خبر</sub-title>
+    <length units="seconds">1112</length>
+  </programme>
+  <programme start="20261223180007 +0000" stop="20261223181032 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 18:00 (خبر)</sub-title>
+    <length units="seconds">626</length>
+  </programme>
+  <programme start="20261223174511 +0000" stop="20261223175419 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>اخبار ورزشی ساعت 17:۴۵ (خبر)</sub-title>
+    <length units="seconds">548</length>
+  </programme>
+  <programme start="20261223173641 +0000" stop="20261223173752 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>موشن گرافیک</sub-title>
+    <length units="seconds">72</length>
+  </programme>
+  <programme start="20261223171143 +0000" stop="20261223173638 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>صف اول (خبر)</sub-title>
+    <length units="seconds">1328</length>
+  </programme>
+  <programme start="20261223170009 +0000" stop="20261223171141 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 17:00 (خبر)</sub-title>
+    <length units="seconds">692</length>
+  </programme>
+  <programme start="20261223163551 +0000" stop="20261223165917 +0000" channel="irinn">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>شامات (خبر)</sub-title>
+    <length units="seconds">1406</length>
+  </programme>
   <programme start="20261223163008 +0000" stop="20261223163549 +0000" channel="irinn">
     <title>۲ دی ۱۴۰۵</title>
     <sub-title>اخبار ساعت 16:30 </sub-title>
@@ -315,51 +500,6 @@
     <sub-title>میراث ما (خبر)</sub-title>
     <length units="seconds">290</length>
   </programme>
-  <programme start="20261223071055 +0000" stop="20261223072411 +0000" channel="irinn">
-    <title>۲ دی ۱۴۰۵</title>
-    <sub-title>جهان نما</sub-title>
-    <length units="seconds">796</length>
-  </programme>
-  <programme start="20261223070010 +0000" stop="20261223071051 +0000" channel="irinn">
-    <title>2 دی 1405</title>
-    <sub-title>اخبار ساعت 7:00 (خبر)</sub-title>
-    <length units="seconds">642</length>
-  </programme>
-  <programme start="20261223060005 +0000" stop="20261223061005 +0000" channel="irinn">
-    <title>2 دی 1405</title>
-    <sub-title>اخبار ساعت 6:00 (خبر)</sub-title>
-    <length units="seconds">600</length>
-  </programme>
-  <programme start="20261223050005 +0000" stop="20261223051057 +0000" channel="irinn">
-    <title>2 دی 1405</title>
-    <sub-title>اخبار ساعت 5:00 </sub-title>
-    <length units="seconds">652</length>
-  </programme>
-  <programme start="20261223040010 +0000" stop="20261223041020 +0000" channel="irinn">
-    <title>2 دی 1405</title>
-    <sub-title>اخبار ساعت 4:00 </sub-title>
-    <length units="seconds">608</length>
-  </programme>
-  <programme start="20261223030008 +0000" stop="20261223031029 +0000" channel="irinn">
-    <title>2 دی 1405</title>
-    <sub-title>اخبار ساعت 3:00 (خبر)</sub-title>
-    <length units="seconds">622</length>
-  </programme>
-  <programme start="20261223020014 +0000" stop="20261223021119 +0000" channel="irinn">
-    <title>2 دی 1405</title>
-    <sub-title>اخبار ساعت 2:00 (خبر)</sub-title>
-    <length units="seconds">664</length>
-  </programme>
-  <programme start="20261223010012 +0000" stop="20261223011025 +0000" channel="irinn">
-    <title>2 دی 1405</title>
-    <sub-title>اخبار ساعت 1:00 </sub-title>
-    <length units="seconds">612</length>
-  </programme>
-  <programme start="20261223000006 +0000" stop="20261223003137 +0000" channel="irinn">
-    <title>2 دی 1405</title>
-    <sub-title>اخبار ساعت 24:00 (خبر)</sub-title>
-    <length units="seconds">1890</length>
-  </programme>
   <channel id="nasim">
     <display-name>Nasim</display-name>
   </channel>
@@ -409,108 +549,148 @@
   <channel id="hdtest">
     <display-name>Tamasha</display-name>
   </channel>
+  <programme start="20261223224658 +0000" stop="20261223225349 +0000" channel="hdtest">
+    <title>2 دی 1405</title>
+    <sub-title>مستربین</sub-title>
+    <length units="seconds">410</length>
+  </programme>
+  <programme start="20261223223328 +0000" stop="20261223223947 +0000" channel="hdtest">
+    <title>دستچین - 2 دی 1405</title>
+    <sub-title>آنسوی قاب (تماشا)</sub-title>
+    <length units="seconds">378</length>
+  </programme>
   <channel id="pooya">
     <display-name>channel pooya</display-name>
   </channel>
-  <programme start="20261223162306 +0000" stop="20261223162720 +0000" channel="pooya">
-    <title>مولای دلیران - 2 دی 1405</title>
-    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
-    <length units="seconds">254</length>
-  </programme>
-  <programme start="20261223160010 +0000" stop="20261223162139 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>ماجراهای نوید</sub-title>
-    <length units="seconds">1288</length>
-  </programme>
-  <programme start="20261223154337 +0000" stop="20261223154641 +0000" channel="pooya">
-    <title>فوق العاده علی - 2 دی 1405</title>
-    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
-    <length units="seconds">182</length>
-  </programme>
-  <programme start="20261223153424 +0000" stop="20261223154237 +0000" channel="pooya">
-    <title>قسمت 95</title>
-    <sub-title>صالح و نرگس</sub-title>
-    <length units="seconds">492</length>
-  </programme>
-  <programme start="20261223135856 +0000" stop="20261223140055 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>نقاشی مهدپویا</sub-title>
-    <length units="seconds">120</length>
-  </programme>
-  <programme start="20261223133040 +0000" stop="20261223133916 +0000" channel="pooya">
-    <title>قسمت 117</title>
-    <sub-title>ببعی</sub-title>
-    <length units="seconds">516</length>
-  </programme>
-  <programme start="20261223131652 +0000" stop="20261223132841 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>خدا چه آفریده</sub-title>
-    <length units="seconds">708</length>
-  </programme>
-  <programme start="20261223131250 +0000" stop="20261223131637 +0000" channel="pooya">
-    <title>قسمت 168</title>
-    <sub-title>پتوی چهل تکه</sub-title>
-    <length units="seconds">226</length>
-  </programme>
-  <programme start="20261223130207 +0000" stop="20261223131248 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>پیم  و پم</sub-title>
-    <length units="seconds">640</length>
-  </programme>
-  <programme start="20261223123904 +0000" stop="20261223124157 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>کاردستی های مهدپویا 2</sub-title>
-    <length units="seconds">174</length>
-  </programme>
-  <programme start="20261223121349 +0000" stop="20261223121758 +0000" channel="pooya">
-    <title>دنیا یه پهلوون داشت - 2 دی 1405</title>
-    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
-    <length units="seconds">248</length>
-  </programme>
-  <programme start="20261223120859 +0000" stop="20261223121348 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>زیر گنبد فیروزه ای </sub-title>
-    <length units="seconds">288</length>
-  </programme>
-  <programme start="20261223115537 +0000" stop="20261223115739 +0000" channel="pooya">
-    <title>بچه های آسمان - 2 دی 1405</title>
-    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
-    <length units="seconds">122</length>
-  </programme>
-  <programme start="20261223113036 +0000" stop="20261223113815 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>آنی و مانی</sub-title>
-    <length units="seconds">460</length>
-  </programme>
-  <programme start="20261223112311 +0000" stop="20261223112605 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>قصه های لینا لونا</sub-title>
-    <length units="seconds">174</length>
-  </programme>
-  <programme start="20261223112059 +0000" stop="20261223112310 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>نقاشی مهدپویا</sub-title>
-    <length units="seconds">130</length>
-  </programme>
-  <programme start="20261223110046 +0000" stop="20261223111446 +0000" channel="pooya">
-    <title>2 دی 1405</title>
-    <sub-title>نقاشی نقاشی</sub-title>
-    <length units="seconds">840</length>
-  </programme>
-  <programme start="20261223105627 +0000" stop="20261223105923 +0000" channel="pooya">
-    <title>یک فرصت خوب - 2 دی 1405</title>
-    <sub-title>شادمانه (پویا)</sub-title>
-    <length units="seconds">174</length>
-  </programme>
   <channel id="ifilm">
     <display-name>channel ifilm</display-name>
   </channel>
+  <programme start="20261223235954 +0000" stop="20261224004841 +0000" channel="ifilm">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>سینمای کوتاه</sub-title>
+    <length units="seconds">2928</length>
+  </programme>
+  <programme start="20261223235350 +0000" stop="20261223235954 +0000" channel="ifilm">
+    <title>۲ دی ۱۴۰۵ - بخش ۴</title>
+    <sub-title>شما و آی فیلم (سری جدید)</sub-title>
+    <length units="seconds">364</length>
+  </programme>
+  <programme start="20261223230107 +0000" stop="20261223235011 +0000" channel="ifilm">
+    <title>قسمت ۲۴</title>
+    <sub-title>دردسرهای عظیم 1</sub-title>
+    <length units="seconds">2606</length>
+  </programme>
+  <programme start="20261223220104 +0000" stop="20261223225044 +0000" channel="ifilm">
+    <title>قسمت ۲۰</title>
+    <sub-title>سرزمین مادری</sub-title>
+    <length units="seconds">2658</length>
+  </programme>
+  <programme start="20261223214630 +0000" stop="20261223215419 +0000" channel="ifilm">
+    <title>۲ دی ۱۴۰۵ - بخش ۳</title>
+    <sub-title>شما و آی فیلم (سری جدید)</sub-title>
+    <length units="seconds">470</length>
+  </programme>
+  <programme start="20261223210101 +0000" stop="20261223214248 +0000" channel="ifilm">
+    <title>قسمت ۲</title>
+    <sub-title>کلانتری یازده</sub-title>
+    <length units="seconds">2150</length>
+  </programme>
+  <programme start="20261223204946 +0000" stop="20261223205510 +0000" channel="ifilm">
+    <title>۲ دی ۱۴۰۵ - بخش ۲</title>
+    <sub-title>شما و آی فیلم (سری جدید)</sub-title>
+    <length units="seconds">324</length>
+  </programme>
+  <programme start="20261223200034 +0000" stop="20261223204611 +0000" channel="ifilm">
+    <title>قسمت ۳۶</title>
+    <sub-title>پاورچین</sub-title>
+    <length units="seconds">2422</length>
+  </programme>
+  <programme start="20261223194724 +0000" stop="20261223195439 +0000" channel="ifilm">
+    <title>۲ دی ۱۴۰۵</title>
+    <sub-title>شما و آی فیلم (سری جدید)</sub-title>
+    <length units="seconds">436</length>
+  </programme>
+  <programme start="20261223190113 +0000" stop="20261223194342 +0000" channel="ifilm">
+    <title>قسمت آخر</title>
+    <sub-title>پریا</sub-title>
+    <length units="seconds">2408</length>
+  </programme>
+  <programme start="20261223180112 +0000" stop="20261223184650 +0000" channel="ifilm">
+    <title>قسمت ۲۶</title>
+    <sub-title>فاصله ها</sub-title>
+    <length units="seconds">2486</length>
+  </programme>
+  <programme start="20261223170105 +0000" stop="20261223175955 +0000" channel="ifilm">
+    <title>قسمت ۱۸</title>
+    <sub-title>خانه ما</sub-title>
+    <length units="seconds">2666</length>
+  </programme>
+  <programme start="20261223160027 +0000" stop="20261223165126 +0000" channel="ifilm">
+    <title>قسمت ۱۴</title>
+    <sub-title>دخترم نرگس</sub-title>
+    <length units="seconds">2726</length>
+  </programme>
   <channel id="namayesh">
     <display-name>channel namayesh</display-name>
   </channel>
   <channel id="tehran">
     <display-name>channel tehran</display-name>
   </channel>
+  <programme start="20261223225337 +0000" stop="20261223225516 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>خبرنگار مردمی</sub-title>
+    <length units="seconds">98</length>
+  </programme>
+  <programme start="20261223214805 +0000" stop="20261223225056 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>مستند 5 </sub-title>
+    <length units="seconds">3530</length>
+  </programme>
+  <programme start="20261223214006 +0000" stop="20261223214107 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>خبرنگار مردمی</sub-title>
+    <length units="seconds">62</length>
+  </programme>
+  <programme start="20261223210317 +0000" stop="20261223213743 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>بچه های دیروز</sub-title>
+    <length units="seconds">2066</length>
+  </programme>
+  <programme start="20261223195954 +0000" stop="20261223205448 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>تهران 20 (1405)</sub-title>
+    <length units="seconds">3294</length>
+  </programme>
+  <programme start="20261223185609 +0000" stop="20261223195007 +0000" channel="tehran">
+    <title>قسمت 32</title>
+    <sub-title>کوچه اقاقیا</sub-title>
+    <length units="seconds">2886</length>
+  </programme>
+  <programme start="20261223182934 +0000" stop="20261223184414 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>لحظه های وحشی ایران</sub-title>
+    <length units="seconds">880</length>
+  </programme>
+  <programme start="20261223175957 +0000" stop="20261223182702 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار تهران</sub-title>
+    <length units="seconds">1624</length>
+  </programme>
+  <programme start="20261223174917 +0000" stop="20261223175522 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>گزارش 5</sub-title>
+    <length units="seconds">364</length>
+  </programme>
+  <programme start="20261223173017 +0000" stop="20261223173854 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">516</length>
+  </programme>
+  <programme start="20261223155935 +0000" stop="20261223171435 +0000" channel="tehran">
+    <title>2 دی 1405</title>
+    <sub-title>به خانه بر می گردیم 1405</sub-title>
+    <length units="seconds">4208</length>
+  </programme>
   <programme start="20261223153932 +0000" stop="20261223154955 +0000" channel="tehran">
     <title>2 دی 1405</title>
     <sub-title>اجاق (شبکه تهران)</sub-title>
@@ -567,6 +747,256 @@
   <channel id="quran">
     <display-name>channel quarn</display-name>
   </channel>
+  <programme start="20261223234003 +0000" stop="20261223235900 +0000" channel="quran">
+    <title>راغب غلوش - 2 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">1136</length>
+  </programme>
+  <programme start="20261223220800 +0000" stop="20261223233300 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>سراج شبکه قرآن</sub-title>
+    <length units="seconds">5100</length>
+  </programme>
+  <programme start="20261223215633 +0000" stop="20261223215841 +0000" channel="quran">
+    <title>با باباتم حرف بزن - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (قرآن)</sub-title>
+    <length units="seconds">128</length>
+  </programme>
+  <programme start="20261223215106 +0000" stop="20261223215632 +0000" channel="quran">
+    <title>حجت الاسلام گودرزی - 2 دی 1405</title>
+    <sub-title>سخنرانی (قرآن)</sub-title>
+    <length units="seconds">326</length>
+  </programme>
+  <programme start="20261223214504 +0000" stop="20261223215100 +0000" channel="quran">
+    <title>احمد نعینع - 2 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">358</length>
+  </programme>
+  <programme start="20261223210252 +0000" stop="20261223214345 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>مسجد ما</sub-title>
+    <length units="seconds">2452</length>
+  </programme>
+  <programme start="20261223200420 +0000" stop="20261223210226 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>ایوان طلا</sub-title>
+    <length units="seconds">3486</length>
+  </programme>
+  <programme start="20261223193614 +0000" stop="20261223194118 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>جان فدا </sub-title>
+    <length units="seconds">304</length>
+  </programme>
+  <programme start="20261223191805 +0000" stop="20261223192729 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>رفیق (ویژه اعتکاف)</sub-title>
+    <length units="seconds">564</length>
+  </programme>
+  <programme start="20261223184704 +0000" stop="20261223191744 +0000" channel="quran">
+    <title>2 دی 1405 - مزار مطهر رهبر مجاهد شهید</title>
+    <sub-title>ترتیل یک جزء قرآن (شبکه قرآن)</sub-title>
+    <length units="seconds">1842</length>
+  </programme>
+  <programme start="20261223175926 +0000" stop="20261223184430 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>شبستان </sub-title>
+    <length units="seconds">2704</length>
+  </programme>
+  <programme start="20261223174807 +0000" stop="20261223175925 +0000" channel="quran">
+    <title>پیام مقام معظم رهبری به مناسبت میلاد امیرالمومنین (ع) - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (قرآن)</sub-title>
+    <length units="seconds">678</length>
+  </programme>
+  <programme start="20261223173259 +0000" stop="20261223174802 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>ترتیل یک حزب از قرآن کریم</sub-title>
+    <length units="seconds">904</length>
+  </programme>
+  <programme start="20261223164040 +0000" stop="20261223170530 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>یاد خدا</sub-title>
+    <length units="seconds">1490</length>
+  </programme>
+  <programme start="20261223163246 +0000" stop="20261223163934 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>رفیق (ویژه اعتکاف)</sub-title>
+    <length units="seconds">408</length>
+  </programme>
+  <programme start="20261223160258 +0000" stop="20261223163202 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>منم بچه مسلمان ۱۴۰5</sub-title>
+    <length units="seconds">1744</length>
+  </programme>
+  <programme start="20261223152947 +0000" stop="20261223160004 +0000" channel="quran">
+    <title>گرگها - 2 دی 1405</title>
+    <sub-title>پهلوانان </sub-title>
+    <length units="seconds">1818</length>
+  </programme>
+  <programme start="20261223140013 +0000" stop="20261223145446 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>ایران ما (قرآن)</sub-title>
+    <length units="seconds">3274</length>
+  </programme>
+  <programme start="20261223131222 +0000" stop="20261223134130 +0000" channel="quran">
+    <title>سید جواد حسینی - 2 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">1748</length>
+  </programme>
+  <programme start="20261223123545 +0000" stop="20261223131045 +0000" channel="quran">
+    <title>ویژه برنامه ولادت امیرالمومنین (ع) - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (قرآن)</sub-title>
+    <length units="seconds">2100</length>
+  </programme>
+  <programme start="20261223114238 +0000" stop="20261223120230 +0000" channel="quran">
+    <title>ارتباط مستقیم با حرم مطهر حضرت معصومه (س)‌- 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (قرآن)</sub-title>
+    <length units="seconds">1192</length>
+  </programme>
+  <programme start="20261223112528 +0000" stop="20261223113153 +0000" channel="quran">
+    <title>بابا علی - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (قرآن)</sub-title>
+    <length units="seconds">386</length>
+  </programme>
+  <programme start="20261223105336 +0000" stop="20261223105827 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>گلستانه (قرآن)</sub-title>
+    <length units="seconds">290</length>
+  </programme>
+  <programme start="20261223103354 +0000" stop="20261223104633 +0000" channel="quran">
+    <title>آقای مهدی تاجزاده - 2 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">760</length>
+  </programme>
+  <programme start="20261223085446 +0000" stop="20261223090123 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>نکات ناب (قرآن)</sub-title>
+    <length units="seconds">398</length>
+  </programme>
+  <programme start="20261223071249 +0000" stop="20261223075434 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>سحاب رحمت (قرآن)</sub-title>
+    <length units="seconds">2504</length>
+  </programme>
+  <programme start="20261223065733 +0000" stop="20261223071025 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>سلسله درس های احکام و اخلاق آیت الله مجتهدی تهرانی </sub-title>
+    <length units="seconds">772</length>
+  </programme>
+  <programme start="20261223055501 +0000" stop="20261223065706 +0000" channel="quran">
+    <title>جز 2 - 2 دی 1405</title>
+    <sub-title>ترتیل یک جزء قرآن (شبکه قرآن)</sub-title>
+    <length units="seconds">3724</length>
+  </programme>
+  <programme start="20261223052428 +0000" stop="20261223053429 +0000" channel="quran">
+    <title>آقای حبیب الله پوراحمدی - 2 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">602</length>
+  </programme>
+  <programme start="20261223051859 +0000" stop="20261223052428 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>امام امت (قرآن)</sub-title>
+    <length units="seconds">328</length>
+  </programme>
+  <programme start="20261223051506 +0000" stop="20261223051824 +0000" channel="quran">
+    <title>علی اکبر حائری - 2 دی 1405</title>
+    <sub-title>مداحی (قرآن)</sub-title>
+    <length units="seconds">198</length>
+  </programme>
+  <programme start="20261223041800 +0000" stop="20261223051505 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>تسبیح</sub-title>
+    <length units="seconds">3426</length>
+  </programme>
+  <programme start="20261223041111 +0000" stop="20261223041702 +0000" channel="quran">
+    <title>زیارت امین الله - 2 دی 1405</title>
+    <sub-title>ادعیه و زیارت (قرآن)</sub-title>
+    <length units="seconds">350</length>
+  </programme>
+  <programme start="20261223040953 +0000" stop="20261223041110 +0000" channel="quran">
+    <title>حسین طاهری - 2 دی 1405</title>
+    <sub-title>مولودی خوانی (قرآن)</sub-title>
+    <length units="seconds">76</length>
+  </programme>
+  <programme start="20261223035637 +0000" stop="20261223040952 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>نشانه ها</sub-title>
+    <length units="seconds">794</length>
+  </programme>
+  <programme start="20261223035322 +0000" stop="20261223035613 +0000" channel="quran">
+    <title>حاج سلیم موذن زاده - 2 دی 1405</title>
+    <sub-title>مولودی خوانی (قرآن)</sub-title>
+    <length units="seconds">172</length>
+  </programme>
+  <programme start="20261223034258 +0000" stop="20261223035320 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>صبح ظهور (قرآن)</sub-title>
+    <length units="seconds">622</length>
+  </programme>
+  <programme start="20261223032839 +0000" stop="20261223034219 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>دعای چهاردهم صحیفه سجادیه</sub-title>
+    <length units="seconds">820</length>
+  </programme>
+  <programme start="20261223032001 +0000" stop="20261223032839 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>دعای چهاردهم صحیفه سجادیه</sub-title>
+    <length units="seconds">518</length>
+  </programme>
+  <programme start="20261223025905 +0000" stop="20261223032000 +0000" channel="quran">
+    <title>اسامه کربلایی - 2 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">1254</length>
+  </programme>
+  <programme start="20261223025539 +0000" stop="20261223025904 +0000" channel="quran">
+    <title>سید مجید بنی فاطمه - 2 دی 1405</title>
+    <sub-title>مولودی خوانی (قرآن)</sub-title>
+    <length units="seconds">204</length>
+  </programme>
+  <programme start="20261223025106 +0000" stop="20261223025524 +0000" channel="quran">
+    <title>سه روز تا بی نهایت - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (قرآن)</sub-title>
+    <length units="seconds">258</length>
+  </programme>
+  <programme start="20261223023303 +0000" stop="20261223025105 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>بی مرز با حجاب (قرآن)</sub-title>
+    <length units="seconds">1082</length>
+  </programme>
+  <programme start="20261223021850 +0000" stop="20261223023156 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>ترتیل خوانی سوره مبارکه فتح</sub-title>
+    <length units="seconds">786</length>
+  </programme>
+  <programme start="20261223021110 +0000" stop="20261223021849 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>آیات و روایات راهبردی </sub-title>
+    <length units="seconds">460</length>
+  </programme>
+  <programme start="20261223015940 +0000" stop="20261223021110 +0000" channel="quran">
+    <title>محمود حسین منصور - 2 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">690</length>
+  </programme>
+  <programme start="20261223015656 +0000" stop="20261223015940 +0000" channel="quran">
+    <title>حاج محمود کریمی - 2 دی 1405</title>
+    <sub-title>مولودی خوانی (قرآن)</sub-title>
+    <length units="seconds">164</length>
+  </programme>
+  <programme start="20261223015323 +0000" stop="20261223015652 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>ارمغان</sub-title>
+    <length units="seconds">208</length>
+  </programme>
+  <programme start="20261223015054 +0000" stop="20261223015321 +0000" channel="quran">
+    <title>2 دی 1405</title>
+    <sub-title>چشم و چراغ (قرآن)</sub-title>
+    <length units="seconds">148</length>
+  </programme>
+  <programme start="20261223014526 +0000" stop="20261223015053 +0000" channel="quran">
+    <title>انور شحات انور - 2 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">328</length>
+  </programme>
   <channel id="amouzesh">
     <display-name>channel amouzesh</display-name>
   </channel>
@@ -648,19 +1078,19 @@
   <channel id="salamat">
     <display-name>channel salamat</display-name>
   </channel>
-  <programme start="20261223090203 +0000" stop="20261223095135 +0000" channel="salamat">
-    <title>2 دی 1405</title>
-    <sub-title>مادر کودک (سلامت)</sub-title>
-    <length units="seconds">2971</length>
-  </programme>
-  <programme start="20261223084035 +0000" stop="20261223085519 +0000" channel="salamat">
-    <title>2 دی 1405</title>
-    <sub-title>ایران فعال </sub-title>
-    <length units="seconds">883</length>
-  </programme>
   <channel id="ofogh">
     <display-name>Ofogh</display-name>
   </channel>
+  <programme start="20261223121522 +0000" stop="20261223131224 +0000" channel="ofogh">
+    <title>2 دی 1405</title>
+    <sub-title>روشنا (افق)</sub-title>
+    <length units="seconds">3422</length>
+  </programme>
+  <programme start="20261223100047 +0000" stop="20261223112616 +0000" channel="ofogh">
+    <title>2 دی 1405</title>
+    <sub-title>انارستان</sub-title>
+    <length units="seconds">5128</length>
+  </programme>
   <programme start="20261223070028 +0000" stop="20261223073811 +0000" channel="ofogh">
     <title>2 دی 1405</title>
     <sub-title>رخصت</sub-title>
@@ -678,6 +1108,41 @@
   <channel id="omid">
     <display-name>Omid</display-name>
   </channel>
+  <programme start="20261223232541 +0000" stop="20261223235400 +0000" channel="omid">
+    <title>2 دی 1405 - کارگاه مینیاتورهای شگفت انگیز</title>
+    <sub-title>برنامه اجتماعی (امید)</sub-title>
+    <length units="seconds">1698</length>
+  </programme>
+  <programme start="20261223213027 +0000" stop="20261223215114 +0000" channel="omid">
+    <title>2 دی 1405 - بخش 4</title>
+    <sub-title>رفیق</sub-title>
+    <length units="seconds">1246</length>
+  </programme>
+  <programme start="20261223193723 +0000" stop="20261223204702 +0000" channel="omid">
+    <title>2 دی 1405 - بخش 4</title>
+    <sub-title>رفیق</sub-title>
+    <length units="seconds">4178</length>
+  </programme>
+  <programme start="20261223192525 +0000" stop="20261223193014 +0000" channel="omid">
+    <title>2 دی 1405</title>
+    <sub-title>ایران جان (امید)</sub-title>
+    <length units="seconds">288</length>
+  </programme>
+  <programme start="20261223174055 +0000" stop="20261223175426 +0000" channel="omid">
+    <title>2 دی 1405</title>
+    <sub-title>شکرستان (امید)</sub-title>
+    <length units="seconds">810</length>
+  </programme>
+  <programme start="20261223170217 +0000" stop="20261223170702 +0000" channel="omid">
+    <title>2 دی 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">284</length>
+  </programme>
+  <programme start="20261223163712 +0000" stop="20261223165700 +0000" channel="omid">
+    <title>2 دی 1405</title>
+    <sub-title>رخصت</sub-title>
+    <length units="seconds">1188</length>
+  </programme>
   <programme start="20261223160108 +0000" stop="20261223162348 +0000" channel="omid">
     <title>2 دی 1405 - بخش 3</title>
     <sub-title>رفیق</sub-title>
@@ -726,9 +1191,24 @@
   <channel id="faratar">
     <display-name>faratar</display-name>
   </channel>
+  <programme start="20261223124523 +0000" stop="20261223125352 +0000" channel="faratar">
+    <title>قسمت 22</title>
+    <sub-title>چیا</sub-title>
+    <length units="seconds">508</length>
+  </programme>
   <channel id="irinn2">
     <display-name>irinn2</display-name>
   </channel>
+  <programme start="20261223205311 +0000" stop="20261223224525 +0000" channel="irinn2">
+    <title>اجتماع مردمی در حمایت از رزمندگان اسلام و خون خواهی امام شهید - 2 دی 1405</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">6734</length>
+  </programme>
+  <programme start="20261223191128 +0000" stop="20261223193109 +0000" channel="irinn2">
+    <title>اختتامیه همایش رؤسای دانشگاه های غیر دولتی آسیا -2 دی 1405</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">1182</length>
+  </programme>
   <programme start="20261223144701 +0000" stop="20261223152139 +0000" channel="irinn2">
     <title>مراسم افتتاح برخط 11 هزار واحد مسکن ملی در آذربایجان شرقی و خراسان جنوبی - 2 دی 1405</title>
     <sub-title>گزارش خبری </sub-title>
@@ -742,6 +1222,36 @@
   <channel id="azarbayjangharbi">
     <display-name>azarbayjangharbi</display-name>
   </channel>
+  <programme start="20261223230009 +0000" stop="20261223232936 +0000" channel="azarbayjangharbi">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 23:00 (آذربایجان غربی)</sub-title>
+    <length units="seconds">1766</length>
+  </programme>
+  <programme start="20261223224128 +0000" stop="20261223225338 +0000" channel="azarbayjangharbi">
+    <title>بهانه وصل 2 - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (آذربایجان غربی)</sub-title>
+    <length units="seconds">729</length>
+  </programme>
+  <programme start="20261223220211 +0000" stop="20261223224100 +0000" channel="azarbayjangharbi">
+    <title>کمدین - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (آذربایجان غربی)</sub-title>
+    <length units="seconds">2329</length>
+  </programme>
+  <programme start="20261223200010 +0000" stop="20261223203425 +0000" channel="azarbayjangharbi">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (آذربایجان غربی)</sub-title>
+    <length units="seconds">2056</length>
+  </programme>
+  <programme start="20261223171813 +0000" stop="20261223173026 +0000" channel="azarbayjangharbi">
+    <title>بهانه وصل - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (آذربایجان غربی)</sub-title>
+    <length units="seconds">733</length>
+  </programme>
+  <programme start="20261223163758 +0000" stop="20261223171749 +0000" channel="azarbayjangharbi">
+    <title>متخب برنامه - 2 دی 1405</title>
+    <sub-title>ائویمیز (آذربایجان غربی)</sub-title>
+    <length units="seconds">2390</length>
+  </programme>
   <programme start="20261223123427 +0000" stop="20261223124014 +0000" channel="azarbayjangharbi">
     <title>2 دی 1405</title>
     <sub-title>گنجینه احکام (آذربایجان غربی)</sub-title>
@@ -775,6 +1285,31 @@
   <channel id="sahand">
     <display-name>channel sahand</display-name>
   </channel>
+  <programme start="20261223223000 +0000" stop="20261223230500 +0000" channel="sahand">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 22:30 (سهند)</sub-title>
+    <length units="seconds">2100</length>
+  </programme>
+  <programme start="20261223200132 +0000" stop="20261223221939 +0000" channel="sahand">
+    <title>2 دی 1405</title>
+    <sub-title>ایرانیم (سهند)</sub-title>
+    <length units="seconds">8286</length>
+  </programme>
+  <programme start="20261223193003 +0000" stop="20261223195337 +0000" channel="sahand">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 19:30 (سهند)</sub-title>
+    <length units="seconds">1414</length>
+  </programme>
+  <programme start="20261223170236 +0000" stop="20261223185713 +0000" channel="sahand">
+    <title>آلومینیوم اراک - تراکتور</title>
+    <sub-title>لیگ برتر 05-06</sub-title>
+    <length units="seconds">5771</length>
+  </programme>
+  <programme start="20261223154953 +0000" stop="20261223164410 +0000" channel="sahand">
+    <title>2 دی 1405</title>
+    <sub-title>ناز بالالار</sub-title>
+    <length units="seconds">3257</length>
+  </programme>
   <programme start="20261223110011 +0000" stop="20261223120249 +0000" channel="sahand">
     <title>2 دی 1405</title>
     <sub-title>محبت اوجاغی</sub-title>
@@ -828,6 +1363,41 @@
   <channel id="alborz">
     <display-name>alborz</display-name>
   </channel>
+  <programme start="20261223215646 +0000" stop="20261224002235 +0000" channel="alborz">
+    <title>2 دی 1405</title>
+    <sub-title>ارسی (البرز)</sub-title>
+    <length units="seconds">8748</length>
+  </programme>
+  <programme start="20261223204031 +0000" stop="20261223215645 +0000" channel="alborz">
+    <title>2 دی 1405</title>
+    <sub-title>اینجا البرزه </sub-title>
+    <length units="seconds">4574</length>
+  </programme>
+  <programme start="20261223195936 +0000" stop="20261223203142 +0000" channel="alborz">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (البرز)</sub-title>
+    <length units="seconds">1926</length>
+  </programme>
+  <programme start="20261223191043 +0000" stop="20261223195610 +0000" channel="alborz">
+    <title>2 دی 1405</title>
+    <sub-title>ارسی (البرز)</sub-title>
+    <length units="seconds">2727</length>
+  </programme>
+  <programme start="20261223170107 +0000" stop="20261223190017 +0000" channel="alborz">
+    <title>2 دی 1405</title>
+    <sub-title>به خانه برمی گردیم</sub-title>
+    <length units="seconds">7149</length>
+  </programme>
+  <programme start="20261223162808 +0000" stop="20261223165516 +0000" channel="alborz">
+    <title>2 دی 1405</title>
+    <sub-title>ارسی (البرز)</sub-title>
+    <length units="seconds">1628</length>
+  </programme>
+  <programme start="20261223154604 +0000" stop="20261223162325 +0000" channel="alborz">
+    <title>2 دی 1405</title>
+    <sub-title>ارسی (البرز)</sub-title>
+    <length units="seconds">2239</length>
+  </programme>
   <programme start="20261223121855 +0000" stop="20261223134646 +0000" channel="alborz">
     <title>2 دی 1405</title>
     <sub-title>ارسی (البرز)</sub-title>
@@ -851,6 +1421,66 @@
   <channel id="esfahan">
     <display-name>channel esfahan</display-name>
   </channel>
+  <programme start="20261223225947 +0000" stop="20261223232551 +0000" channel="esfahan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 23:00 (اصفهان)</sub-title>
+    <length units="seconds">1552</length>
+  </programme>
+  <programme start="20261223214521 +0000" stop="20261223225404 +0000" channel="esfahan">
+    <title>عیدانه - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اصفهان)</sub-title>
+    <length units="seconds">4061</length>
+  </programme>
+  <programme start="20261223210025 +0000" stop="20261223213250 +0000" channel="esfahan">
+    <title>2 دی 1405</title>
+    <sub-title>روستاگرد (اصفهان)</sub-title>
+    <length units="seconds">1892</length>
+  </programme>
+  <programme start="20261223203249 +0000" stop="20261223205027 +0000" channel="esfahan">
+    <title>2 دی 1405</title>
+    <sub-title>گفتگوی خبری (اصفهان)</sub-title>
+    <length units="seconds">1036</length>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223203248 +0000" channel="esfahan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (اصفهان)</sub-title>
+    <length units="seconds">1957</length>
+  </programme>
+  <programme start="20261223184851 +0000" stop="20261223185727 +0000" channel="esfahan">
+    <title>2 دی 1405</title>
+    <sub-title>به احترام مردم اصفهان</sub-title>
+    <length units="seconds">497</length>
+  </programme>
+  <programme start="20261223180202 +0000" stop="20261223184748 +0000" channel="esfahan">
+    <title>سایه سار - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اصفهان)</sub-title>
+    <length units="seconds">2735</length>
+  </programme>
+  <programme start="20261223175034 +0000" stop="20261223175316 +0000" channel="esfahan">
+    <title>مراسم اعتکاف دانش آموزی - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (اصفهان)</sub-title>
+    <length units="seconds">162</length>
+  </programme>
+  <programme start="20261223173650 +0000" stop="20261223175029 +0000" channel="esfahan">
+    <title>با مردم برای مردم - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اصفهان)</sub-title>
+    <length units="seconds">807</length>
+  </programme>
+  <programme start="20261223170134 +0000" stop="20261223171456 +0000" channel="esfahan">
+    <title>مراسم اعتکاف نو عروسان - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (اصفهان)</sub-title>
+    <length units="seconds">802</length>
+  </programme>
+  <programme start="20261223160145 +0000" stop="20261223162934 +0000" channel="esfahan">
+    <title>مسجد نشان - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اصفهان)</sub-title>
+    <length units="seconds">1659</length>
+  </programme>
+  <programme start="20261223154849 +0000" stop="20261223155959 +0000" channel="esfahan">
+    <title>موزه مردم شناسی کویر انارک - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اصفهان)</sub-title>
+    <length units="seconds">672</length>
+  </programme>
   <programme start="20261223122520 +0000" stop="20261223125436 +0000" channel="esfahan">
     <title>2 دی 1405</title>
     <sub-title>شرح صحیفه سجادیه (اصفهان)</sub-title>
@@ -884,12 +1514,197 @@
   <channel id="sabalan">
     <display-name>sabalan</display-name>
   </channel>
+  <programme start="20261223225951 +0000" stop="20261223232911 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت ۲۳:۰۰ (سبلان)</sub-title>
+    <length units="seconds">1760</length>
+  </programme>
+  <programme start="20261223204515 +0000" stop="20261223212525 +0000" channel="sabalan">
+    <title>آقای شهید ایران - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">2411</length>
+  </programme>
+  <programme start="20261223200011 +0000" stop="20261223202729 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (سبلان)</sub-title>
+    <length units="seconds">1638</length>
+  </programme>
+  <programme start="20261223163006 +0000" stop="20261223170232 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>اوشاقلار سلام (سبلان)</sub-title>
+    <length units="seconds">1947</length>
+  </programme>
+  <programme start="20261223155949 +0000" stop="20261223161435 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار 16:00 </sub-title>
+    <length units="seconds">886</length>
+  </programme>
+  <programme start="20261223105951 +0000" stop="20261223111119 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار اردبیل (سبلان)</sub-title>
+    <length units="seconds">686</length>
+  </programme>
+  <programme start="20261223090625 +0000" stop="20261223105147 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>ائویم قراریم (سبلان)</sub-title>
+    <length units="seconds">6322</length>
+  </programme>
+  <programme start="20261223080013 +0000" stop="20261223085326 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>تزه گون (سبلان)</sub-title>
+    <length units="seconds">3192</length>
+  </programme>
+  <programme start="20261223050352 +0000" stop="20261223053127 +0000" channel="sabalan">
+    <title>درس هایی از نهج البلاغه - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (سبلان)</sub-title>
+    <length units="seconds">1656</length>
+  </programme>
+  <programme start="20261223041822 +0000" stop="20261223043812 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>جهان گرد (سبلان)</sub-title>
+    <length units="seconds">1191</length>
+  </programme>
+  <programme start="20261223022724 +0000" stop="20261223025939 +0000" channel="sabalan">
+    <title>دلنوازان -  2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (سبلان)</sub-title>
+    <length units="seconds">1936</length>
+  </programme>
+  <programme start="20261223014932 +0000" stop="20261223022709 +0000" channel="sabalan">
+    <title>2 دی 1405</title>
+    <sub-title>ایرانگرد (سبلان)</sub-title>
+    <length units="seconds">2257</length>
+  </programme>
   <channel id="ilam">
     <display-name>ilam</display-name>
   </channel>
+  <programme start="20261223222607 +0000" stop="20261223230513 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>گفتگوی خبری</sub-title>
+    <length units="seconds">2348</length>
+  </programme>
+  <programme start="20261223215945 +0000" stop="20261223222310 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 22 (ایلام)</sub-title>
+    <length units="seconds">1405</length>
+  </programme>
+  <programme start="20261223203056 +0000" stop="20261223213140 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>شه وه کیانه </sub-title>
+    <length units="seconds">3643</length>
+  </programme>
+  <programme start="20261223195246 +0000" stop="20261223201634 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>پاورقی (ایلام)</sub-title>
+    <length units="seconds">1430</length>
+  </programme>
+  <programme start="20261223190033 +0000" stop="20261223194523 +0000" channel="ilam">
+    <title>بهار اعتکاف - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (ایلام)</sub-title>
+    <length units="seconds">2691</length>
+  </programme>
+  <programme start="20261223182202 +0000" stop="20261223185614 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>ریوار </sub-title>
+    <length units="seconds">2053</length>
+  </programme>
+  <programme start="20261223105937 +0000" stop="20261223115541 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>بنه مال (ایلام)</sub-title>
+    <length units="seconds">3365</length>
+  </programme>
+  <programme start="20261223080004 +0000" stop="20261223094909 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>شه وه کیانه </sub-title>
+    <length units="seconds">6546</length>
+  </programme>
+  <programme start="20261223063413 +0000" stop="20261223065050 +0000" channel="ilam">
+    <title>کتاب 1 - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (ایلام)</sub-title>
+    <length units="seconds">997</length>
+  </programme>
+  <programme start="20261223061808 +0000" stop="20261223062704 +0000" channel="ilam">
+    <title>مباحث احکام و اخلاق - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (ایلام)</sub-title>
+    <length units="seconds">534</length>
+  </programme>
+  <programme start="20261223052608 +0000" stop="20261223054816 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>مناجات حضرت امیرالمومنین </sub-title>
+    <length units="seconds">1328</length>
+  </programme>
+  <programme start="20261223041748 +0000" stop="20261223052158 +0000" channel="ilam">
+    <title>2 دی 1405</title>
+    <sub-title>تلاوت قرآن (ایلام)</sub-title>
+    <length units="seconds">3849</length>
+  </programme>
   <channel id="bushehr">
     <display-name>bushehr</display-name>
   </channel>
+  <programme start="20261223221128 +0000" stop="20261223231847 +0000" channel="bushehr">
+    <title>2 دی 1405</title>
+    <sub-title>گزارش ورزشی (بوشهر)</sub-title>
+    <length units="seconds">4037</length>
+  </programme>
+  <programme start="20261223211444 +0000" stop="20261223220214 +0000" channel="bushehr">
+    <title>خروش حماسی مردم - 2 دی 1405</title>
+    <sub-title>جنگ تحمیلی سوم</sub-title>
+    <length units="seconds">2850</length>
+  </programme>
+  <programme start="20261223205040 +0000" stop="20261223210324 +0000" channel="bushehr">
+    <title>خروش حماسی مردم -  2 دی 1405</title>
+    <sub-title>جنگ تحمیلی سوم</sub-title>
+    <length units="seconds">764</length>
+  </programme>
+  <programme start="20261223200013 +0000" stop="20261223202554 +0000" channel="bushehr">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (بوشهر)</sub-title>
+    <length units="seconds">1540</length>
+  </programme>
+  <programme start="20261223153052 +0000" stop="20261223163115 +0000" channel="bushehr">
+    <title>2 دی 1405</title>
+    <sub-title>بچه های آفتاب</sub-title>
+    <length units="seconds">3622</length>
+  </programme>
+  <programme start="20261223113154 +0000" stop="20261223114719 +0000" channel="bushehr">
+    <title>2 دی 1405</title>
+    <sub-title>پنج دری</sub-title>
+    <length units="seconds">925</length>
+  </programme>
+  <programme start="20261223102345 +0000" stop="20261223112328 +0000" channel="bushehr">
+    <title>ویژه برنامه روز پدر - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (بوشهر)</sub-title>
+    <length units="seconds">3582</length>
+  </programme>
+  <programme start="20261223094600 +0000" stop="20261223100409 +0000" channel="bushehr">
+    <title>مستند سپیده -  2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (بوشهر)</sub-title>
+    <length units="seconds">1089</length>
+  </programme>
+  <programme start="20261223093352 +0000" stop="20261223094559 +0000" channel="bushehr">
+    <title>درختکاری به مناسبت روز پدر -  2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (بوشهر)</sub-title>
+    <length units="seconds">727</length>
+  </programme>
+  <programme start="20261223080553 +0000" stop="20261223082548 +0000" channel="bushehr">
+    <title>2 دی 1405</title>
+    <sub-title>جهان گرد (بوشهر)</sub-title>
+    <length units="seconds">1196</length>
+  </programme>
+  <programme start="20261223060822 +0000" stop="20261223064634 +0000" channel="bushehr">
+    <title>2 دی 1405</title>
+    <sub-title>سحاب رحمت</sub-title>
+    <length units="seconds">2291</length>
+  </programme>
+  <programme start="20261223044830 +0000" stop="20261223052317 +0000" channel="bushehr">
+    <title>2 دی 1405</title>
+    <sub-title>ادعیه و زیارت (بوشهر)</sub-title>
+    <length units="seconds">2087</length>
+  </programme>
+  <programme start="20261223030648 +0000" stop="20261223035747 +0000" channel="bushehr">
+    <title>4 سوی علم - 2 دی 1405</title>
+    <sub-title>برنامه علمی</sub-title>
+    <length units="seconds">3060</length>
+  </programme>
   <channel id="jahanbin">
     <display-name>jahanbin</display-name>
   </channel>
@@ -929,6 +1744,46 @@
   <channel id="khorasanrazavi">
     <display-name>Khorasan Razavi</display-name>
   </channel>
+  <programme start="20261223230144 +0000" stop="20261223233551 +0000" channel="khorasanrazavi">
+    <title>2 دی 1405</title>
+    <sub-title>قاب هنر (خراسان رضوی)</sub-title>
+    <length units="seconds">2048</length>
+  </programme>
+  <programme start="20261223224652 +0000" stop="20261223230143 +0000" channel="khorasanrazavi">
+    <title>2 دی 1405</title>
+    <sub-title>گزارش 5</sub-title>
+    <length units="seconds">892</length>
+  </programme>
+  <programme start="20261223210332 +0000" stop="20261223224315 +0000" channel="khorasanrazavi">
+    <title>2 دی 1405</title>
+    <sub-title>شب شرقی</sub-title>
+    <length units="seconds">5984</length>
+  </programme>
+  <programme start="20261223202530 +0000" stop="20261223205927 +0000" channel="khorasanrazavi">
+    <title>نسل آ مثبت - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (خراسان رضوی)</sub-title>
+    <length units="seconds">2038</length>
+  </programme>
+  <programme start="20261223200020 +0000" stop="20261223202208 +0000" channel="khorasanrazavi">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20</sub-title>
+    <length units="seconds">1308</length>
+  </programme>
+  <programme start="20261223190224 +0000" stop="20261223195225 +0000" channel="khorasanrazavi">
+    <title>2 دی 1405</title>
+    <sub-title>فرکانس</sub-title>
+    <length units="seconds">3002</length>
+  </programme>
+  <programme start="20261223175317 +0000" stop="20261223185210 +0000" channel="khorasanrazavi">
+    <title>ویژه ولادت حضرت علی (ع) - حرم مطهر رضوی -2 دی 1405</title>
+    <sub-title>برنامه مذهبی (خراسان رضوی)</sub-title>
+    <length units="seconds">3532</length>
+  </programme>
+  <programme start="20261223170404 +0000" stop="20261223172842 +0000" channel="khorasanrazavi">
+    <title>2 دی 1405</title>
+    <sub-title>از کعبه تا عدالت</sub-title>
+    <length units="seconds">1478</length>
+  </programme>
   <programme start="20261223120125 +0000" stop="20261223130051 +0000" channel="khorasanrazavi">
     <title>2 دی 1405</title>
     <sub-title>تا آسمان (خراسان رضوی)</sub-title>
@@ -952,6 +1807,41 @@
   <channel id="atrak">
     <display-name>atrak</display-name>
   </channel>
+  <programme start="20261223225917 +0000" stop="20261223232533 +0000" channel="atrak">
+    <title>2 دی 1405</title>
+    <sub-title>یورد (اترک)</sub-title>
+    <length units="seconds">1576</length>
+  </programme>
+  <programme start="20261223202625 +0000" stop="20261223211052 +0000" channel="atrak">
+    <title>2 دی 1405</title>
+    <sub-title>ملت بیدارتر</sub-title>
+    <length units="seconds">2667</length>
+  </programme>
+  <programme start="20261223195953 +0000" stop="20261223201935 +0000" channel="atrak">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (اترک)</sub-title>
+    <length units="seconds">1182</length>
+  </programme>
+  <programme start="20261223190120 +0000" stop="20261223195137 +0000" channel="atrak">
+    <title>2 دی 1405</title>
+    <sub-title>شبهای اترک (اترک)</sub-title>
+    <length units="seconds">3015</length>
+  </programme>
+  <programme start="20261223180551 +0000" stop="20261223184649 +0000" channel="atrak">
+    <title>ترمیم - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اترک)</sub-title>
+    <length units="seconds">2459</length>
+  </programme>
+  <programme start="20261223170903 +0000" stop="20261223175944 +0000" channel="atrak">
+    <title>2 دی 1405</title>
+    <sub-title>پزشک شما (اترک)</sub-title>
+    <length units="seconds">3041</length>
+  </programme>
+  <programme start="20261223165917 +0000" stop="20261223170509 +0000" channel="atrak">
+    <title>مراسم اعتکاف دانش آموزی - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (اترک)</sub-title>
+    <length units="seconds">353</length>
+  </programme>
   <programme start="20261223090421 +0000" stop="20261223101631 +0000" channel="atrak">
     <title>سایه سار - به نام پدر - 2 دی 1405</title>
     <sub-title>برنامه اجتماعی (اترک)</sub-title>
@@ -970,9 +1860,89 @@
   <channel id="khalijefars">
     <display-name>persian gulf channel</display-name>
   </channel>
+  <programme start="20261223232355 +0000" stop="20261224010101 +0000" channel="khalijefars">
+    <title>ارتباط مستقیم - جزیره قشم - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (خلیج فارس)</sub-title>
+    <length units="seconds">5827</length>
+  </programme>
+  <programme start="20261223225952 +0000" stop="20261223232111 +0000" channel="khalijefars">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 23:00 (خلیج فارس)</sub-title>
+    <length units="seconds">1279</length>
+  </programme>
+  <programme start="20261223210039 +0000" stop="20261223215932 +0000" channel="khalijefars">
+    <title>2 دی 1405</title>
+    <sub-title>شو بندر (خلیج فارس)</sub-title>
+    <length units="seconds">3533</length>
+  </programme>
+  <programme start="20261223200006 +0000" stop="20261223202138 +0000" channel="khalijefars">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (خلیج فارس)</sub-title>
+    <length units="seconds">1290</length>
+  </programme>
+  <programme start="20261223190125 +0000" stop="20261223193101 +0000" channel="khalijefars">
+    <title>2 دی 1405</title>
+    <sub-title>گیراش (خلیج فارس)</sub-title>
+    <length units="seconds">1776</length>
+  </programme>
+  <programme start="20261223155430 +0000" stop="20261223165305 +0000" channel="khalijefars">
+    <title>2 دی 1405</title>
+    <sub-title>پرپروک (خلیج فارس)</sub-title>
+    <length units="seconds">3514</length>
+  </programme>
+  <programme start="20261223090244 +0000" stop="20261223110026 +0000" channel="khalijefars">
+    <title>مولای مهر - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (خلیج فارس)</sub-title>
+    <length units="seconds">7063</length>
+  </programme>
+  <programme start="20261223061405 +0000" stop="20261223062300 +0000" channel="khalijefars">
+    <title>2 دی 1405</title>
+    <sub-title>ناشتا</sub-title>
+    <length units="seconds">535</length>
+  </programme>
+  <programme start="20261223060245 +0000" stop="20261223061115 +0000" channel="khalijefars">
+    <title>2 دی 1405</title>
+    <sub-title>دعای عهد (خلیج فارس)</sub-title>
+    <length units="seconds">510</length>
+  </programme>
+  <programme start="20261223052600 +0000" stop="20261223060148 +0000" channel="khalijefars">
+    <title>2 دی 1405</title>
+    <sub-title>تلاوت قرآن (خلیج فارس)</sub-title>
+    <length units="seconds">2147</length>
+  </programme>
+  <programme start="20261223044050 +0000" stop="20261223045640 +0000" channel="khalijefars">
+    <title>دعای توسل - 2 دی 1405</title>
+    <sub-title>ادعیه و زیارت (خلیج فارس)</sub-title>
+    <length units="seconds">951</length>
+  </programme>
   <channel id="khoozestan">
     <display-name>IRIB Khoozestan</display-name>
   </channel>
+  <programme start="20261223230008 +0000" stop="20261223232514 +0000" channel="khoozestan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 23:00 (خوزستان)</sub-title>
+    <length units="seconds">1506</length>
+  </programme>
+  <programme start="20261223212001 +0000" stop="20261223224300 +0000" channel="khoozestan">
+    <title>2 دی 1405</title>
+    <sub-title>شوگار (خوزستان)</sub-title>
+    <length units="seconds">4978</length>
+  </programme>
+  <programme start="20261223190142 +0000" stop="20261223200048 +0000" channel="khoozestan">
+    <title>2 دی 1405</title>
+    <sub-title>مراحب</sub-title>
+    <length units="seconds">3545</length>
+  </programme>
+  <programme start="20261223172638 +0000" stop="20261223173322 +0000" channel="khoozestan">
+    <title>2 دی 1405</title>
+    <sub-title>رایحه</sub-title>
+    <length units="seconds">404</length>
+  </programme>
+  <programme start="20261223170256 +0000" stop="20261223172632 +0000" channel="khoozestan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 17:00 (خوزستان)</sub-title>
+    <length units="seconds">1417</length>
+  </programme>
   <programme start="20261223111354 +0000" stop="20261223120924 +0000" channel="khoozestan">
     <title>مسابقات کشتی  -  2 دی 1405</title>
     <sub-title>مسابقات ورزشی (خوزستان)</sub-title>
@@ -1016,15 +1986,200 @@
   <channel id="eshragh">
     <display-name>eshragh</display-name>
   </channel>
+  <programme start="20261223225951 +0000" stop="20261223232207 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 23:00 (اشراق)</sub-title>
+    <length units="seconds">1336</length>
+  </programme>
+  <programme start="20261223204525 +0000" stop="20261223225225 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>گئجه لر (اشراق)</sub-title>
+    <length units="seconds">7620</length>
+  </programme>
+  <programme start="20261223195959 +0000" stop="20261223202908 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (اشراق)</sub-title>
+    <length units="seconds">1750</length>
+  </programme>
+  <programme start="20261223194637 +0000" stop="20261223195325 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>خط پیگیری</sub-title>
+    <length units="seconds">408</length>
+  </programme>
+  <programme start="20261223192458 +0000" stop="20261223194507 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>به وقت مدرسه</sub-title>
+    <length units="seconds">1208</length>
+  </programme>
+  <programme start="20261223183951 +0000" stop="20261223185630 +0000" channel="eshragh">
+    <title>اعتکاف -  2 دی 1405</title>
+    <sub-title>برنامه مذهبی (اشراق)</sub-title>
+    <length units="seconds">1000</length>
+  </programme>
+  <programme start="20261223174237 +0000" stop="20261223175400 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>خاتم</sub-title>
+    <length units="seconds">684</length>
+  </programme>
+  <programme start="20261223165310 +0000" stop="20261223171835 +0000" channel="eshragh">
+    <title>خلوت بهشتی -  2 دی 1405</title>
+    <sub-title>برنامه مذهبی (اشراق)</sub-title>
+    <length units="seconds">1524</length>
+  </programme>
+  <programme start="20261223155500 +0000" stop="20261223164549 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>ماهک</sub-title>
+    <length units="seconds">3048</length>
+  </programme>
+  <programme start="20261223132715 +0000" stop="20261223135453 +0000" channel="eshragh">
+    <title>مستند نجف - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (اشراق)</sub-title>
+    <length units="seconds">1658</length>
+  </programme>
+  <programme start="20261223124757 +0000" stop="20261223132420 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>این روزها (اشراق)</sub-title>
+    <length units="seconds">2184</length>
+  </programme>
+  <programme start="20261223100027 +0000" stop="20261223105444 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>سیمای زندگی (اشراق)</sub-title>
+    <length units="seconds">3258</length>
+  </programme>
+  <programme start="20261223094643 +0000" stop="20261223095725 +0000" channel="eshragh">
+    <title>پویش نهال کاری ویژه روز پدر -  2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اشراق)</sub-title>
+    <length units="seconds">642</length>
+  </programme>
+  <programme start="20261223064440 +0000" stop="20261223065451 +0000" channel="eshragh">
+    <title>2 دی 1405</title>
+    <sub-title>بارانه (اشراق)</sub-title>
+    <length units="seconds">610</length>
+  </programme>
+  <programme start="20261223061652 +0000" stop="20261223064431 +0000" channel="eshragh">
+    <title>ری میر در سرزمین شمالی- 2 دی 1405</title>
+    <sub-title>برنامه طبیعت و حیات وحش (اشراق)</sub-title>
+    <length units="seconds">1658</length>
+  </programme>
   <channel id="semnan">
     <display-name>channel semnan</display-name>
   </channel>
+  <programme start="20261223080134 +0000" stop="20261223085405 +0000" channel="semnan">
+    <title>فرشی از عشق -  2 دی 1405</title>
+    <sub-title>برنامه فرهنگی و هنری (سمنان)</sub-title>
+    <length units="seconds">3150</length>
+  </programme>
+  <programme start="20261223060550 +0000" stop="20261223070534 +0000" channel="semnan">
+    <title>2 دی 1405</title>
+    <sub-title>ترتیل قرآن کریم (سمنان)</sub-title>
+    <length units="seconds">3582</length>
+  </programme>
+  <programme start="20261223051505 +0000" stop="20261223055358 +0000" channel="semnan">
+    <title>2 دی 1405</title>
+    <sub-title>تا فلق (سمنان)</sub-title>
+    <length units="seconds">2332</length>
+  </programme>
+  <programme start="20261223045855 +0000" stop="20261223051505 +0000" channel="semnan">
+    <title>2 دی 1405</title>
+    <sub-title>چراغ محله (سمنان)</sub-title>
+    <length units="seconds">971</length>
+  </programme>
+  <programme start="20261223044720 +0000" stop="20261223045742 +0000" channel="semnan">
+    <title>2 دی 1405</title>
+    <sub-title>میراثی از سناباد (سمنان)</sub-title>
+    <length units="seconds">622</length>
+  </programme>
+  <programme start="20261223041403 +0000" stop="20261223043915 +0000" channel="semnan">
+    <title>2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (سمنان)</sub-title>
+    <length units="seconds">1510</length>
+  </programme>
   <channel id="hamoon">
     <display-name>hamoon</display-name>
   </channel>
+  <programme start="20261223111939 +0000" stop="20261223112445 +0000" channel="hamoon">
+    <title>2 دی 1405</title>
+    <sub-title>تلاوت قرآن (هامون)</sub-title>
+    <length units="seconds">306</length>
+  </programme>
+  <programme start="20261223110103 +0000" stop="20261223111132 +0000" channel="hamoon">
+    <title>مراسم اعتکاف - مسجد جامع زاهدان - 2 دی 1405</title>
+    <sub-title>ادعیه و زیارت (هامون)</sub-title>
+    <length units="seconds">630</length>
+  </programme>
+  <programme start="20261223080438 +0000" stop="20261223083100 +0000" channel="hamoon">
+    <title>پیاده روی خانوادگی به مناسبت ولادت امیرالمومنین  - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (هامون)</sub-title>
+    <length units="seconds">1573</length>
+  </programme>
+  <programme start="20261223060515 +0000" stop="20261223061557 +0000" channel="hamoon">
+    <title>2 دی 1405</title>
+    <sub-title>دعای عهد (هامون)</sub-title>
+    <length units="seconds">642</length>
+  </programme>
+  <programme start="20261223040259 +0000" stop="20261223044610 +0000" channel="hamoon">
+    <title>لاله خیز - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (هامون)</sub-title>
+    <length units="seconds">2578</length>
+  </programme>
   <channel id="fars">
     <display-name>channel fars</display-name>
   </channel>
+  <programme start="20261223225941 +0000" stop="20261223231738 +0000" channel="fars">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 23:00 (فارس)</sub-title>
+    <length units="seconds">1076</length>
+  </programme>
+  <programme start="20261223210057 +0000" stop="20261223220130 +0000" channel="fars">
+    <title>2 دی 1405</title>
+    <sub-title>عیدانه (فارس)</sub-title>
+    <length units="seconds">3632</length>
+  </programme>
+  <programme start="20261223204647 +0000" stop="20261223205615 +0000" channel="fars">
+    <title>اعتکاف بزرگ جوانان کشو - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (فارس)</sub-title>
+    <length units="seconds">568</length>
+  </programme>
+  <programme start="20261223195942 +0000" stop="20261223202914 +0000" channel="fars">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (فارس)</sub-title>
+    <length units="seconds">1772</length>
+  </programme>
+  <programme start="20261223183003 +0000" stop="20261223184635 +0000" channel="fars">
+    <title>اعتکاف بزرگ جوانان کشور - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (فارس)</sub-title>
+    <length units="seconds">992</length>
+  </programme>
+  <programme start="20261223182627 +0000" stop="20261223182934 +0000" channel="fars">
+    <title>2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (فارس)</sub-title>
+    <length units="seconds">186</length>
+  </programme>
+  <programme start="20261223174628 +0000" stop="20261223181324 +0000" channel="fars">
+    <title>2 دی 1405</title>
+    <sub-title>ته چین</sub-title>
+    <length units="seconds">1616</length>
+  </programme>
+  <programme start="20261223172112 +0000" stop="20261223172508 +0000" channel="fars">
+    <title>2 دی 1405</title>
+    <sub-title>تلاوت قرآن (فارس)</sub-title>
+    <length units="seconds">236</length>
+  </programme>
+  <programme start="20261223171037 +0000" stop="20261223171537 +0000" channel="fars">
+    <title>2 دی 1405</title>
+    <sub-title>روایت ها </sub-title>
+    <length units="seconds">300</length>
+  </programme>
+  <programme start="20261223170243 +0000" stop="20261223170701 +0000" channel="fars">
+    <title>2 دی 1405</title>
+    <sub-title>کاردستی (فارس)</sub-title>
+    <length units="seconds">258</length>
+  </programme>
+  <programme start="20261223163213 +0000" stop="20261223164932 +0000" channel="fars">
+    <title>جشن میلاد حضرت علی (ع)‌- 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (فارس)</sub-title>
+    <length units="seconds">1038</length>
+  </programme>
   <programme start="20261223145159 +0000" stop="20261223150142 +0000" channel="fars">
     <title>2 دی 1405</title>
     <sub-title>رویداد (فارس)</sub-title>
@@ -1068,47 +2223,77 @@
   <channel id="qazvin">
     <display-name>qazvin</display-name>
   </channel>
+  <programme start="20261223111220 +0000" stop="20261223112226 +0000" channel="qazvin">
+    <title>پویش نهال کاری - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (قزوین)</sub-title>
+    <length units="seconds">606</length>
+  </programme>
+  <programme start="20261223073809 +0000" stop="20261223081021 +0000" channel="qazvin">
+    <title>صبح ظهور - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (قزوین)</sub-title>
+    <length units="seconds">1931</length>
+  </programme>
+  <programme start="20261223043609 +0000" stop="20261223053859 +0000" channel="qazvin">
+    <title>2 دی 1405</title>
+    <sub-title>تلاوت نور</sub-title>
+    <length units="seconds">3769</length>
+  </programme>
+  <programme start="20261223040821 +0000" stop="20261223041934 +0000" channel="qazvin">
+    <title>2 دی 1405</title>
+    <sub-title>ده دقیقه (قزوین)</sub-title>
+    <length units="seconds">673</length>
+  </programme>
+  <programme start="20261223031630 +0000" stop="20261223040647 +0000" channel="qazvin">
+    <title>مستند سیاره زمین - 2 دی 1405</title>
+    <sub-title>برنامه طبیعت و حیات وحش (قزوین)</sub-title>
+    <length units="seconds">3017</length>
+  </programme>
+  <programme start="20261223014142 +0000" stop="20261223021259 +0000" channel="qazvin">
+    <title>2 دی 1405</title>
+    <sub-title>دلنوازان (قزوین)</sub-title>
+    <length units="seconds">1877</length>
+  </programme>
+  <programme start="20261223010233 +0000" stop="20261223013433 +0000" channel="qazvin">
+    <title>مستند ایران قزوین - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (قزوین)</sub-title>
+    <length units="seconds">1920</length>
+  </programme>
   <channel id="noor">
     <display-name>noor</display-name>
   </channel>
-  <programme start="20261223125148 +0000" stop="20261223132100 +0000" channel="noor">
-    <title>حجت الاسلام میرهاشم حسینی - 2 دی 1405</title>
-    <sub-title>سخنرانی (نور)</sub-title>
-    <length units="seconds">1752</length>
-  </programme>
-  <programme start="20261223123616 +0000" stop="20261223124808 +0000" channel="noor">
-    <title>2 دی 1405</title>
-    <sub-title>حدیث کسا (نور)</sub-title>
-    <length units="seconds">713</length>
-  </programme>
-  <programme start="20261223123038 +0000" stop="20261223123614 +0000" channel="noor">
-    <title>شرح زیارت جامعه کبیره - 2 دی 1405</title>
-    <sub-title>برنامه مذهبی (نور)</sub-title>
-    <length units="seconds">336</length>
-  </programme>
-  <programme start="20261223121142 +0000" stop="20261223121910 +0000" channel="noor">
-    <title>اقامه نماز ظهر - 2 دی 1405</title>
-    <sub-title>برنامه مذهبی (نور)</sub-title>
-    <length units="seconds">448</length>
-  </programme>
-  <programme start="20261223114213 +0000" stop="20261223121141 +0000" channel="noor">
-    <title>ارتباط مستقیم با حرم مطهر - 2 دی 1405</title>
-    <sub-title>برنامه مذهبی (نور)</sub-title>
-    <length units="seconds">1768</length>
-  </programme>
-  <programme start="20261223110548 +0000" stop="20261223111809 +0000" channel="noor">
-    <title>2 دی 1405</title>
-    <sub-title>دوربین قم (نور)</sub-title>
-    <length units="seconds">741</length>
-  </programme>
-  <programme start="20261223090133 +0000" stop="20261223110313 +0000" channel="noor">
-    <title>2 دی 1405</title>
-    <sub-title>صبحانه (نور)</sub-title>
-    <length units="seconds">7300</length>
-  </programme>
   <channel id="aflak">
     <display-name>aflak channel</display-name>
   </channel>
+  <programme start="20261223105544 +0000" stop="20261223112445 +0000" channel="aflak">
+    <title>نبض گلها - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (لرستان)</sub-title>
+    <length units="seconds">1741</length>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100208 +0000" channel="aflak">
+    <title>2 دی 1405</title>
+    <sub-title>صبح عالی</sub-title>
+    <length units="seconds">3728</length>
+  </programme>
+  <programme start="20261223063054 +0000" stop="20261223071555 +0000" channel="aflak">
+    <title>2 دی 1405</title>
+    <sub-title>روایت فتح (لرستان)</sub-title>
+    <length units="seconds">2701</length>
+  </programme>
+  <programme start="20261223061417 +0000" stop="20261223062950 +0000" channel="aflak">
+    <title>2 دی 1405</title>
+    <sub-title>سند افتخار (لرستان)</sub-title>
+    <length units="seconds">933</length>
+  </programme>
+  <programme start="20261223060506 +0000" stop="20261223060944 +0000" channel="aflak">
+    <title>2 دی 1405</title>
+    <sub-title>گنجینه احکام (لرستان)</sub-title>
+    <length units="seconds">278</length>
+  </programme>
+  <programme start="20261223044701 +0000" stop="20261223052244 +0000" channel="aflak">
+    <title>2 دی 1405</title>
+    <sub-title>برنامه مذهبی (لرستان)</sub-title>
+    <length units="seconds">2143</length>
+  </programme>
   <channel id="kerman">
     <display-name>kerman</display-name>
   </channel>
@@ -1121,15 +2306,160 @@
   <channel id="kish">
     <display-name>kish</display-name>
   </channel>
+  <programme start="20261223105524 +0000" stop="20261223114104 +0000" channel="kish">
+    <title>2 دی 1405</title>
+    <sub-title>کیش و زندگی (کیش)</sub-title>
+    <length units="seconds">2740</length>
+  </programme>
+  <programme start="20261223090118 +0000" stop="20261223100003 +0000" channel="kish">
+    <title>2 دی 1405</title>
+    <sub-title>کیشانه (کیش)</sub-title>
+    <length units="seconds">3526</length>
+  </programme>
+  <programme start="20261223060246 +0000" stop="20261223061119 +0000" channel="kish">
+    <title>2 دی 1405</title>
+    <sub-title>دعای عهد (کیش)</sub-title>
+    <length units="seconds">512</length>
+  </programme>
+  <programme start="20261223053129 +0000" stop="20261223060149 +0000" channel="kish">
+    <title>2 دی 1405</title>
+    <sub-title>تلاوت قرآن (کیش)</sub-title>
+    <length units="seconds">1820</length>
+  </programme>
+  <programme start="20261223045738 +0000" stop="20261223050852 +0000" channel="kish">
+    <title>جهانگرد - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (کیش)</sub-title>
+    <length units="seconds">675</length>
+  </programme>
+  <programme start="20261223044056 +0000" stop="20261223045646 +0000" channel="kish">
+    <title>دعای توسل - 2 دی 1405</title>
+    <sub-title>ادعیه و زیارت (کیش)</sub-title>
+    <length units="seconds">951</length>
+  </programme>
   <channel id="sabz">
     <display-name>sabz</display-name>
   </channel>
   <channel id="baran">
     <display-name>Baran Channel</display-name>
   </channel>
+  <programme start="20261223230025 +0000" stop="20261223232033 +0000" channel="baran">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 23:00 (باران)</sub-title>
+    <length units="seconds">1208</length>
+  </programme>
+  <programme start="20261223214511 +0000" stop="20261223225203 +0000" channel="baran">
+    <title>2 دی 1405</title>
+    <sub-title>باید برخاست</sub-title>
+    <length units="seconds">4012</length>
+  </programme>
+  <programme start="20261223211445 +0000" stop="20261223213224 +0000" channel="baran">
+    <title>2 دی 1405</title>
+    <sub-title>لوجنک (باران)</sub-title>
+    <length units="seconds">1058</length>
+  </programme>
+  <programme start="20261223204934 +0000" stop="20261223210723 +0000" channel="baran">
+    <title>دمای همدلی-   2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (باران)</sub-title>
+    <length units="seconds">1070</length>
+  </programme>
+  <programme start="20261223200007 +0000" stop="20261223202413 +0000" channel="baran">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (باران)</sub-title>
+    <length units="seconds">1446</length>
+  </programme>
+  <programme start="20261223193009 +0000" stop="20261223194407 +0000" channel="baran">
+    <title>حافظان امنیت - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (باران)</sub-title>
+    <length units="seconds">838</length>
+  </programme>
+  <programme start="20261223181124 +0000" stop="20261223183100 +0000" channel="baran">
+    <title>2 دی 1405</title>
+    <sub-title>ایلجار (باران)</sub-title>
+    <length units="seconds">1176</length>
+  </programme>
+  <programme start="20261223175606 +0000" stop="20261223180808 +0000" channel="baran">
+    <title>کیوی -  2 دی 1405</title>
+    <sub-title>گیلان جان (باران)</sub-title>
+    <length units="seconds">722</length>
+  </programme>
+  <programme start="20261223174510 +0000" stop="20261223175210 +0000" channel="baran">
+    <title>گزارش مردمی - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (باران)</sub-title>
+    <length units="seconds">420</length>
+  </programme>
+  <programme start="20261223113300 +0000" stop="20261223115049 +0000" channel="baran">
+    <title>ویژه برنامه اعتکاف -  2 دی 1405</title>
+    <sub-title>برنامه مذهبی (باران)</sub-title>
+    <length units="seconds">1068</length>
+  </programme>
+  <programme start="20261223100637 +0000" stop="20261223105452 +0000" channel="baran">
+    <title>2 دی 1405</title>
+    <sub-title>دوازده روی هشت (باران)</sub-title>
+    <length units="seconds">2896</length>
+  </programme>
+  <programme start="20261223094722 +0000" stop="20261223100017 +0000" channel="baran">
+    <title>پنجمین پویش ملی نهال کاری، سایه سار - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (باران)</sub-title>
+    <length units="seconds">774</length>
+  </programme>
+  <programme start="20261223065126 +0000" stop="20261223075635 +0000" channel="baran">
+    <title>2 دی 1405</title>
+    <sub-title>سلام ایران</sub-title>
+    <length units="seconds">3908</length>
+  </programme>
+  <programme start="20261223062546 +0000" stop="20261223063220 +0000" channel="baran">
+    <title>قلعه رودخان - 2 دی 1405</title>
+    <sub-title>گیلان جان (باران)</sub-title>
+    <length units="seconds">394</length>
+  </programme>
+  <programme start="20261223060350 +0000" stop="20261223061230 +0000" channel="baran">
+    <title>دعای 48 صحیفه سجادیه - 2 دی 1405</title>
+    <sub-title>ادعیه و زیارت (باران)</sub-title>
+    <length units="seconds">520</length>
+  </programme>
+  <programme start="20261223041938 +0000" stop="20261223052734 +0000" channel="baran">
+    <title>2 دی 1405</title>
+    <sub-title>ترتیل قرآن کریم (باران)</sub-title>
+    <length units="seconds">4076</length>
+  </programme>
   <channel id="kordestan">
     <display-name>kordestan channel</display-name>
   </channel>
+  <programme start="20261223220024 +0000" stop="20261223222335 +0000" channel="kordestan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 22 (کردستان)</sub-title>
+    <length units="seconds">1390</length>
+  </programme>
+  <programme start="20261223210024 +0000" stop="20261223215428 +0000" channel="kordestan">
+    <title>2 دی 1405</title>
+    <sub-title>دیسان شه و</sub-title>
+    <length units="seconds">3243</length>
+  </programme>
+  <programme start="20261223195928 +0000" stop="20261223201330 +0000" channel="kordestan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20 (کردستان)</sub-title>
+    <length units="seconds">842</length>
+  </programme>
+  <programme start="20261223191243 +0000" stop="20261223193613 +0000" channel="kordestan">
+    <title>آقای شهید ایران - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (کردستان)</sub-title>
+    <length units="seconds">1410</length>
+  </programme>
+  <programme start="20261223174109 +0000" stop="20261223180509 +0000" channel="kordestan">
+    <title>2 دی 1405</title>
+    <sub-title>به ره و رووناکی (کردستان)</sub-title>
+    <length units="seconds">1438</length>
+  </programme>
+  <programme start="20261223164739 +0000" stop="20261223170416 +0000" channel="kordestan">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 16:45 (کردستان)</sub-title>
+    <length units="seconds">998</length>
+  </programme>
+  <programme start="20261223161123 +0000" stop="20261223164221 +0000" channel="kordestan">
+    <title>2 دی 1405</title>
+    <sub-title>په پوله کانی نیشتمان (کردستان)</sub-title>
+    <length units="seconds">1857</length>
+  </programme>
   <programme start="20261223121623 +0000" stop="20261223122047 +0000" channel="kordestan">
     <title>آقای حمیدرضا احمدی وفا - 2 دی 1405</title>
     <sub-title>تلاوت قرآن (کردستان)</sub-title>
@@ -1153,12 +2483,97 @@
   <channel id="taban">
     <display-name>taban</display-name>
   </channel>
+  <programme start="20261223123121 +0000" stop="20261223131720 +0000" channel="taban">
+    <title>2 دی 1405</title>
+    <sub-title>آیینه ذکر (یزد)</sub-title>
+    <length units="seconds">2758</length>
+  </programme>
+  <programme start="20261223114713 +0000" stop="20261223115148 +0000" channel="taban">
+    <title>2 دی 1405</title>
+    <sub-title>تلاوت قرآن (یزد)</sub-title>
+    <length units="seconds">275</length>
+  </programme>
+  <programme start="20261223100121 +0000" stop="20261223113352 +0000" channel="taban">
+    <title>عیدانه - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (یزد)</sub-title>
+    <length units="seconds">5551</length>
+  </programme>
+  <programme start="20261223061459 +0000" stop="20261223065750 +0000" channel="taban">
+    <title>میز سرآشپز - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (یزد)</sub-title>
+    <length units="seconds">2571</length>
+  </programme>
+  <programme start="20261223060347 +0000" stop="20261223060816 +0000" channel="taban">
+    <title>2 دی 1405</title>
+    <sub-title>آن روزها (یزد)</sub-title>
+    <length units="seconds">270</length>
+  </programme>
+  <programme start="20261223052858 +0000" stop="20261223053729 +0000" channel="taban">
+    <title>2 دی 1405</title>
+    <sub-title>دعای عهد (یزد)</sub-title>
+    <length units="seconds">511</length>
+  </programme>
   <channel id="tabarestan">
     <display-name>tabarestan</display-name>
   </channel>
+  <programme start="20261223111557 +0000" stop="20261223113049 +0000" channel="tabarestan">
+    <title>بارانه - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (تبرستان)</sub-title>
+    <length units="seconds">890</length>
+  </programme>
+  <programme start="20261223110428 +0000" stop="20261223110849 +0000" channel="tabarestan">
+    <title>2 دی 1405</title>
+    <sub-title>مازرونی قاب</sub-title>
+    <length units="seconds">260</length>
+  </programme>
+  <programme start="20261223090030 +0000" stop="20261223103001 +0000" channel="tabarestan">
+    <title>2 دی 1405</title>
+    <sub-title>افتاب سو</sub-title>
+    <length units="seconds">5354</length>
+  </programme>
+  <programme start="20261223070901 +0000" stop="20261223075535 +0000" channel="tabarestan">
+    <title>2 دی 1405</title>
+    <sub-title>صواحی</sub-title>
+    <length units="seconds">2792</length>
+  </programme>
+  <programme start="20261223060332 +0000" stop="20261223061202 +0000" channel="tabarestan">
+    <title>2 دی 1405</title>
+    <sub-title>دعای عهد (تبرستان)</sub-title>
+    <length units="seconds">511</length>
+  </programme>
+  <programme start="20261223055301 +0000" stop="20261223060129 +0000" channel="tabarestan">
+    <title>2 دی 1405</title>
+    <sub-title>تلاوت قرآن (تبرستان)</sub-title>
+    <length units="seconds">508</length>
+  </programme>
   <channel id="aftab">
     <display-name>aftab channel</display-name>
   </channel>
+  <programme start="20261223230028 +0000" stop="20261223232505 +0000" channel="aftab">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 23:00 (آفتاب)</sub-title>
+    <length units="seconds">1476</length>
+  </programme>
+  <programme start="20261223220015 +0000" stop="20261223225750 +0000" channel="aftab">
+    <title>2 دی 1405</title>
+    <sub-title>چهار سوق همدلی (آفتاب)</sub-title>
+    <length units="seconds">3455</length>
+  </programme>
+  <programme start="20261223205546 +0000" stop="20261223215425 +0000" channel="aftab">
+    <title>2 دی 1405 - باید برخاست</title>
+    <sub-title>برنامه اجتماعی (آفتاب)</sub-title>
+    <length units="seconds">3519</length>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223203511 +0000" channel="aftab">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (آفتاب)</sub-title>
+    <length units="seconds">2110</length>
+  </programme>
+  <programme start="20261223191313 +0000" stop="20261223194805 +0000" channel="aftab">
+    <title>2 دی 1405</title>
+    <sub-title>فرزندان روح الله</sub-title>
+    <length units="seconds">2090</length>
+  </programme>
   <programme start="20261223114845 +0000" stop="20261223120435 +0000" channel="aftab">
     <title>2 دی 1405</title>
     <sub-title>حدیث کساء (آفتاب)</sub-title>
@@ -1230,9 +2645,84 @@
   <channel id="sina">
     <display-name>hamedan</display-name>
   </channel>
+  <programme start="20261223105905 +0000" stop="20261223115909 +0000" channel="sina">
+    <title>2 دی 1405</title>
+    <sub-title>خانه و زندگی (همدان)</sub-title>
+    <length units="seconds">3604</length>
+  </programme>
+  <programme start="20261223092720 +0000" stop="20261223093611 +0000" channel="sina">
+    <title>پویش نهال کاری - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (همدان)</sub-title>
+    <length units="seconds">531</length>
+  </programme>
+  <programme start="20261223085908 +0000" stop="20261223092718 +0000" channel="sina">
+    <title>2 دی 1405</title>
+    <sub-title>سیمای کودک (همدان)</sub-title>
+    <length units="seconds">1689</length>
+  </programme>
+  <programme start="20261223061336 +0000" stop="20261223064149 +0000" channel="sina">
+    <title>2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (همدان)</sub-title>
+    <length units="seconds">1691</length>
+  </programme>
+  <programme start="20261223041412 +0000" stop="20261223051419 +0000" channel="sina">
+    <title>2 دی 1405</title>
+    <sub-title>ترتیل قرآن کریم (همدان)</sub-title>
+    <length units="seconds">3608</length>
+  </programme>
+  <programme start="20261223034450 +0000" stop="20261223041400 +0000" channel="sina">
+    <title>2 دی 1405</title>
+    <sub-title>چشم و چراغ (همدان)</sub-title>
+    <length units="seconds">1751</length>
+  </programme>
+  <programme start="20261223015957 +0000" stop="20261223024706 +0000" channel="sina">
+    <title>4 سوی علم - 2 دی 1405</title>
+    <sub-title>برنامه علمی (همدان)</sub-title>
+    <length units="seconds">2829</length>
+  </programme>
   <channel id="khavaran">
     <display-name>khavaran</display-name>
   </channel>
+  <programme start="20261223212248 +0000" stop="20261223230225 +0000" channel="khavaran">
+    <title>شب اناری - 2 دی 1405</title>
+    <sub-title>برنامه اجتماعی (خاوران)</sub-title>
+    <length units="seconds">5976</length>
+  </programme>
+  <programme start="20261223203406 +0000" stop="20261223211630 +0000" channel="khavaran">
+    <title>2 دی 1405</title>
+    <sub-title>تا پای جان</sub-title>
+    <length units="seconds">2544</length>
+  </programme>
+  <programme start="20261223200024 +0000" stop="20261223202519 +0000" channel="khavaran">
+    <title>2 دی 1405</title>
+    <sub-title>اخبار ساعت 20:00 (خاوران)</sub-title>
+    <length units="seconds">1496</length>
+  </programme>
+  <programme start="20261223183415 +0000" stop="20261223185617 +0000" channel="khavaran">
+    <title>اعتکاف دل ها - قسمت سوم -  2 دی 1405</title>
+    <sub-title>برنامه مذهبی (خاوران)</sub-title>
+    <length units="seconds">1322</length>
+  </programme>
+  <programme start="20261223180153 +0000" stop="20261223183308 +0000" channel="khavaran">
+    <title>2 دی 1405</title>
+    <sub-title>چکه (خاوران)</sub-title>
+    <length units="seconds">1875</length>
+  </programme>
+  <programme start="20261223172056 +0000" stop="20261223173223 +0000" channel="khavaran">
+    <title>2 دی 1405</title>
+    <sub-title>به روایت مردم</sub-title>
+    <length units="seconds">687</length>
+  </programme>
+  <programme start="20261223163501 +0000" stop="20261223164241 +0000" channel="khavaran">
+    <title>در جمع معتکفان - مسجد امام حسین ع - 2 دی 1405</title>
+    <sub-title>برنامه مذهبی (خاوران)</sub-title>
+    <length units="seconds">458</length>
+  </programme>
+  <programme start="20261223160412 +0000" stop="20261223162455 +0000" channel="khavaran">
+    <title>دستچین - 2 دی 1405</title>
+    <sub-title>برنامه فرهنگی و هنری (خاوران)</sub-title>
+    <length units="seconds">1244</length>
+  </programme>
   <programme start="20261223130900 +0000" stop="20261223132013 +0000" channel="khavaran">
     <title>2 دی 1405</title>
     <sub-title>کنترل نامحسوس</sub-title>
