@@ -3,6 +3,41 @@
   <channel id="tv1">
     <display-name>channel 1</display-name>
   </channel>
+  <programme start="20261230161343 +0000" stop="20261230161743 +0000" channel="tv1">
+    <title>9 دی 1405 - بخش 2</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">240</length>
+  </programme>
+  <programme start="20261230135958 +0000" stop="20261230145856 +0000" channel="tv1">
+    <title>9 دی 1405</title>
+    <sub-title>اخبار نیمروزی </sub-title>
+    <length units="seconds">3538</length>
+  </programme>
+  <programme start="20261230124440 +0000" stop="20261230132804 +0000" channel="tv1">
+    <title>9 دی 1405</title>
+    <sub-title>سیمای خانواده 1405</sub-title>
+    <length units="seconds">2298</length>
+  </programme>
+  <programme start="20261230123041 +0000" stop="20261230123411 +0000" channel="tv1">
+    <title>9 دی 1405</title>
+    <sub-title>بلندای همت</sub-title>
+    <length units="seconds">210</length>
+  </programme>
+  <programme start="20261230122602 +0000" stop="20261230123039 +0000" channel="tv1">
+    <title>9 دی 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">276</length>
+  </programme>
+  <programme start="20261230121239 +0000" stop="20261230122558 +0000" channel="tv1">
+    <title>9 دی 1405</title>
+    <sub-title>آفتاب شرقی 1405</sub-title>
+    <length units="seconds">800</length>
+  </programme>
+  <programme start="20261230090034 +0000" stop="20261230104552 +0000" channel="tv1">
+    <title>9 دی 1405</title>
+    <sub-title>ایران ما (شبکه ۱)</sub-title>
+    <length units="seconds">6040</length>
+  </programme>
   <programme start="20261230075943 +0000" stop="20261230083009 +0000" channel="tv1">
     <title>9 دی 1405</title>
     <sub-title>اخبار ساعت 8:00 (شبکه ۱)</sub-title>
@@ -31,9 +66,59 @@
   <channel id="tv2">
     <display-name>channel 2</display-name>
   </channel>
+  <programme start="20261230141528 +0000" stop="20261230145545 +0000" channel="tv2">
+    <title>گزارش اقلیت - ۹ دی ۱۴۰۵</title>
+    <sub-title>برنامه سیاسی تاریخی (شبکه 2)</sub-title>
+    <length units="seconds">2418</length>
+  </programme>
+  <programme start="20261230121535 +0000" stop="20261230134134 +0000" channel="tv2">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>ایران ما (شبکه ۲)</sub-title>
+    <length units="seconds">5024</length>
+  </programme>
+  <programme start="20261230070045 +0000" stop="20261230095730 +0000" channel="tv2">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>صبحانه ایرانی ۱۴۰۵</sub-title>
+    <length units="seconds">10002</length>
+  </programme>
   <channel id="tv3">
     <display-name>channel 3</display-name>
   </channel>
+  <programme start="20261230152856 +0000" stop="20261230154705 +0000" channel="tv3">
+    <title>9 دی 1405</title>
+    <sub-title>روی ماه هلال احمر </sub-title>
+    <length units="seconds">1090</length>
+  </programme>
+  <programme start="20261230130702 +0000" stop="20261230135947 +0000" channel="tv3">
+    <title>9 دی 1405 - حجت الاسلام والمسلمین عابدینی</title>
+    <sub-title>سمت خدا 1405</sub-title>
+    <length units="seconds">3166</length>
+  </programme>
+  <programme start="20261230124310 +0000" stop="20261230130222 +0000" channel="tv3">
+    <title>پیشنهاد سرآشپز - ملانزانه</title>
+    <sub-title>سرآشپز</sub-title>
+    <length units="seconds">1152</length>
+  </programme>
+  <programme start="20261230120255 +0000" stop="20261230122444 +0000" channel="tv3">
+    <title>9 دی 1405 - بخش 1</title>
+    <sub-title>اذان و نماز (شبکه ۳)</sub-title>
+    <length units="seconds">1308</length>
+  </programme>
+  <programme start="20261230110331 +0000" stop="20261230120037 +0000" channel="tv3">
+    <title>9 دی 1405</title>
+    <sub-title>طبیب 1405</sub-title>
+    <length units="seconds">3066</length>
+  </programme>
+  <programme start="20261230105110 +0000" stop="20261230105700 +0000" channel="tv3">
+    <title>9 دی 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">350</length>
+  </programme>
+  <programme start="20261230080444 +0000" stop="20261230094000 +0000" channel="tv3">
+    <title>9 دی 1405</title>
+    <sub-title>سلام صبح بخیر 1405</sub-title>
+    <length units="seconds">5374</length>
+  </programme>
   <programme start="20261230065008 +0000" stop="20261230075505 +0000" channel="tv3">
     <title>9 دی 1405</title>
     <sub-title>ایران ما (شبکه ۳)</sub-title>
@@ -57,6 +142,21 @@
   <channel id="tv4">
     <display-name>channel 4</display-name>
   </channel>
+  <programme start="20261230163051 +0000" stop="20261230163518 +0000" channel="tv4">
+    <title>9 دی 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">267</length>
+  </programme>
+  <programme start="20261230150118 +0000" stop="20261230154555 +0000" channel="tv4">
+    <title>9 دی 1405</title>
+    <sub-title>ایران ما (شبکه 4)</sub-title>
+    <length units="seconds">2676</length>
+  </programme>
+  <programme start="20261230133048 +0000" stop="20261230142943 +0000" channel="tv4">
+    <title>8 دی 1405 - میز یادآور</title>
+    <sub-title>سوره 1405</sub-title>
+    <length units="seconds">3536</length>
+  </programme>
   <programme start="20261230062129 +0000" stop="20261230065250 +0000" channel="tv4">
     <title>9 دی 1405</title>
     <sub-title>صهبای تسنیم</sub-title>
@@ -75,6 +175,141 @@
   <channel id="irinn">
     <display-name>channel irinn</display-name>
   </channel>
+  <programme start="20261230170006 +0000" stop="20261230170935 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 17:00 (خبر)</sub-title>
+    <length units="seconds">570</length>
+  </programme>
+  <programme start="20261230163524 +0000" stop="20261230165905 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>شامات (خبر)</sub-title>
+    <length units="seconds">1420</length>
+  </programme>
+  <programme start="20261230163004 +0000" stop="20261230163523 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 16:30 </sub-title>
+    <length units="seconds">318</length>
+  </programme>
+  <programme start="20261230161054 +0000" stop="20261230163000 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>مستند خبر</sub-title>
+    <length units="seconds">1146</length>
+  </programme>
+  <programme start="20261230160007 +0000" stop="20261230161044 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 16:00</sub-title>
+    <length units="seconds">638</length>
+  </programme>
+  <programme start="20261230154236 +0000" stop="20261230155947 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>آقای فرهنگ دوست</sub-title>
+    <length units="seconds">1030</length>
+  </programme>
+  <programme start="20261230145907 +0000" stop="20261230154234 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>میز اقتصاد (خبر)</sub-title>
+    <length units="seconds">2608</length>
+  </programme>
+  <programme start="20261230135959 +0000" stop="20261230145906 +0000" channel="irinn">
+    <title>9 دی 1405</title>
+    <sub-title>اخبار ساعت 14:00</sub-title>
+    <length units="seconds">3546</length>
+  </programme>
+  <programme start="20261230132919 +0000" stop="20261230134314 +0000" channel="irinn">
+    <title>9 دی 1405</title>
+    <sub-title>جهان نما</sub-title>
+    <length units="seconds">834</length>
+  </programme>
+  <programme start="20261230131229 +0000" stop="20261230132748 +0000" channel="irinn">
+    <title>9 دی 1405 - مجید عباسی</title>
+    <sub-title>نبرد هرمز</sub-title>
+    <length units="seconds">918</length>
+  </programme>
+  <programme start="20261230130001 +0000" stop="20261230131229 +0000" channel="irinn">
+    <title>9 دی 1405</title>
+    <sub-title>اخبار ساعت 13:00 </sub-title>
+    <length units="seconds">748</length>
+  </programme>
+  <programme start="20261230124507 +0000" stop="20261230125627 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ورزشی ساعت 12:45 </sub-title>
+    <length units="seconds">682</length>
+  </programme>
+  <programme start="20261230123809 +0000" stop="20261230124446 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>برنامه سیاسی تاریخی (خبر)</sub-title>
+    <length units="seconds">396</length>
+  </programme>
+  <programme start="20261230120008 +0000" stop="20261230121335 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 12:00 </sub-title>
+    <length units="seconds">614</length>
+  </programme>
+  <programme start="20261230113503 +0000" stop="20261230115813 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>روایت اقتدار</sub-title>
+    <length units="seconds">1390</length>
+  </programme>
+  <programme start="20261230113008 +0000" stop="20261230113501 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 11:30 </sub-title>
+    <length units="seconds">294</length>
+  </programme>
+  <programme start="20261230111027 +0000" stop="20261230112743 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵ - رضا صارمی راد</title>
+    <sub-title>نبرد هرمز</sub-title>
+    <length units="seconds">1036</length>
+  </programme>
+  <programme start="20261230110007 +0000" stop="20261230111025 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 11:00 (خبر)</sub-title>
+    <length units="seconds">618</length>
+  </programme>
+  <programme start="20261230105248 +0000" stop="20261230105712 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>روی خط خبر</sub-title>
+    <length units="seconds">264</length>
+  </programme>
+  <programme start="20261230103011 +0000" stop="20261230105244 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>خبر رسانه</sub-title>
+    <length units="seconds">1352</length>
+  </programme>
+  <programme start="20261230101109 +0000" stop="20261230102608 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>نگاهی به مطبوعات</sub-title>
+    <length units="seconds">898</length>
+  </programme>
+  <programme start="20261230100004 +0000" stop="20261230101107 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 10:00 </sub-title>
+    <length units="seconds">664</length>
+  </programme>
+  <programme start="20261230094048 +0000" stop="20261230095934 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>آنسوی دیوار چین</sub-title>
+    <length units="seconds">1126</length>
+  </programme>
+  <programme start="20261230093005 +0000" stop="20261230094046 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ورزشی ساعت 9:30 </sub-title>
+    <length units="seconds">640</length>
+  </programme>
+  <programme start="20261230090931 +0000" stop="20261230092708 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵ - مهدی خورسند</title>
+    <sub-title>نبرد هرمز</sub-title>
+    <length units="seconds">1056</length>
+  </programme>
+  <programme start="20261230090006 +0000" stop="20261230090929 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>اخبار ساعت 9:00 (خبر)</sub-title>
+    <length units="seconds">564</length>
+  </programme>
+  <programme start="20261230083122 +0000" stop="20261230085704 +0000" channel="irinn">
+    <title>۹ دی ۱۴۰۵ - روح الله زحمتکش</title>
+    <sub-title>روی خط خبر</sub-title>
+    <length units="seconds">1542</length>
+  </programme>
   <programme start="20261230075958 +0000" stop="20261230083017 +0000" channel="irinn">
     <title>۹ دی ۱۴۰۵</title>
     <sub-title>اخبار ساعت 8:00</sub-title>
@@ -142,15 +377,39 @@
   </programme>
   <programme start="20261230000007 +0000" stop="20261230003138 +0000" channel="irinn">
     <title>9 دی 1405</title>
-    <sub-title>اخبار ساعت 12:00 </sub-title>
+    <sub-title>اخبار ساعت 24:00 (خبر)</sub-title>
     <length units="seconds">1892</length>
   </programme>
   <channel id="nasim">
     <display-name>Nasim</display-name>
   </channel>
+  <programme start="20261230110137 +0000" stop="20261230114615 +0000" channel="nasim">
+    <title>9 دی 1405</title>
+    <sub-title>ایران ما (نسیم)</sub-title>
+    <length units="seconds">2678</length>
+  </programme>
   <channel id="varzesh">
     <display-name>channel varzesh</display-name>
   </channel>
+  <programme start="20261230155352 +0000" stop="20261230163946 +0000" channel="varzesh">
+    <title>مراسم تجلیل از قهرمانان آسیایی</title>
+    <length units="seconds">2754</length>
+  </programme>
+  <programme start="20261230123133 +0000" stop="20261230134935 +0000" channel="varzesh">
+    <title>فوتبال خاطره انگیز ، استقلال ، پیروزی - 9 دی 1405</title>
+    <sub-title>فوتبال های خاطره انگیز (ایران)</sub-title>
+    <length units="seconds">4682</length>
+  </programme>
+  <programme start="20261230100054 +0000" stop="20261230102316 +0000" channel="varzesh">
+    <title>9 دی 1405</title>
+    <sub-title>دست اول 1405</sub-title>
+    <length units="seconds">1342</length>
+  </programme>
+  <programme start="20261230082914 +0000" stop="20261230093130 +0000" channel="varzesh">
+    <title>9 دی 1405</title>
+    <sub-title>کوه گشت (شبکه ورزش)</sub-title>
+    <length units="seconds">3736</length>
+  </programme>
   <programme start="20261230060153 +0000" stop="20261230063843 +0000" channel="varzesh">
     <title>9 دی 1405</title>
     <sub-title>رخصت</sub-title>
@@ -162,24 +421,429 @@
   <channel id="pooya">
     <display-name>channel pooya</display-name>
   </channel>
+  <programme start="20261230164911 +0000" stop="20261230165637 +0000" channel="pooya">
+    <title>ایران رنگی - 9 دی 1405</title>
+    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
+    <length units="seconds">446</length>
+  </programme>
+  <programme start="20261230160141 +0000" stop="20261230162358 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>ماجراهای نوید</sub-title>
+    <length units="seconds">1338</length>
+  </programme>
+  <programme start="20261230155551 +0000" stop="20261230155929 +0000" channel="pooya">
+    <title>خانواده با حال ها -9 دی 1405</title>
+    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
+    <length units="seconds">218</length>
+  </programme>
+  <programme start="20261230152054 +0000" stop="20261230152534 +0000" channel="pooya">
+    <title>ایران من - 9 دی 1405</title>
+    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
+    <length units="seconds">280</length>
+  </programme>
+  <programme start="20261230150122 +0000" stop="20261230151820 +0000" channel="pooya">
+    <title>قسمت 45</title>
+    <sub-title>راز شهر سوخته</sub-title>
+    <length units="seconds">1018</length>
+  </programme>
+  <programme start="20261230141933 +0000" stop="20261230143220 +0000" channel="pooya">
+    <title>قسمت 22</title>
+    <sub-title>ماجراهای میرزا بلد ۲</sub-title>
+    <length units="seconds">768</length>
+  </programme>
+  <programme start="20261230140441 +0000" stop="20261230141853 +0000" channel="pooya">
+    <title>قسمت 57</title>
+    <sub-title>قصه های ناخوانده</sub-title>
+    <length units="seconds">852</length>
+  </programme>
+  <programme start="20261230135902 +0000" stop="20261230140034 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>کاردستی های مهدپویا 2</sub-title>
+    <length units="seconds">92</length>
+  </programme>
+  <programme start="20261230134147 +0000" stop="20261230134200 +0000" channel="pooya">
+    <title>دختری به نام زهرا - 9 دی 1405</title>
+    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
+    <length units="seconds">14</length>
+  </programme>
+  <programme start="20261230134020 +0000" stop="20261230134110 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>آزمایش مهدپویا</sub-title>
+    <length units="seconds">50</length>
+  </programme>
+  <programme start="20261230133119 +0000" stop="20261230134018 +0000" channel="pooya">
+    <title>قسمت 124</title>
+    <sub-title>ببعی</sub-title>
+    <length units="seconds">540</length>
+  </programme>
+  <programme start="20261230131605 +0000" stop="20261230132823 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>خدا چه آفریده</sub-title>
+    <length units="seconds">736</length>
+  </programme>
+  <programme start="20261230131434 +0000" stop="20261230131541 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>آزمایش مهدپویا</sub-title>
+    <length units="seconds">66</length>
+  </programme>
+  <programme start="20261230130108 +0000" stop="20261230131431 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>پیم  و پم</sub-title>
+    <length units="seconds">802</length>
+  </programme>
+  <programme start="20261230125810 +0000" stop="20261230130056 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>قصه های لینا لونا</sub-title>
+    <length units="seconds">166</length>
+  </programme>
+  <programme start="20261230124339 +0000" stop="20261230124433 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>آزمایش مهدپویا</sub-title>
+    <length units="seconds">54</length>
+  </programme>
+  <programme start="20261230121606 +0000" stop="20261230122140 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>زیر گنبد فیروزه ای </sub-title>
+    <length units="seconds">334</length>
+  </programme>
+  <programme start="20261230115957 +0000" stop="20261230120201 +0000" channel="pooya">
+    <title>بچه های آسمان - 9 دی 1405</title>
+    <sub-title>ویدیو کلیپ های شبکه پویا</sub-title>
+    <length units="seconds">122</length>
+  </programme>
+  <programme start="20261230113902 +0000" stop="20261230114244 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>نقاشی مهدپویا</sub-title>
+    <length units="seconds">222</length>
+  </programme>
+  <programme start="20261230113116 +0000" stop="20261230113901 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>آنی و مانی</sub-title>
+    <length units="seconds">466</length>
+  </programme>
+  <programme start="20261230112251 +0000" stop="20261230112554 +0000" channel="pooya">
+    <title>رنگ ها - 9 دی 1405</title>
+    <sub-title>شادمانه (پویا)</sub-title>
+    <length units="seconds">182</length>
+  </programme>
+  <programme start="20261230111443 +0000" stop="20261230111559 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>کاردستی های مهدپویا</sub-title>
+    <length units="seconds">78</length>
+  </programme>
+  <programme start="20261230110110 +0000" stop="20261230111443 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>نقاشی نقاشی</sub-title>
+    <length units="seconds">812</length>
+  </programme>
+  <programme start="20261230105404 +0000" stop="20261230105504 +0000" channel="pooya">
+    <title>9 دی 1405</title>
+    <sub-title>آزمایش مهدپویا</sub-title>
+    <length units="seconds">60</length>
+  </programme>
+  <programme start="20261230104326 +0000" stop="20261230104547 +0000" channel="pooya">
+    <title>قسمت 766</title>
+    <sub-title>روکی رباته</sub-title>
+    <length units="seconds">140</length>
+  </programme>
   <channel id="ifilm">
     <display-name>channel ifilm</display-name>
   </channel>
+  <programme start="20261230160105 +0000" stop="20261230165030 +0000" channel="ifilm">
+    <title>قسمت ۲۱</title>
+    <sub-title>دخترم نرگس</sub-title>
+    <length units="seconds">2778</length>
+  </programme>
   <channel id="namayesh">
     <display-name>channel namayesh</display-name>
   </channel>
   <channel id="tehran">
     <display-name>channel tehran</display-name>
   </channel>
+  <programme start="20261230154458 +0000" stop="20261230155052 +0000" channel="tehran">
+    <title>کمبود فضای ورزشی در شهرستان ملارد - 9 دی 1405</title>
+    <sub-title>در استان تهران ۱۴۰5</sub-title>
+    <length units="seconds">354</length>
+  </programme>
+  <programme start="20261230143200 +0000" stop="20261230153420 +0000" channel="tehran">
+    <title>روزهای آزادی - 9 دی 1405</title>
+    <sub-title>برنامه سیاسی تاریخی (شبکه تهران)</sub-title>
+    <length units="seconds">3740</length>
+  </programme>
+  <programme start="20261230123214 +0000" stop="20261230132235 +0000" channel="tehran">
+    <title>9 دی 1405</title>
+    <sub-title>تا نیایش 1405</sub-title>
+    <length units="seconds">3022</length>
+  </programme>
+  <programme start="20261230115310 +0000" stop="20261230115520 +0000" channel="tehran">
+    <title>9 دی 1405</title>
+    <sub-title>خبرنگار مردمی</sub-title>
+    <length units="seconds">130</length>
+  </programme>
+  <programme start="20261230114702 +0000" stop="20261230115309 +0000" channel="tehran">
+    <title>ایران جان - 9 دی 1405</title>
+    <sub-title>نماهنگ (شبکه تهران)</sub-title>
+    <length units="seconds">368</length>
+  </programme>
+  <programme start="20261230070114 +0000" stop="20261230090140 +0000" channel="tehran">
+    <title>9 دی 1405</title>
+    <sub-title>سلام تهران 1405</sub-title>
+    <length units="seconds">6992</length>
+  </programme>
+  <programme start="20261230062115 +0000" stop="20261230065117 +0000" channel="tehran">
+    <title>9 دی 1405</title>
+    <sub-title>شهر امن</sub-title>
+    <length units="seconds">1802</length>
+  </programme>
   <channel id="mostanad">
     <display-name>channel mostanad</display-name>
   </channel>
   <channel id="quran">
     <display-name>channel quarn</display-name>
   </channel>
+  <programme start="20261230164709 +0000" stop="20261230170912 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>یاد خدا</sub-title>
+    <length units="seconds">1324</length>
+  </programme>
+  <programme start="20261230160233 +0000" stop="20261230163014 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>منم بچه مسلمان ۱۴۰5</sub-title>
+    <length units="seconds">1662</length>
+  </programme>
+  <programme start="20261230153013 +0000" stop="20261230160009 +0000" channel="quran">
+    <title>گرد سیاه - 9 دی 1405</title>
+    <sub-title>پهلوانان </sub-title>
+    <length units="seconds">1796</length>
+  </programme>
+  <programme start="20261230140237 +0000" stop="20261230145625 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>ایران ما (قرآن)</sub-title>
+    <length units="seconds">3228</length>
+  </programme>
+  <programme start="20261230124328 +0000" stop="20261230131319 +0000" channel="quran">
+    <title>مراسم رونمایی از کتاب عقلانیت و  شهود - 9 دی 1405</title>
+    <sub-title>برنامه مذهبی (قرآن)</sub-title>
+    <length units="seconds">1790</length>
+  </programme>
+  <programme start="20261230123316 +0000" stop="20261230123605 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>نکات ناب (قرآن)</sub-title>
+    <length units="seconds">170</length>
+  </programme>
+  <programme start="20261230122559 +0000" stop="20261230123316 +0000" channel="quran">
+    <title>صفحه 254 - 9 دی 1405</title>
+    <sub-title>نور علی نور</sub-title>
+    <length units="seconds">438</length>
+  </programme>
+  <programme start="20261230115300 +0000" stop="20261230121115 +0000" channel="quran">
+    <title>ارتباط مستقیم با حرم مطهر - 9 دی 1405</title>
+    <sub-title>برنامه مذهبی (قرآن)</sub-title>
+    <length units="seconds">1096</length>
+  </programme>
+  <programme start="20261230113612 +0000" stop="20261230113748 +0000" channel="quran">
+    <title>بصیرت چیست؟ - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (قرآن)</sub-title>
+    <length units="seconds">96</length>
+  </programme>
+  <programme start="20261230103655 +0000" stop="20261230104958 +0000" channel="quran">
+    <title>آقای مجتبی محمد بیگی - 9 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">782</length>
+  </programme>
+  <programme start="20261230071750 +0000" stop="20261230075933 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>سحاب رحمت (قرآن)</sub-title>
+    <length units="seconds">2504</length>
+  </programme>
+  <programme start="20261230055545 +0000" stop="20261230064951 +0000" channel="quran">
+    <title>جز 9 - 9 دی 1405</title>
+    <sub-title>ترتیل یک جزء قرآن (شبکه قرآن)</sub-title>
+    <length units="seconds">3246</length>
+  </programme>
+  <programme start="20261230053612 +0000" stop="20261230054308 +0000" channel="quran">
+    <title>آقای سید علیرضا میرجلیلی - 9 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">416</length>
+  </programme>
+  <programme start="20261230053412 +0000" stop="20261230053610 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>امام امت (قرآن)</sub-title>
+    <length units="seconds">118</length>
+  </programme>
+  <programme start="20261230043719 +0000" stop="20261230053332 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>تسبیح</sub-title>
+    <length units="seconds">3372</length>
+  </programme>
+  <programme start="20261230043054 +0000" stop="20261230043654 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>آیه های باران</sub-title>
+    <length units="seconds">360</length>
+  </programme>
+  <programme start="20261230041112 +0000" stop="20261230042421 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>نشانه ها</sub-title>
+    <length units="seconds">788</length>
+  </programme>
+  <programme start="20261230035635 +0000" stop="20261230040834 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>تفسیر سوره فتح</sub-title>
+    <length units="seconds">718</length>
+  </programme>
+  <programme start="20261230034556 +0000" stop="20261230035608 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>صبح ظهور (قرآن)</sub-title>
+    <length units="seconds">612</length>
+  </programme>
+  <programme start="20261230033214 +0000" stop="20261230034519 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>در محضر قرآن</sub-title>
+    <length units="seconds">786</length>
+  </programme>
+  <programme start="20261230032247 +0000" stop="20261230033151 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>دعای چهاردهم صحیفه سجادیه</sub-title>
+    <length units="seconds">544</length>
+  </programme>
+  <programme start="20261230030250 +0000" stop="20261230032246 +0000" channel="quran">
+    <title>حاج رمضان هنداوی - 9 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">1196</length>
+  </programme>
+  <programme start="20261230025944 +0000" stop="20261230030248 +0000" channel="quran">
+    <title>این عمار - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (قرآن)</sub-title>
+    <length units="seconds">186</length>
+  </programme>
+  <programme start="20261230023638 +0000" stop="20261230025236 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>بی مرز با حجاب (قرآن)</sub-title>
+    <length units="seconds">956</length>
+  </programme>
+  <programme start="20261230022134 +0000" stop="20261230023523 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>ترتیل خوانی سوره مبارکه فتح</sub-title>
+    <length units="seconds">830</length>
+  </programme>
+  <programme start="20261230021143 +0000" stop="20261230022133 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>آیات و روایات راهبردی </sub-title>
+    <length units="seconds">590</length>
+  </programme>
+  <programme start="20261230020156 +0000" stop="20261230021142 +0000" channel="quran">
+    <title>آقای احمدرضا زیدانی - 9 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">584</length>
+  </programme>
+  <programme start="20261230015934 +0000" stop="20261230020156 +0000" channel="quran">
+    <title>ستارگان حرم - 9 دی 1405</title>
+    <sub-title>موشن گرافیک</sub-title>
+    <length units="seconds">144</length>
+  </programme>
+  <programme start="20261230015305 +0000" stop="20261230015901 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>گلستانه (قرآن)</sub-title>
+    <length units="seconds">356</length>
+  </programme>
+  <programme start="20261230014836 +0000" stop="20261230015303 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>چشم و چراغ (قرآن)</sub-title>
+    <length units="seconds">266</length>
+  </programme>
+  <programme start="20261230014117 +0000" stop="20261230014751 +0000" channel="quran">
+    <title>شحات محمد انور - 9 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">394</length>
+  </programme>
+  <programme start="20261230013536 +0000" stop="20261230014116 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>تربت ما (قرآن)</sub-title>
+    <length units="seconds">340</length>
+  </programme>
+  <programme start="20261230012746 +0000" stop="20261230013451 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>نکات ناب (قرآن)</sub-title>
+    <length units="seconds">424</length>
+  </programme>
+  <programme start="20261230010333 +0000" stop="20261230012746 +0000" channel="quran">
+    <title>احمد نعینع - 9 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">1454</length>
+  </programme>
+  <programme start="20261230005848 +0000" stop="20261230010332 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>مکتب رهبر شهید</sub-title>
+    <length units="seconds">286</length>
+  </programme>
+  <programme start="20261230005657 +0000" stop="20261230005842 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>صدای شما شنیده می شود</sub-title>
+    <length units="seconds">106</length>
+  </programme>
+  <programme start="20261230003833 +0000" stop="20261230005655 +0000" channel="quran">
+    <title>9 دی 1405</title>
+    <sub-title>سلسله درس های احکام و اخلاق آیت الله مجتهدی تهرانی </sub-title>
+    <length units="seconds">1102</length>
+  </programme>
+  <programme start="20261230003335 +0000" stop="20261230003828 +0000" channel="quran">
+    <title>محمود حسین منصور - 9 دی 1405</title>
+    <sub-title>تلاوت قرآن</sub-title>
+    <length units="seconds">294</length>
+  </programme>
+  <programme start="20261230000224 +0000" stop="20261230003119 +0000" channel="quran">
+    <title>گرمترین روز زمستان - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (قرآن)</sub-title>
+    <length units="seconds">1734</length>
+  </programme>
   <channel id="amouzesh">
     <display-name>channel amouzesh</display-name>
   </channel>
+  <programme start="20261230152646 +0000" stop="20261230155929 +0000" channel="amouzesh">
+    <title>علوم اول - ۹ دی ۱۴۰۵</title>
+    <sub-title>مدرسه تلویزیونی ایران ۱۴۰۵ (مقطع ابتدایی)</sub-title>
+    <length units="seconds">1963</length>
+  </programme>
+  <programme start="20261230151032 +0000" stop="20261230152646 +0000" channel="amouzesh">
+    <title>علوم اول - ۹ دی ۱۴۰۵</title>
+    <sub-title>مدرسه تلویزیونی ایران ۱۴۰۵ (مقطع ابتدایی)</sub-title>
+    <length units="seconds">974</length>
+  </programme>
+  <programme start="20261230144646 +0000" stop="20261230151031 +0000" channel="amouzesh">
+    <title>علوم دوم - ۹ دی ۱۴۰۵</title>
+    <sub-title>مدرسه تلویزیونی ایران ۱۴۰۵ (مقطع ابتدایی)</sub-title>
+    <length units="seconds">1424</length>
+  </programme>
+  <programme start="20261230143100 +0000" stop="20261230144646 +0000" channel="amouzesh">
+    <title>علوم چهارم - ۹ دی ۱۴۰۵</title>
+    <sub-title>مدرسه تلویزیونی ایران ۱۴۰۵ (مقطع ابتدایی)</sub-title>
+    <length units="seconds">946</length>
+  </programme>
+  <programme start="20261230141327 +0000" stop="20261230143100 +0000" channel="amouzesh">
+    <title>علوم پنجم - ۹ دی ۱۴۰۵</title>
+    <sub-title>مدرسه تلویزیونی ایران ۱۴۰۵ (مقطع ابتدایی)</sub-title>
+    <length units="seconds">1052</length>
+  </programme>
+  <programme start="20261230140029 +0000" stop="20261230141326 +0000" channel="amouzesh">
+    <title>علوم ششم - ۹ دی ۱۴۰۵</title>
+    <sub-title>مدرسه تلویزیونی ایران ۱۴۰۵ (مقطع ابتدایی)</sub-title>
+    <length units="seconds">777</length>
+  </programme>
+  <programme start="20261230130015 +0000" stop="20261230135226 +0000" channel="amouzesh">
+    <title>9 دی 1405</title>
+    <sub-title>دکتر سلام ۱۴۰۵</sub-title>
+    <length units="seconds">2978</length>
+  </programme>
+  <programme start="20261230113015 +0000" stop="20261230114005 +0000" channel="amouzesh">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">590</length>
+  </programme>
+  <programme start="20261230104606 +0000" stop="20261230105619 +0000" channel="amouzesh">
+    <title>۹ دی ۱۴۰۵</title>
+    <sub-title>ده دقیقه </sub-title>
+    <length units="seconds">612</length>
+  </programme>
   <programme start="20261230063050 +0000" stop="20261230065212 +0000" channel="amouzesh">
     <title>۹ دی ۱۴۰۵</title>
     <sub-title>پویآموز </sub-title>
@@ -238,9 +902,59 @@
   <channel id="salamat">
     <display-name>channel salamat</display-name>
   </channel>
+  <programme start="20261230154221 +0000" stop="20261230154906 +0000" channel="salamat">
+    <title>9 دی 1405</title>
+    <sub-title>دوربین سلامت 1405</sub-title>
+    <length units="seconds">404</length>
+  </programme>
+  <programme start="20261230145940 +0000" stop="20261230150118 +0000" channel="salamat">
+    <title>9 دی 1405</title>
+    <sub-title>نود ثانیه با سلامت</sub-title>
+    <length units="seconds">98</length>
+  </programme>
+  <programme start="20261230143603 +0000" stop="20261230145627 +0000" channel="salamat">
+    <title>9 دی 1405</title>
+    <sub-title>کودک و سلامتی</sub-title>
+    <length units="seconds">1224</length>
+  </programme>
+  <programme start="20261230141512 +0000" stop="20261230142820 +0000" channel="salamat">
+    <title>9 دی 1405</title>
+    <sub-title>مثبت سلامت ۱۴۰5</sub-title>
+    <length units="seconds">787</length>
+  </programme>
+  <programme start="20261230131441 +0000" stop="20261230132448 +0000" channel="salamat">
+    <title>9 دی 1405 - بخش 2</title>
+    <sub-title>مثبت سلامت ۱۴۰5</sub-title>
+    <length units="seconds">606</length>
+  </programme>
+  <programme start="20261230110003 +0000" stop="20261230110152 +0000" channel="salamat">
+    <title>9 دی 1405</title>
+    <sub-title>نود ثانیه با سلامت</sub-title>
+    <length units="seconds">109</length>
+  </programme>
+  <programme start="20261230105317 +0000" stop="20261230110003 +0000" channel="salamat">
+    <title>9 دی 1405</title>
+    <sub-title>مثبت سلامت ۱۴۰5</sub-title>
+    <length units="seconds">406</length>
+  </programme>
+  <programme start="20261230090238 +0000" stop="20261230094740 +0000" channel="salamat">
+    <title>9 دی 1405</title>
+    <sub-title>مادر کودک (سلامت)</sub-title>
+    <length units="seconds">2700</length>
+  </programme>
+  <programme start="20261230083632 +0000" stop="20261230085325 +0000" channel="salamat">
+    <title>9 دی 1405</title>
+    <sub-title>ایران فعال </sub-title>
+    <length units="seconds">1014</length>
+  </programme>
   <channel id="ofogh">
     <display-name>Ofogh</display-name>
   </channel>
+  <programme start="20261230100059 +0000" stop="20261230105729 +0000" channel="ofogh">
+    <title>9 دی 1405</title>
+    <sub-title>انارستان</sub-title>
+    <length units="seconds">3390</length>
+  </programme>
   <programme start="20261230070129 +0000" stop="20261230073836 +0000" channel="ofogh">
     <title>9 دی 1405</title>
     <sub-title>رخصت</sub-title>
@@ -254,18 +968,153 @@
   <channel id="omid">
     <display-name>Omid</display-name>
   </channel>
+  <programme start="20261230165829 +0000" stop="20261230170307 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">278</length>
+  </programme>
+  <programme start="20261230154402 +0000" stop="20261230155412 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>دوربین امید</sub-title>
+    <length units="seconds">610</length>
+  </programme>
+  <programme start="20261230152624 +0000" stop="20261230154116 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>هشت</sub-title>
+    <length units="seconds">892</length>
+  </programme>
+  <programme start="20261230144131 +0000" stop="20261230152605 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>بازی ویزیون 1405 (امید)</sub-title>
+    <length units="seconds">2674</length>
+  </programme>
+  <programme start="20261230142346 +0000" stop="20261230144113 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>دست به توپ</sub-title>
+    <length units="seconds">1048</length>
+  </programme>
+  <programme start="20261230141610 +0000" stop="20261230142340 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>بازی دان</sub-title>
+    <length units="seconds">450</length>
+  </programme>
+  <programme start="20261230140141 +0000" stop="20261230141600 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>گوشی بازی</sub-title>
+    <length units="seconds">858</length>
+  </programme>
+  <programme start="20261230114526 +0000" stop="20261230115100 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>جان فدا</sub-title>
+    <length units="seconds">332</length>
+  </programme>
+  <programme start="20261230094426 +0000" stop="20261230101400 +0000" channel="omid">
+    <title>9 دی 1405</title>
+    <sub-title>پهلوانان (امید)</sub-title>
+    <length units="seconds">1774</length>
+  </programme>
   <channel id="faratar">
     <display-name>faratar</display-name>
   </channel>
+  <programme start="20261230124523 +0000" stop="20261230125347 +0000" channel="faratar">
+    <title>قسمت 28</title>
+    <sub-title>چیا</sub-title>
+    <length units="seconds">504</length>
+  </programme>
   <channel id="irinn2">
     <display-name>irinn2</display-name>
   </channel>
+  <programme start="20261230153121 +0000" stop="20261230160824 +0000" channel="irinn2">
+    <title>گرامیداشت هفته امنیت سایبری - 9 دی 1405</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">2222</length>
+  </programme>
+  <programme start="20261230151135 +0000" stop="20261230153116 +0000" channel="irinn2">
+    <title>همایش اندیشکده های حکمرانی و قانون گذاری استانی -9 دی 1405 - بخش 2</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">1180</length>
+  </programme>
+  <programme start="20261230141757 +0000" stop="20261230142425 +0000" channel="irinn2">
+    <title>همایش اندیشکده های حکمرانی و قانون گذاری استانی -  9 دی 1405</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">388</length>
+  </programme>
+  <programme start="20261230124243 +0000" stop="20261230124746 +0000" channel="irinn2">
+    <title>9 دی 1405</title>
+    <sub-title>خبر روز</sub-title>
+    <length units="seconds">302</length>
+  </programme>
+  <programme start="20261230123848 +0000" stop="20261230124229 +0000" channel="irinn2">
+    <title>اعلام آخرین وضعیت تولید و مصرف گاز در کشور - 9 دی 1405</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">222</length>
+  </programme>
+  <programme start="20261230101601 +0000" stop="20261230113007 +0000" channel="irinn2">
+    <title>گرامیداشت حماسه 9 دی - 9 دی 1405</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">4446</length>
+  </programme>
+  <programme start="20261230095442 +0000" stop="20261230101600 +0000" channel="irinn2">
+    <title>همایش کاربرد هوش مصنوعی - 9 دی 1405</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">1278</length>
+  </programme>
+  <programme start="20261230081901 +0000" stop="20261230084249 +0000" channel="irinn2">
+    <title>مراسم گرامیداشت حماسه 9 دی - 9 دی 1405</title>
+    <sub-title>گزارش خبری </sub-title>
+    <length units="seconds">1428</length>
+  </programme>
   <channel id="azarbayjangharbi">
     <display-name>azarbayjangharbi</display-name>
   </channel>
+  <programme start="20261230095716 +0000" stop="20261230113013 +0000" channel="azarbayjangharbi">
+    <title>9 دی 1405</title>
+    <sub-title>ائویمیز (آذربایجان غربی)</sub-title>
+    <length units="seconds">5576</length>
+  </programme>
+  <programme start="20261230081213 +0000" stop="20261230085248 +0000" channel="azarbayjangharbi">
+    <title>ابر ماشین ها - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (آذربایجان غربی)</sub-title>
+    <length units="seconds">2419</length>
+  </programme>
+  <programme start="20261230070111 +0000" stop="20261230075424 +0000" channel="azarbayjangharbi">
+    <title>9 دی 1405</title>
+    <sub-title>سلام یاشایش (آذربایجان غربی)</sub-title>
+    <length units="seconds">3192</length>
+  </programme>
+  <programme start="20261230063146 +0000" stop="20261230064016 +0000" channel="azarbayjangharbi">
+    <title>9 دی 1405</title>
+    <sub-title>دعای عهد (آذربایجان غربی)</sub-title>
+    <length units="seconds">510</length>
+  </programme>
+  <programme start="20261230061720 +0000" stop="20261230062303 +0000" channel="azarbayjangharbi">
+    <title>9 دی 1405</title>
+    <sub-title>گنجینه احکام (آذربایجان غربی)</sub-title>
+    <length units="seconds">343</length>
+  </programme>
+  <programme start="20261230053313 +0000" stop="20261230060155 +0000" channel="azarbayjangharbi">
+    <title>9 دی 1405</title>
+    <sub-title>تفسیر نهج البلاغه (آذربایجان غربی)</sub-title>
+    <length units="seconds">1723</length>
+  </programme>
   <channel id="sahand">
     <display-name>channel sahand</display-name>
   </channel>
+  <programme start="20261230160126 +0000" stop="20261230165645 +0000" channel="sahand">
+    <title>9 دی 1405</title>
+    <sub-title>ناز بالالار</sub-title>
+    <length units="seconds">3318</length>
+  </programme>
+  <programme start="20261230110008 +0000" stop="20261230120209 +0000" channel="sahand">
+    <title>9 دی 1405</title>
+    <sub-title>محبت اوجاغی</sub-title>
+    <length units="seconds">3721</length>
+  </programme>
+  <programme start="20261230080027 +0000" stop="20261230093200 +0000" channel="sahand">
+    <title>9 دی 1405</title>
+    <sub-title>سحر لر</sub-title>
+    <length units="seconds">5492</length>
+  </programme>
   <programme start="20261230064551 +0000" stop="20261230070230 +0000" channel="sahand">
     <title>قرآن و عطرت   - 9 دی 1405</title>
     <sub-title>برنامه مذهبی (سهند)</sub-title>
@@ -304,30 +1153,175 @@
   <channel id="alborz">
     <display-name>alborz</display-name>
   </channel>
+  <programme start="20261230110154 +0000" stop="20261230115444 +0000" channel="alborz">
+    <title>یوم الله 9 دی - 9 دی 1405</title>
+    <sub-title>اینجا البرزه </sub-title>
+    <length units="seconds">3169</length>
+  </programme>
+  <programme start="20261230080129 +0000" stop="20261230094504 +0000" channel="alborz">
+    <title>9 دی 1405</title>
+    <sub-title>امروز البرز (البرز)</sub-title>
+    <length units="seconds">6012</length>
+  </programme>
+  <programme start="20261230065736 +0000" stop="20261230073649 +0000" channel="alborz">
+    <title>9 دی 1405</title>
+    <sub-title>بشیم روستا (البرز)</sub-title>
+    <length units="seconds">2354</length>
+  </programme>
   <channel id="esfahan">
     <display-name>channel esfahan</display-name>
   </channel>
+  <programme start="20261230155951 +0000" stop="20261230161607 +0000" channel="esfahan">
+    <title>9 دی 1405</title>
+    <sub-title>اخبار ساعت 16:00 (اصفهان)</sub-title>
+    <length units="seconds">961</length>
+  </programme>
+  <programme start="20261230131117 +0000" stop="20261230135343 +0000" channel="esfahan">
+    <title>9 دی 1405</title>
+    <sub-title>صدای شهر (اصفهان)</sub-title>
+    <length units="seconds">2495</length>
+  </programme>
+  <programme start="20261230122853 +0000" stop="20261230130741 +0000" channel="esfahan">
+    <title>9 دی 1405</title>
+    <sub-title>شرح صحیفه سجادیه (اصفهان)</sub-title>
+    <length units="seconds">2328</length>
+  </programme>
+  <programme start="20261230110041 +0000" stop="20261230112058 +0000" channel="esfahan">
+    <title>9 دی 1405</title>
+    <sub-title>نگاه روز</sub-title>
+    <length units="seconds">1206</length>
+  </programme>
+  <programme start="20261230083021 +0000" stop="20261230092500 +0000" channel="esfahan">
+    <title>9 دی 1405</title>
+    <sub-title>اصفهان من (اصفهان)</sub-title>
+    <length units="seconds">3247</length>
+  </programme>
   <channel id="sabalan">
     <display-name>sabalan</display-name>
   </channel>
   <channel id="ilam">
     <display-name>ilam</display-name>
   </channel>
+  <programme start="20261230113034 +0000" stop="20261230122109 +0000" channel="ilam">
+    <title>9 دی 1405</title>
+    <sub-title>بنه مال (ایلام)</sub-title>
+    <length units="seconds">3033</length>
+  </programme>
+  <programme start="20261230104748 +0000" stop="20261230112644 +0000" channel="ilam">
+    <title>مراسم گرامیداشت حماسه 9 دی - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (ایلام)</sub-title>
+    <length units="seconds">2334</length>
+  </programme>
+  <programme start="20261230080015 +0000" stop="20261230100449 +0000" channel="ilam">
+    <title>9 دی 1405</title>
+    <sub-title>شه وه کیانه </sub-title>
+    <length units="seconds">7457</length>
+  </programme>
+  <programme start="20261230062839 +0000" stop="20261230071728 +0000" channel="ilam">
+    <title>چهار سوی علم - 9 دی 1405</title>
+    <sub-title>برنامه علمی (ایلام)</sub-title>
+    <length units="seconds">2928</length>
+  </programme>
+  <programme start="20261230061546 +0000" stop="20261230062642 +0000" channel="ilam">
+    <title>مباحث احکام و اخلاق - 9 دی 1405</title>
+    <sub-title>برنامه مذهبی (ایلام)</sub-title>
+    <length units="seconds">656</length>
+  </programme>
+  <programme start="20261230052858 +0000" stop="20261230055108 +0000" channel="ilam">
+    <title>9 دی 1405</title>
+    <sub-title>مناجات حضرت امیرالمومنین </sub-title>
+    <length units="seconds">1328</length>
+  </programme>
+  <programme start="20261230042829 +0000" stop="20261230052630 +0000" channel="ilam">
+    <title>9 دی 1405</title>
+    <sub-title>تلاوت قرآن (ایلام)</sub-title>
+    <length units="seconds">3482</length>
+  </programme>
   <channel id="bushehr">
     <display-name>bushehr</display-name>
   </channel>
   <channel id="jahanbin">
     <display-name>jahanbin</display-name>
   </channel>
+  <programme start="20261230101900 +0000" stop="20261230113004 +0000" channel="jahanbin">
+    <title>مراسم بزرگداشت یوم الله 9 دی - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (جهانبین)</sub-title>
+    <length units="seconds">4265</length>
+  </programme>
+  <programme start="20261230085937 +0000" stop="20261230101859 +0000" channel="jahanbin">
+    <title>حماسه بصیرت - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (جهانبین)</sub-title>
+    <length units="seconds">4762</length>
+  </programme>
+  <programme start="20261230081048 +0000" stop="20261230084501 +0000" channel="jahanbin">
+    <title>روز های آزادی - 9 دی 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (جهانبین)</sub-title>
+    <length units="seconds">2053</length>
+  </programme>
+  <programme start="20261230070517 +0000" stop="20261230075422 +0000" channel="jahanbin">
+    <title>سپیده - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (جهانبین)</sub-title>
+    <length units="seconds">2945</length>
+  </programme>
+  <programme start="20261230060545 +0000" stop="20261230065650 +0000" channel="jahanbin">
+    <title>444 روز - 9 دی 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (جهانبین)</sub-title>
+    <length units="seconds">3064</length>
+  </programme>
+  <programme start="20261230060118 +0000" stop="20261230060544 +0000" channel="jahanbin">
+    <title>9 دی 1405</title>
+    <sub-title>ترنم صبحگاهی (جهانبین)</sub-title>
+    <length units="seconds">266</length>
+  </programme>
+  <programme start="20261230051028 +0000" stop="20261230053245 +0000" channel="jahanbin">
+    <title>9 دی 1405</title>
+    <sub-title>مناجات امیرالمومنین (ع) (جهانبین)</sub-title>
+    <length units="seconds">1336</length>
+  </programme>
   <channel id="abadan">
     <display-name>abadan</display-name>
   </channel>
   <channel id="khorasanrazavi">
     <display-name>Khorasan Razavi</display-name>
   </channel>
+  <programme start="20261230130953 +0000" stop="20261230131854 +0000" channel="khorasanrazavi">
+    <title>9 دی 1405</title>
+    <sub-title>افق روشن</sub-title>
+    <length units="seconds">542</length>
+  </programme>
+  <programme start="20261230120414 +0000" stop="20261230130634 +0000" channel="khorasanrazavi">
+    <title>9 دی 1405</title>
+    <sub-title>تا آسمان (خراسان رضوی)</sub-title>
+    <length units="seconds">3740</length>
+  </programme>
+  <programme start="20261230101515 +0000" stop="20261230112314 +0000" channel="khorasanrazavi">
+    <title>مراسم گرامیداشت حماسه نهم دی - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (خراسان رضوی)</sub-title>
+    <length units="seconds">4080</length>
+  </programme>
+  <programme start="20261230091534 +0000" stop="20261230101025 +0000" channel="khorasanrazavi">
+    <title>9 دی 1405</title>
+    <sub-title>پزشک شما (خراسان رضوی)</sub-title>
+    <length units="seconds">3290</length>
+  </programme>
+  <programme start="20261230080004 +0000" stop="20261230085858 +0000" channel="khorasanrazavi">
+    <title>9 دی 1405</title>
+    <sub-title>خانواده خراسانی </sub-title>
+    <length units="seconds">3534</length>
+  </programme>
   <channel id="atrak">
     <display-name>atrak</display-name>
   </channel>
+  <programme start="20261230110005 +0000" stop="20261230111450 +0000" channel="atrak">
+    <title>9 دی 1405</title>
+    <sub-title>اخبار ساعت 11:00 (اترک)</sub-title>
+    <length units="seconds">885</length>
+  </programme>
+  <programme start="20261230100044 +0000" stop="20261230105220 +0000" channel="atrak">
+    <title>علیه مردم - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اترک)</sub-title>
+    <length units="seconds">3096</length>
+  </programme>
   <programme start="20261230080614 +0000" stop="20261230081131 +0000" channel="atrak">
     <title>همایش ورزش همگانی - مجموعه ورزشی شهید علیدخت بجنورد - 9 دی 1405</title>
     <sub-title>برنامه اجتماعی (اترک)</sub-title>
@@ -346,6 +1340,36 @@
   <channel id="khalijefars">
     <display-name>persian gulf channel</display-name>
   </channel>
+  <programme start="20261230095952 +0000" stop="20261230105941 +0000" channel="khalijefars">
+    <title>9 دی 1405</title>
+    <sub-title>سر پناه (خلیج فارس)</sub-title>
+    <length units="seconds">3588</length>
+  </programme>
+  <programme start="20261230073224 +0000" stop="20261230085910 +0000" channel="khalijefars">
+    <title>9 دی 1405</title>
+    <sub-title>گاه گمن (خلیج فارس)</sub-title>
+    <length units="seconds">5196</length>
+  </programme>
+  <programme start="20261230062554 +0000" stop="20261230063317 +0000" channel="khalijefars">
+    <title>9 دی 1405</title>
+    <sub-title>ناشتا</sub-title>
+    <length units="seconds">442</length>
+  </programme>
+  <programme start="20261230060057 +0000" stop="20261230060929 +0000" channel="khalijefars">
+    <title>9 دی 1405</title>
+    <sub-title>دعای عهد (خلیج فارس)</sub-title>
+    <length units="seconds">513</length>
+  </programme>
+  <programme start="20261230052445 +0000" stop="20261230055957 +0000" channel="khalijefars">
+    <title>9 دی 1405</title>
+    <sub-title>تلاوت قرآن (خلیج فارس)</sub-title>
+    <length units="seconds">2112</length>
+  </programme>
+  <programme start="20261230044101 +0000" stop="20261230045915 +0000" channel="khalijefars">
+    <title>دعای توسل - 9 دی 1405</title>
+    <sub-title>ادعیه و زیارت (خلیج فارس)</sub-title>
+    <length units="seconds">1093</length>
+  </programme>
   <channel id="khoozestan">
     <display-name>IRIB Khoozestan</display-name>
   </channel>
@@ -377,6 +1401,36 @@
   <channel id="eshragh">
     <display-name>eshragh</display-name>
   </channel>
+  <programme start="20261230112603 +0000" stop="20261230115145 +0000" channel="eshragh">
+    <title>مستند 9 دی - 9 دی 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (اشراق)</sub-title>
+    <length units="seconds">1542</length>
+  </programme>
+  <programme start="20261230110001 +0000" stop="20261230111525 +0000" channel="eshragh">
+    <title>9 دی 1405</title>
+    <sub-title>اخبار ساعت 11:00 (اشراق)</sub-title>
+    <length units="seconds">924</length>
+  </programme>
+  <programme start="20261230100006 +0000" stop="20261230105448 +0000" channel="eshragh">
+    <title>9 دی 1405</title>
+    <sub-title>سیمای زندگی (اشراق)</sub-title>
+    <length units="seconds">3282</length>
+  </programme>
+  <programme start="20261230080127 +0000" stop="20261230085555 +0000" channel="eshragh">
+    <title>9 دی 1405</title>
+    <sub-title>سلام زنجان (اشراق)</sub-title>
+    <length units="seconds">3268</length>
+  </programme>
+  <programme start="20261230070349 +0000" stop="20261230071635 +0000" channel="eshragh">
+    <title>رنگارنگ - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (اشراق)</sub-title>
+    <length units="seconds">766</length>
+  </programme>
+  <programme start="20261230061554 +0000" stop="20261230070338 +0000" channel="eshragh">
+    <title>حیات وحش استرالیا - 9 دی 1405</title>
+    <sub-title>برنامه طبیعت و حیات وحش (اشراق)</sub-title>
+    <length units="seconds">2864</length>
+  </programme>
   <channel id="semnan">
     <display-name>channel semnan</display-name>
   </channel>
@@ -386,15 +1440,75 @@
   <channel id="fars">
     <display-name>channel fars</display-name>
   </channel>
+  <programme start="20261230111136 +0000" stop="20261230115428 +0000" channel="fars">
+    <title>9 دی 1405</title>
+    <sub-title>نسیم حرم (فارس)</sub-title>
+    <length units="seconds">2572</length>
+  </programme>
+  <programme start="20261230080610 +0000" stop="20261230090604 +0000" channel="fars">
+    <title>9 دی 1405</title>
+    <sub-title>فارس من سلام</sub-title>
+    <length units="seconds">3594</length>
+  </programme>
   <channel id="qazvin">
     <display-name>qazvin</display-name>
   </channel>
   <channel id="noor">
     <display-name>noor</display-name>
   </channel>
+  <programme start="20261230124823 +0000" stop="20261230132237 +0000" channel="noor">
+    <title>حجت الاسلام فرحزادی - 9 دی 1405</title>
+    <sub-title>سخنرانی (نور)</sub-title>
+    <length units="seconds">2052</length>
+  </programme>
+  <programme start="20261230114911 +0000" stop="20261230122637 +0000" channel="noor">
+    <title>ارتباط مستقیم با حرم مطهر - 9 دی 1405</title>
+    <sub-title>برنامه مذهبی (نور)</sub-title>
+    <length units="seconds">2245</length>
+  </programme>
+  <programme start="20261230101856 +0000" stop="20261230112732 +0000" channel="noor">
+    <title>یوم الله 9 دی  - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (نور)</sub-title>
+    <length units="seconds">4118</length>
+  </programme>
+  <programme start="20261230080043 +0000" stop="20261230084638 +0000" channel="noor">
+    <title>9 دی 1405</title>
+    <sub-title>صبحانه (نور)</sub-title>
+    <length units="seconds">2753</length>
+  </programme>
   <channel id="aflak">
     <display-name>aflak channel</display-name>
   </channel>
+  <programme start="20261230110216 +0000" stop="20261230113826 +0000" channel="aflak">
+    <title>سکوت کوهستان - 9 دی 1405</title>
+    <sub-title>برنامه طبیعت و حیات وحش (لرستان)</sub-title>
+    <length units="seconds">2170</length>
+  </programme>
+  <programme start="20261230090236 +0000" stop="20261230100208 +0000" channel="aflak">
+    <title>9 دی 1405</title>
+    <sub-title>ملت بیدار تر</sub-title>
+    <length units="seconds">3571</length>
+  </programme>
+  <programme start="20261230075647 +0000" stop="20261230082046 +0000" channel="aflak">
+    <title>9 دی 1405</title>
+    <sub-title>پاورقی (لرستان)</sub-title>
+    <length units="seconds">1437</length>
+  </programme>
+  <programme start="20261230063814 +0000" stop="20261230070458 +0000" channel="aflak">
+    <title>9 دی 1405</title>
+    <sub-title>روایت فتح (لرستان)</sub-title>
+    <length units="seconds">1603</length>
+  </programme>
+  <programme start="20261230061103 +0000" stop="20261230063709 +0000" channel="aflak">
+    <title>شرح صحیفه سجادیه - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (لرستان)</sub-title>
+    <length units="seconds">1564</length>
+  </programme>
+  <programme start="20261230060605 +0000" stop="20261230060948 +0000" channel="aflak">
+    <title>9 دی 1405</title>
+    <sub-title>گنجینه احکام (لرستان)</sub-title>
+    <length units="seconds">222</length>
+  </programme>
   <channel id="kerman">
     <display-name>kerman</display-name>
   </channel>
@@ -413,9 +1527,49 @@
   <channel id="baran">
     <display-name>Baran Channel</display-name>
   </channel>
+  <programme start="20261230110330 +0000" stop="20261230111740 +0000" channel="baran">
+    <title>نان لاکو - 9 دی 1405</title>
+    <sub-title>گیلان جان (باران)</sub-title>
+    <length units="seconds">850</length>
+  </programme>
+  <programme start="20261230100129 +0000" stop="20261230105735 +0000" channel="baran">
+    <title>9 دی 1405</title>
+    <sub-title>دوازده روی هشت (باران)</sub-title>
+    <length units="seconds">3366</length>
+  </programme>
+  <programme start="20261230064950 +0000" stop="20261230075548 +0000" channel="baran">
+    <title>9 دی 1405</title>
+    <sub-title>سلام ایران</sub-title>
+    <length units="seconds">3958</length>
+  </programme>
+  <programme start="20261230041731 +0000" stop="20261230052248 +0000" channel="baran">
+    <title>9 دی 1405</title>
+    <sub-title>ترتیل قرآن کریم (باران)</sub-title>
+    <length units="seconds">3918</length>
+  </programme>
   <channel id="kordestan">
     <display-name>kordestan channel</display-name>
   </channel>
+  <programme start="20261230123251 +0000" stop="20261230124047 +0000" channel="kordestan">
+    <title>اقامه نماز ظهر در مدرسه استقلال - 9 دی 1405</title>
+    <sub-title>برنامه مذهبی (کردستان)</sub-title>
+    <length units="seconds">476</length>
+  </programme>
+  <programme start="20261230115358 +0000" stop="20261230121953 +0000" channel="kordestan">
+    <title>9 دی 1405</title>
+    <sub-title>به ره و رووناکی (کردستان)</sub-title>
+    <length units="seconds">1544</length>
+  </programme>
+  <programme start="20261230105857 +0000" stop="20261230115026 +0000" channel="kordestan">
+    <title>9 دی 1405</title>
+    <sub-title>ژین وئه وین (کردستان)</sub-title>
+    <length units="seconds">3090</length>
+  </programme>
+  <programme start="20261230090116 +0000" stop="20261230095410 +0000" channel="kordestan">
+    <title>9 دی 1405</title>
+    <sub-title>روشنای (کردستان)</sub-title>
+    <length units="seconds">3174</length>
+  </programme>
   <channel id="taban">
     <display-name>taban</display-name>
   </channel>
@@ -458,12 +1612,77 @@
   <channel id="mahabad">
     <display-name>mahabad</display-name>
   </channel>
+  <programme start="20261230130825 +0000" stop="20261230131115 +0000" channel="mahabad">
+    <title>9 دی 1405</title>
+    <sub-title>به ره و ئاوایی (مهاباد)</sub-title>
+    <length units="seconds">170</length>
+  </programme>
+  <programme start="20261230122132 +0000" stop="20261230130822 +0000" channel="mahabad">
+    <title>9 دی 1405</title>
+    <sub-title>به خته وه ری (مهاباد)</sub-title>
+    <length units="seconds">2811</length>
+  </programme>
+  <programme start="20261230110019 +0000" stop="20261230121135 +0000" channel="mahabad">
+    <title>9 دی 1405</title>
+    <sub-title>خاووخیزان (مهاباد)</sub-title>
+    <length units="seconds">4276</length>
+  </programme>
+  <programme start="20261230102918 +0000" stop="20261230105243 +0000" channel="mahabad">
+    <title>گرامیداشت یوم الله 9 دی - 9 دی 1405</title>
+    <sub-title>برنامه اجتماعی (مهاباد)</sub-title>
+    <length units="seconds">1406</length>
+  </programme>
+  <programme start="20261230082943 +0000" stop="20261230091004 +0000" channel="mahabad">
+    <title>9 دی 1405</title>
+    <sub-title>به ره و سلامه تی (مهاباد)</sub-title>
+    <length units="seconds">2422</length>
+  </programme>
   <channel id="sina">
     <display-name>hamedan</display-name>
   </channel>
   <channel id="khavaran">
     <display-name>khavaran</display-name>
   </channel>
+  <programme start="20261230121355 +0000" stop="20261230125645 +0000" channel="khavaran">
+    <title>9 دی 1405</title>
+    <sub-title>زندگی سلام (خاوران)</sub-title>
+    <length units="seconds">2571</length>
+  </programme>
+  <programme start="20261230114700 +0000" stop="20261230121216 +0000" channel="khavaran">
+    <title>آیت الله عبادی - 9 دی 1405</title>
+    <sub-title>سخنرانی (خاوران)</sub-title>
+    <length units="seconds">1515</length>
+  </programme>
+  <programme start="20261230110008 +0000" stop="20261230110643 +0000" channel="khavaran">
+    <title>9 دی 1405</title>
+    <sub-title>اخبار ساعت 11:00 (خاوران)</sub-title>
+    <length units="seconds">396</length>
+  </programme>
+  <programme start="20261230090519 +0000" stop="20261230093423 +0000" channel="khavaran">
+    <title>9 دی 1405</title>
+    <sub-title>عمق میدان</sub-title>
+    <length units="seconds">1745</length>
+  </programme>
+  <programme start="20261230083045 +0000" stop="20261230090040 +0000" channel="khavaran">
+    <title>9 دی 1405</title>
+    <sub-title>پرسمان (خاوران)</sub-title>
+    <length units="seconds">1795</length>
+  </programme>
+  <programme start="20261230070047 +0000" stop="20261230081600 +0000" channel="khavaran">
+    <title>9 دی 1405</title>
+    <sub-title>سلام خاوران</sub-title>
+    <length units="seconds">4502</length>
+  </programme>
+  <programme start="20261230052010 +0000" stop="20261230062335 +0000" channel="khavaran">
+    <title>9 دی 1405</title>
+    <sub-title>گلشن وحی (خاوران)</sub-title>
+    <length units="seconds">3805</length>
+  </programme>
+  <programme start="20261230042756 +0000" stop="20261230045636 +0000" channel="khavaran">
+    <title>گرمترین روز زمستان - 9 دی 1405</title>
+    <sub-title>برنامه سیاسی و تاریخی (خاوران)</sub-title>
+    <length units="seconds">1720</length>
+  </programme>
   <channel id="tv1plus">
     <display-name>channel 1 plus</display-name>
   </channel>
